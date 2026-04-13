@@ -1,0 +1,2323 @@
+year,canton,division_code,division_label,etablissements,emplois
+2023,Suisse,,Division économique - total,721727.0,5644870.0
+2023,Suisse,01,"Culture et production animale, chasse et services annexes",48788.0,151762.0
+2023,Suisse,02,Sylviculture et exploitation forestière,1407.0,6515.0
+2023,Suisse,03,Pêche et aquaculture,177.0,555.0
+2023,Suisse,05,Extraction de houille et de lignite,0.0,0.0
+2023,Suisse,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Suisse,07,Extraction de minerais métalliques,0.0,0.0
+2023,Suisse,08,Autres industries extractives,310.0,4699.0
+2023,Suisse,09,Services de soutien aux industries extractives,6.0,24.0
+2023,Suisse,10,Industries alimentaires,4825.0,82778.0
+2023,Suisse,11,Fabrication de boissons,688.0,6821.0
+2023,Suisse,12,Fabrication de produits à base de tabac,17.0,2133.0
+2023,Suisse,13,Fabrication de textiles,825.0,6406.0
+2023,Suisse,14,Industrie de l'habillement,1696.0,5130.0
+2023,Suisse,15,Industrie du cuir et de la chaussure,320.0,2698.0
+2023,Suisse,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",7068.0,39687.0
+2023,Suisse,17,Industrie du papier et du carton,189.0,6246.0
+2023,Suisse,18,Imprimerie et reproduction d'enregistrements,1788.0,14170.0
+2023,Suisse,19,Cokéfaction et raffinage,7.0,377.0
+2023,Suisse,20,Industrie chimique,913.0,25750.0
+2023,Suisse,21,Industrie pharmaceutique,382.0,54820.0
+2023,Suisse,22,Fabrication de produits en caoutchouc et en plastique,712.0,22087.0
+2023,Suisse,23,Fabrication d'autres produits minéraux non métalliques,1438.0,16843.0
+2023,Suisse,24,Métallurgie,240.0,12619.0
+2023,Suisse,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",7048.0,85088.0
+2023,Suisse,26,"Fabrication de produits informatiques, électroniques et optiques",2133.0,120116.0
+2023,Suisse,27,Fabrication d'équipements électriques,852.0,27871.0
+2023,Suisse,28,Fabrication de machines et équipements n.c.a.,2015.0,79985.0
+2023,Suisse,29,Industrie automobile,239.0,4466.0
+2023,Suisse,30,Fabrication d'autres matériels de transport,288.0,12264.0
+2023,Suisse,31,Fabrication de meubles,905.0,9117.0
+2023,Suisse,32,Autres industries manufacturières,3745.0,29829.0
+2023,Suisse,33,Réparation et installation de machines et d'équipements,2832.0,21851.0
+2023,Suisse,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",1165.0,33211.0
+2023,Suisse,36,"Captage, traitement et distribution d'eau",466.0,2914.0
+2023,Suisse,37,Collecte et traitement des eaux usées,669.0,5731.0
+2023,Suisse,38,"Collecte, traitement et élimination des déchets, récupération",1057.0,13330.0
+2023,Suisse,39,Dépollution et autres services de gestion des déchets,37.0,201.0
+2023,Suisse,41,Construction de bâtiments,9761.0,88475.0
+2023,Suisse,42,Génie civil,1147.0,24446.0
+2023,Suisse,43,Travaux de construction spécialisés,41442.0,255306.0
+2023,Suisse,45,Commerce et réparation d'automobiles et de motocycles,17449.0,90990.0
+2023,Suisse,46,"Commerce de gros, à l'exception des automobiles et des motocycles",22545.0,226509.0
+2023,Suisse,47,"Commerce de détail, à l'exception des automobiles et des motocycles",49321.0,312732.0
+2023,Suisse,49,Transports terrestres et transport par conduites,12523.0,135563.0
+2023,Suisse,50,Transports par eau,218.0,7576.0
+2023,Suisse,51,Transports aériens,204.0,12530.0
+2023,Suisse,52,Entreposage et services auxiliaires des transports,2481.0,66925.0
+2023,Suisse,53,Activités de poste et de courrier,2142.0,42537.0
+2023,Suisse,55,Hébergement,5729.0,79079.0
+2023,Suisse,56,Restauration,26675.0,189138.0
+2023,Suisse,58,Édition,1757.0,17963.0
+2023,Suisse,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",4316.0,11626.0
+2023,Suisse,60,Programmation et diffusion,159.0,9718.0
+2023,Suisse,61,Télécommunications,950.0,25481.0
+2023,Suisse,62,"Programmation, conseil et autres activités informatiques",19828.0,132212.0
+2023,Suisse,63,Services d'information,1344.0,11235.0
+2023,Suisse,64,"Activités des services financiers, hors assurance et caisses de retraite",8496.0,126104.0
+2023,Suisse,65,Assurance,1170.0,53032.0
+2023,Suisse,66,Activités auxiliaires de services financiers et d'assurance,11123.0,84264.0
+2023,Suisse,68,Activités immobilières,20427.0,77057.0
+2023,Suisse,69,Activités juridiques et comptables,23187.0,90551.0
+2023,Suisse,70,"Activités des sièges sociaux, conseil de gestion",28231.0,147940.0
+2023,Suisse,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",26139.0,148568.0
+2023,Suisse,72,Recherche-développement scientifique,2221.0,36678.0
+2023,Suisse,73,Publicité et études de marché,5233.0,25216.0
+2023,Suisse,74,"Autres activités spécialisées, scientifiques et techniques",23261.0,40599.0
+2023,Suisse,75,Activités vétérinaires,1369.0,8930.0
+2023,Suisse,77,Activités de location et location-bail,2179.0,12748.0
+2023,Suisse,78,Activités liées à l'emploi,2767.0,140349.0
+2023,Suisse,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",2479.0,16397.0
+2023,Suisse,80,Enquêtes et sécurité,918.0,25495.0
+2023,Suisse,81,Services relatifs aux bâtiments et aménagement paysager,19056.0,160087.0
+2023,Suisse,82,Activités administratives et autres activités de soutien aux entreprises,3711.0,21210.0
+2023,Suisse,84,"Administration publique et défense, sécurité sociale obligatoire",8783.0,215230.0
+2023,Suisse,85,Enseignement,37157.0,427215.0
+2023,Suisse,86,Activités pour la santé humaine,70938.0,469899.0
+2023,Suisse,87,Hébergement médico-social et social,3927.0,211804.0
+2023,Suisse,88,Action sociale sans hébergement,13713.0,146752.0
+2023,Suisse,90,"Activités créatives, artistiques et de spectacle",16509.0,35108.0
+2023,Suisse,91,"Bibliothèques, archives, musées et autres activités culturelles",1309.0,15951.0
+2023,Suisse,92,Organisation de jeux de hasard et d'argent,83.0,3415.0
+2023,Suisse,93,"Activités sportives, récréatives et de loisirs",10815.0,64260.0
+2023,Suisse,94,Activités des organisations associatives,14214.0,110771.0
+2023,Suisse,95,Réparation d'ordinateurs et de biens personnels et domestiques,2556.0,5584.0
+2023,Suisse,96,Autres services personnels,44518.0,75521.0
+2023,Zürich,,Division économique - total,125493.0,1141903.0
+2023,Zürich,01,"Culture et production animale, chasse et services annexes",3139.0,11161.0
+2023,Zürich,02,Sylviculture et exploitation forestière,115.0,446.0
+2023,Zürich,03,Pêche et aquaculture,14.0,62.0
+2023,Zürich,05,Extraction de houille et de lignite,0.0,0.0
+2023,Zürich,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Zürich,07,Extraction de minerais métalliques,0.0,0.0
+2023,Zürich,08,Autres industries extractives,30.0,852.0
+2023,Zürich,09,Services de soutien aux industries extractives,,
+2023,Zürich,10,Industries alimentaires,533.0,11277.0
+2023,Zürich,11,Fabrication de boissons,62.0,662.0
+2023,Zürich,12,Fabrication de produits à base de tabac,,
+2023,Zürich,13,Fabrication de textiles,121.0,651.0
+2023,Zürich,14,Industrie de l'habillement,314.0,688.0
+2023,Zürich,15,Industrie du cuir et de la chaussure,47.0,1140.0
+2023,Zürich,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",794.0,3780.0
+2023,Zürich,17,Industrie du papier et du carton,25.0,535.0
+2023,Zürich,18,Imprimerie et reproduction d'enregistrements,332.0,2562.0
+2023,Zürich,19,Cokéfaction et raffinage,,17.0
+2023,Zürich,20,Industrie chimique,140.0,3364.0
+2023,Zürich,21,Industrie pharmaceutique,36.0,703.0
+2023,Zürich,22,Fabrication de produits en caoutchouc et en plastique,91.0,1623.0
+2023,Zürich,23,Fabrication d'autres produits minéraux non métalliques,193.0,1611.0
+2023,Zürich,24,Métallurgie,28.0,561.0
+2023,Zürich,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",824.0,9391.0
+2023,Zürich,26,"Fabrication de produits informatiques, électroniques et optiques",254.0,14423.0
+2023,Zürich,27,Fabrication d'équipements électriques,160.0,3298.0
+2023,Zürich,28,Fabrication de machines et équipements n.c.a.,301.0,12422.0
+2023,Zürich,29,Industrie automobile,44.0,569.0
+2023,Zürich,30,Fabrication d'autres matériels de transport,41.0,1892.0
+2023,Zürich,31,Fabrication de meubles,113.0,886.0
+2023,Zürich,32,Autres industries manufacturières,672.0,3487.0
+2023,Zürich,33,Réparation et installation de machines et d'équipements,317.0,4113.0
+2023,Zürich,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",114.0,3745.0
+2023,Zürich,36,"Captage, traitement et distribution d'eau",64.0,561.0
+2023,Zürich,37,Collecte et traitement des eaux usées,108.0,1206.0
+2023,Zürich,38,"Collecte, traitement et élimination des déchets, récupération",116.0,2002.0
+2023,Zürich,39,Dépollution et autres services de gestion des déchets,8.0,28.0
+2023,Zürich,41,Construction de bâtiments,1201.0,12162.0
+2023,Zürich,42,Génie civil,124.0,3074.0
+2023,Zürich,43,Travaux de construction spécialisés,6037.0,39222.0
+2023,Zürich,45,Commerce et réparation d'automobiles et de motocycles,2731.0,16587.0
+2023,Zürich,46,"Commerce de gros, à l'exception des automobiles et des motocycles",3871.0,46065.0
+2023,Zürich,47,"Commerce de détail, à l'exception des automobiles et des motocycles",7850.0,56624.0
+2023,Zürich,49,Transports terrestres et transport par conduites,2640.0,20817.0
+2023,Zürich,50,Transports par eau,17.0,368.0
+2023,Zürich,51,Transports aériens,52.0,9481.0
+2023,Zürich,52,Entreposage et services auxiliaires des transports,362.0,13041.0
+2023,Zürich,53,Activités de poste et de courrier,336.0,7279.0
+2023,Zürich,55,Hébergement,362.0,7874.0
+2023,Zürich,56,Restauration,4206.0,41365.0
+2023,Zürich,58,Édition,456.0,6801.0
+2023,Zürich,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",1371.0,3951.0
+2023,Zürich,60,Programmation et diffusion,33.0,3629.0
+2023,Zürich,61,Télécommunications,189.0,8603.0
+2023,Zürich,62,"Programmation, conseil et autres activités informatiques",4879.0,47540.0
+2023,Zürich,63,Services d'information,437.0,5181.0
+2023,Zürich,64,"Activités des services financiers, hors assurance et caisses de retraite",1308.0,43715.0
+2023,Zürich,65,Assurance,236.0,21933.0
+2023,Zürich,66,Activités auxiliaires de services financiers et d'assurance,2329.0,25280.0
+2023,Zürich,68,Activités immobilières,3243.0,16589.0
+2023,Zürich,69,Activités juridiques et comptables,4652.0,24461.0
+2023,Zürich,70,"Activités des sièges sociaux, conseil de gestion",6554.0,52264.0
+2023,Zürich,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",5259.0,35094.0
+2023,Zürich,72,Recherche-développement scientifique,390.0,6369.0
+2023,Zürich,73,Publicité et études de marché,1385.0,8503.0
+2023,Zürich,74,"Autres activités spécialisées, scientifiques et techniques",5837.0,10947.0
+2023,Zürich,75,Activités vétérinaires,213.0,1117.0
+2023,Zürich,77,Activités de location et location-bail,313.0,2296.0
+2023,Zürich,78,Activités liées à l'emploi,649.0,33038.0
+2023,Zürich,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",456.0,4019.0
+2023,Zürich,80,Enquêtes et sécurité,174.0,4981.0
+2023,Zürich,81,Services relatifs aux bâtiments et aménagement paysager,3498.0,37673.0
+2023,Zürich,82,Activités administratives et autres activités de soutien aux entreprises,818.0,5776.0
+2023,Zürich,84,"Administration publique et défense, sécurité sociale obligatoire",943.0,35638.0
+2023,Zürich,85,Enseignement,7787.0,106528.0
+2023,Zürich,86,Activités pour la santé humaine,13065.0,87959.0
+2023,Zürich,87,Hébergement médico-social et social,623.0,35376.0
+2023,Zürich,88,Action sociale sans hébergement,2879.0,30509.0
+2023,Zürich,90,"Activités créatives, artistiques et de spectacle",3796.0,8237.0
+2023,Zürich,91,"Bibliothèques, archives, musées et autres activités culturelles",201.0,3189.0
+2023,Zürich,92,Organisation de jeux de hasard et d'argent,12.0,225.0
+2023,Zürich,93,"Activités sportives, récréatives et de loisirs",1742.0,13740.0
+2023,Zürich,94,Activités des organisations associatives,2370.0,21724.0
+2023,Zürich,95,Réparation d'ordinateurs et de biens personnels et domestiques,403.0,1096.0
+2023,Zürich,96,Autres services personnels,8050.0,14240.0
+2023,Bern / Berne,,Division économique - total,80883.0,673902.0
+2023,Bern / Berne,01,"Culture et production animale, chasse et services annexes",9889.0,30124.0
+2023,Bern / Berne,02,Sylviculture et exploitation forestière,208.0,838.0
+2023,Bern / Berne,03,Pêche et aquaculture,20.0,67.0
+2023,Bern / Berne,05,Extraction de houille et de lignite,0.0,0.0
+2023,Bern / Berne,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Bern / Berne,07,Extraction de minerais métalliques,0.0,0.0
+2023,Bern / Berne,08,Autres industries extractives,45.0,644.0
+2023,Bern / Berne,09,Services de soutien aux industries extractives,0.0,0.0
+2023,Bern / Berne,10,Industries alimentaires,718.0,11968.0
+2023,Bern / Berne,11,Fabrication de boissons,69.0,461.0
+2023,Bern / Berne,12,Fabrication de produits à base de tabac,0.0,0.0
+2023,Bern / Berne,13,Fabrication de textiles,114.0,983.0
+2023,Bern / Berne,14,Industrie de l'habillement,201.0,434.0
+2023,Bern / Berne,15,Industrie du cuir et de la chaussure,40.0,122.0
+2023,Bern / Berne,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",1039.0,5641.0
+2023,Bern / Berne,17,Industrie du papier et du carton,22.0,833.0
+2023,Bern / Berne,18,Imprimerie et reproduction d'enregistrements,207.0,1806.0
+2023,Bern / Berne,19,Cokéfaction et raffinage,0.0,0.0
+2023,Bern / Berne,20,Industrie chimique,66.0,2017.0
+2023,Bern / Berne,21,Industrie pharmaceutique,17.0,2455.0
+2023,Bern / Berne,22,Fabrication de produits en caoutchouc et en plastique,74.0,2024.0
+2023,Bern / Berne,23,Fabrication d'autres produits minéraux non métalliques,177.0,2135.0
+2023,Bern / Berne,24,Métallurgie,42.0,1107.0
+2023,Bern / Berne,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",1000.0,12368.0
+2023,Bern / Berne,26,"Fabrication de produits informatiques, électroniques et optiques",231.0,13271.0
+2023,Bern / Berne,27,Fabrication d'équipements électriques,73.0,2022.0
+2023,Bern / Berne,28,Fabrication de machines et équipements n.c.a.,279.0,12548.0
+2023,Bern / Berne,29,Industrie automobile,39.0,471.0
+2023,Bern / Berne,30,Fabrication d'autres matériels de transport,35.0,1227.0
+2023,Bern / Berne,31,Fabrication de meubles,113.0,1449.0
+2023,Bern / Berne,32,Autres industries manufacturières,410.0,3697.0
+2023,Bern / Berne,33,Réparation et installation de machines et d'équipements,355.0,2777.0
+2023,Bern / Berne,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",178.0,4016.0
+2023,Bern / Berne,36,"Captage, traitement et distribution d'eau",61.0,318.0
+2023,Bern / Berne,37,Collecte et traitement des eaux usées,77.0,490.0
+2023,Bern / Berne,38,"Collecte, traitement et élimination des déchets, récupération",136.0,1749.0
+2023,Bern / Berne,39,Dépollution et autres services de gestion des déchets,6.0,39.0
+2023,Bern / Berne,41,Construction de bâtiments,895.0,9663.0
+2023,Bern / Berne,42,Génie civil,151.0,3247.0
+2023,Bern / Berne,43,Travaux de construction spécialisés,4515.0,28903.0
+2023,Bern / Berne,45,Commerce et réparation d'automobiles et de motocycles,1992.0,10598.0
+2023,Bern / Berne,46,"Commerce de gros, à l'exception des automobiles et des motocycles",1614.0,18773.0
+2023,Bern / Berne,47,"Commerce de détail, à l'exception des automobiles et des motocycles",5462.0,39271.0
+2023,Bern / Berne,49,Transports terrestres et transport par conduites,1118.0,20333.0
+2023,Bern / Berne,50,Transports par eau,7.0,160.0
+2023,Bern / Berne,51,Transports aériens,19.0,139.0
+2023,Bern / Berne,52,Entreposage et services auxiliaires des transports,214.0,6065.0
+2023,Bern / Berne,53,Activités de poste et de courrier,278.0,7310.0
+2023,Bern / Berne,55,Hébergement,825.0,11783.0
+2023,Bern / Berne,56,Restauration,2855.0,20140.0
+2023,Bern / Berne,58,Édition,190.0,1791.0
+2023,Bern / Berne,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",433.0,1084.0
+2023,Bern / Berne,60,Programmation et diffusion,21.0,685.0
+2023,Bern / Berne,61,Télécommunications,105.0,5940.0
+2023,Bern / Berne,62,"Programmation, conseil et autres activités informatiques",1718.0,12215.0
+2023,Bern / Berne,63,Services d'information,100.0,1335.0
+2023,Bern / Berne,64,"Activités des services financiers, hors assurance et caisses de retraite",568.0,9176.0
+2023,Bern / Berne,65,Assurance,138.0,6278.0
+2023,Bern / Berne,66,Activités auxiliaires de services financiers et d'assurance,608.0,6006.0
+2023,Bern / Berne,68,Activités immobilières,1661.0,7261.0
+2023,Bern / Berne,69,Activités juridiques et comptables,2074.0,8653.0
+2023,Bern / Berne,70,"Activités des sièges sociaux, conseil de gestion",2277.0,11770.0
+2023,Bern / Berne,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",2441.0,16451.0
+2023,Bern / Berne,72,Recherche-développement scientifique,138.0,1857.0
+2023,Bern / Berne,73,Publicité et études de marché,451.0,2304.0
+2023,Bern / Berne,74,"Autres activités spécialisées, scientifiques et techniques",2278.0,3817.0
+2023,Bern / Berne,75,Activités vétérinaires,208.0,2121.0
+2023,Bern / Berne,77,Activités de location et location-bail,227.0,1185.0
+2023,Bern / Berne,78,Activités liées à l'emploi,220.0,8984.0
+2023,Bern / Berne,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",254.0,1290.0
+2023,Bern / Berne,80,Enquêtes et sécurité,87.0,2802.0
+2023,Bern / Berne,81,Services relatifs aux bâtiments et aménagement paysager,2058.0,15415.0
+2023,Bern / Berne,82,Activités administratives et autres activités de soutien aux entreprises,344.0,2388.0
+2023,Bern / Berne,84,"Administration publique et défense, sécurité sociale obligatoire",1115.0,45648.0
+2023,Bern / Berne,85,Enseignement,4251.0,48827.0
+2023,Bern / Berne,86,Activités pour la santé humaine,7867.0,59037.0
+2023,Bern / Berne,87,Hébergement médico-social et social,642.0,31660.0
+2023,Bern / Berne,88,Action sociale sans hébergement,1629.0,17055.0
+2023,Bern / Berne,90,"Activités créatives, artistiques et de spectacle",1995.0,3973.0
+2023,Bern / Berne,91,"Bibliothèques, archives, musées et autres activités culturelles",167.0,2135.0
+2023,Bern / Berne,92,Organisation de jeux de hasard et d'argent,9.0,262.0
+2023,Bern / Berne,93,"Activités sportives, récréatives et de loisirs",1318.0,9003.0
+2023,Bern / Berne,94,Activités des organisations associatives,2067.0,19964.0
+2023,Bern / Berne,95,Réparation d'ordinateurs et de biens personnels et domestiques,333.0,661.0
+2023,Bern / Berne,96,Autres services personnels,5005.0,8383.0
+2023,Luzern,,Division économique - total,33840.0,272217.0
+2023,Luzern,01,"Culture et production animale, chasse et services annexes",4393.0,13061.0
+2023,Luzern,02,Sylviculture et exploitation forestière,59.0,195.0
+2023,Luzern,03,Pêche et aquaculture,9.0,27.0
+2023,Luzern,05,Extraction de houille et de lignite,0.0,0.0
+2023,Luzern,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Luzern,07,Extraction de minerais métalliques,0.0,0.0
+2023,Luzern,08,Autres industries extractives,11.0,142.0
+2023,Luzern,09,Services de soutien aux industries extractives,0.0,0.0
+2023,Luzern,10,Industries alimentaires,253.0,5729.0
+2023,Luzern,11,Fabrication de boissons,37.0,561.0
+2023,Luzern,12,Fabrication de produits à base de tabac,,449.0
+2023,Luzern,13,Fabrication de textiles,45.0,312.0
+2023,Luzern,14,Industrie de l'habillement,84.0,172.0
+2023,Luzern,15,Industrie du cuir et de la chaussure,13.0,42.0
+2023,Luzern,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",368.0,3738.0
+2023,Luzern,17,Industrie du papier et du carton,10.0,557.0
+2023,Luzern,18,Imprimerie et reproduction d'enregistrements,83.0,784.0
+2023,Luzern,19,Cokéfaction et raffinage,0.0,0.0
+2023,Luzern,20,Industrie chimique,48.0,1204.0
+2023,Luzern,21,Industrie pharmaceutique,9.0,1343.0
+2023,Luzern,22,Fabrication de produits en caoutchouc et en plastique,35.0,1022.0
+2023,Luzern,23,Fabrication d'autres produits minéraux non métalliques,67.0,1206.0
+2023,Luzern,24,Métallurgie,5.0,1068.0
+2023,Luzern,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",289.0,3658.0
+2023,Luzern,26,"Fabrication de produits informatiques, électroniques et optiques",45.0,2096.0
+2023,Luzern,27,Fabrication d'équipements électriques,46.0,1646.0
+2023,Luzern,28,Fabrication de machines et équipements n.c.a.,119.0,5774.0
+2023,Luzern,29,Industrie automobile,15.0,265.0
+2023,Luzern,30,Fabrication d'autres matériels de transport,11.0,416.0
+2023,Luzern,31,Fabrication de meubles,51.0,800.0
+2023,Luzern,32,Autres industries manufacturières,171.0,1929.0
+2023,Luzern,33,Réparation et installation de machines et d'équipements,170.0,1757.0
+2023,Luzern,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",50.0,736.0
+2023,Luzern,36,"Captage, traitement et distribution d'eau",47.0,488.0
+2023,Luzern,37,Collecte et traitement des eaux usées,19.0,174.0
+2023,Luzern,38,"Collecte, traitement et élimination des déchets, récupération",52.0,690.0
+2023,Luzern,39,Dépollution et autres services de gestion des déchets,0.0,0.0
+2023,Luzern,41,Construction de bâtiments,421.0,5259.0
+2023,Luzern,42,Génie civil,71.0,1155.0
+2023,Luzern,43,Travaux de construction spécialisés,1993.0,14440.0
+2023,Luzern,45,Commerce et réparation d'automobiles et de motocycles,886.0,5296.0
+2023,Luzern,46,"Commerce de gros, à l'exception des automobiles et des motocycles",1044.0,13401.0
+2023,Luzern,47,"Commerce de détail, à l'exception des automobiles et des motocycles",2303.0,16100.0
+2023,Luzern,49,Transports terrestres et transport par conduites,470.0,5741.0
+2023,Luzern,50,Transports par eau,4.0,147.0
+2023,Luzern,51,Transports aériens,,11.0
+2023,Luzern,52,Entreposage et services auxiliaires des transports,81.0,3338.0
+2023,Luzern,53,Activités de poste et de courrier,101.0,2050.0
+2023,Luzern,55,Hébergement,219.0,4484.0
+2023,Luzern,56,Restauration,962.0,8172.0
+2023,Luzern,58,Édition,55.0,551.0
+2023,Luzern,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",165.0,368.0
+2023,Luzern,60,Programmation et diffusion,7.0,98.0
+2023,Luzern,61,Télécommunications,31.0,682.0
+2023,Luzern,62,"Programmation, conseil et autres activités informatiques",784.0,4928.0
+2023,Luzern,63,Services d'information,52.0,268.0
+2023,Luzern,64,"Activités des services financiers, hors assurance et caisses de retraite",353.0,3195.0
+2023,Luzern,65,Assurance,86.0,5027.0
+2023,Luzern,66,Activités auxiliaires de services financiers et d'assurance,325.0,2154.0
+2023,Luzern,68,Activités immobilières,1239.0,3984.0
+2023,Luzern,69,Activités juridiques et comptables,888.0,3334.0
+2023,Luzern,70,"Activités des sièges sociaux, conseil de gestion",1176.0,7655.0
+2023,Luzern,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",1186.0,6667.0
+2023,Luzern,72,Recherche-développement scientifique,65.0,1113.0
+2023,Luzern,73,Publicité et études de marché,269.0,1703.0
+2023,Luzern,74,"Autres activités spécialisées, scientifiques et techniques",1040.0,1846.0
+2023,Luzern,75,Activités vétérinaires,55.0,420.0
+2023,Luzern,77,Activités de location et location-bail,115.0,618.0
+2023,Luzern,78,Activités liées à l'emploi,95.0,3935.0
+2023,Luzern,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",113.0,960.0
+2023,Luzern,80,Enquêtes et sécurité,29.0,837.0
+2023,Luzern,81,Services relatifs aux bâtiments et aménagement paysager,762.0,5610.0
+2023,Luzern,82,Activités administratives et autres activités de soutien aux entreprises,143.0,689.0
+2023,Luzern,84,"Administration publique et défense, sécurité sociale obligatoire",327.0,9032.0
+2023,Luzern,85,Enseignement,1653.0,21118.0
+2023,Luzern,86,Activités pour la santé humaine,2945.0,22022.0
+2023,Luzern,87,Hébergement médico-social et social,158.0,10237.0
+2023,Luzern,88,Action sociale sans hébergement,575.0,6776.0
+2023,Luzern,90,"Activités créatives, artistiques et de spectacle",843.0,1941.0
+2023,Luzern,91,"Bibliothèques, archives, musées et autres activités culturelles",44.0,741.0
+2023,Luzern,92,Organisation de jeux de hasard et d'argent,,286.0
+2023,Luzern,93,"Activités sportives, récréatives et de loisirs",472.0,2812.0
+2023,Luzern,94,Activités des organisations associatives,593.0,5088.0
+2023,Luzern,95,Réparation d'ordinateurs et de biens personnels et domestiques,105.0,270.0
+2023,Luzern,96,Autres services personnels,1916.0,3617.0
+2023,Uri,,Division économique - total,2833.0,19586.0
+2023,Uri,01,"Culture et production animale, chasse et services annexes",525.0,1327.0
+2023,Uri,02,Sylviculture et exploitation forestière,11.0,63.0
+2023,Uri,03,Pêche et aquaculture,,37.0
+2023,Uri,05,Extraction de houille et de lignite,0.0,0.0
+2023,Uri,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Uri,07,Extraction de minerais métalliques,0.0,0.0
+2023,Uri,08,Autres industries extractives,8.0,109.0
+2023,Uri,09,Services de soutien aux industries extractives,0.0,0.0
+2023,Uri,10,Industries alimentaires,25.0,178.0
+2023,Uri,11,Fabrication de boissons,,
+2023,Uri,12,Fabrication de produits à base de tabac,0.0,0.0
+2023,Uri,13,Fabrication de textiles,,7.0
+2023,Uri,14,Industrie de l'habillement,8.0,15.0
+2023,Uri,15,Industrie du cuir et de la chaussure,,21.0
+2023,Uri,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",38.0,227.0
+2023,Uri,17,Industrie du papier et du carton,0.0,0.0
+2023,Uri,18,Imprimerie et reproduction d'enregistrements,10.0,76.0
+2023,Uri,19,Cokéfaction et raffinage,0.0,0.0
+2023,Uri,20,Industrie chimique,,7.0
+2023,Uri,21,Industrie pharmaceutique,,108.0
+2023,Uri,22,Fabrication de produits en caoutchouc et en plastique,7.0,569.0
+2023,Uri,23,Fabrication d'autres produits minéraux non métalliques,,
+2023,Uri,24,Métallurgie,,
+2023,Uri,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",37.0,603.0
+2023,Uri,26,"Fabrication de produits informatiques, électroniques et optiques",,131.0
+2023,Uri,27,Fabrication d'équipements électriques,,266.0
+2023,Uri,28,Fabrication de machines et équipements n.c.a.,7.0,289.0
+2023,Uri,29,Industrie automobile,0.0,0.0
+2023,Uri,30,Fabrication d'autres matériels de transport,0.0,0.0
+2023,Uri,31,Fabrication de meubles,7.0,48.0
+2023,Uri,32,Autres industries manufacturières,10.0,26.0
+2023,Uri,33,Réparation et installation de machines et d'équipements,11.0,67.0
+2023,Uri,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",12.0,362.0
+2023,Uri,36,"Captage, traitement et distribution d'eau",6.0,14.0
+2023,Uri,37,Collecte et traitement des eaux usées,,24.0
+2023,Uri,38,"Collecte, traitement et élimination des déchets, récupération",6.0,136.0
+2023,Uri,39,Dépollution et autres services de gestion des déchets,0.0,0.0
+2023,Uri,41,Construction de bâtiments,37.0,792.0
+2023,Uri,42,Génie civil,10.0,210.0
+2023,Uri,43,Travaux de construction spécialisés,133.0,855.0
+2023,Uri,45,Commerce et réparation d'automobiles et de motocycles,63.0,380.0
+2023,Uri,46,"Commerce de gros, à l'exception des automobiles et des motocycles",42.0,238.0
+2023,Uri,47,"Commerce de détail, à l'exception des automobiles et des motocycles",174.0,1138.0
+2023,Uri,49,Transports terrestres et transport par conduites,63.0,857.0
+2023,Uri,50,Transports par eau,,
+2023,Uri,51,Transports aériens,,24.0
+2023,Uri,52,Entreposage et services auxiliaires des transports,8.0,34.0
+2023,Uri,53,Activités de poste et de courrier,7.0,90.0
+2023,Uri,55,Hébergement,85.0,820.0
+2023,Uri,56,Restauration,147.0,942.0
+2023,Uri,58,Édition,,
+2023,Uri,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",,16.0
+2023,Uri,60,Programmation et diffusion,0.0,0.0
+2023,Uri,61,Télécommunications,,
+2023,Uri,62,"Programmation, conseil et autres activités informatiques",38.0,195.0
+2023,Uri,63,Services d'information,6.0,45.0
+2023,Uri,64,"Activités des services financiers, hors assurance et caisses de retraite",33.0,275.0
+2023,Uri,65,Assurance,7.0,17.0
+2023,Uri,66,Activités auxiliaires de services financiers et d'assurance,20.0,142.0
+2023,Uri,68,Activités immobilières,70.0,153.0
+2023,Uri,69,Activités juridiques et comptables,66.0,170.0
+2023,Uri,70,"Activités des sièges sociaux, conseil de gestion",54.0,108.0
+2023,Uri,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",98.0,454.0
+2023,Uri,72,Recherche-développement scientifique,,5.0
+2023,Uri,73,Publicité et études de marché,8.0,29.0
+2023,Uri,74,"Autres activités spécialisées, scientifiques et techniques",54.0,123.0
+2023,Uri,75,Activités vétérinaires,5.0,28.0
+2023,Uri,77,Activités de location et location-bail,7.0,28.0
+2023,Uri,78,Activités liées à l'emploi,,287.0
+2023,Uri,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",,67.0
+2023,Uri,80,Enquêtes et sécurité,6.0,60.0
+2023,Uri,81,Services relatifs aux bâtiments et aménagement paysager,50.0,466.0
+2023,Uri,82,Activités administratives et autres activités de soutien aux entreprises,6.0,10.0
+2023,Uri,84,"Administration publique et défense, sécurité sociale obligatoire",53.0,1017.0
+2023,Uri,85,Enseignement,127.0,1134.0
+2023,Uri,86,Activités pour la santé humaine,164.0,1203.0
+2023,Uri,87,Hébergement médico-social et social,11.0,872.0
+2023,Uri,88,Action sociale sans hébergement,40.0,538.0
+2023,Uri,90,"Activités créatives, artistiques et de spectacle",45.0,64.0
+2023,Uri,91,"Bibliothèques, archives, musées et autres activités culturelles",6.0,29.0
+2023,Uri,92,Organisation de jeux de hasard et d'argent,0.0,0.0
+2023,Uri,93,"Activités sportives, récréatives et de loisirs",60.0,186.0
+2023,Uri,94,Activités des organisations associatives,83.0,421.0
+2023,Uri,95,Réparation d'ordinateurs et de biens personnels et domestiques,10.0,15.0
+2023,Uri,96,Autres services personnels,149.0,280.0
+2023,Schwyz,,Division économique - total,16521.0,92155.0
+2023,Schwyz,01,"Culture et production animale, chasse et services annexes",1509.0,3984.0
+2023,Schwyz,02,Sylviculture et exploitation forestière,40.0,103.0
+2023,Schwyz,03,Pêche et aquaculture,6.0,
+2023,Schwyz,05,Extraction de houille et de lignite,0.0,0.0
+2023,Schwyz,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Schwyz,07,Extraction de minerais métalliques,0.0,0.0
+2023,Schwyz,08,Autres industries extractives,7.0,106.0
+2023,Schwyz,09,Services de soutien aux industries extractives,0.0,0.0
+2023,Schwyz,10,Industries alimentaires,111.0,1639.0
+2023,Schwyz,11,Fabrication de boissons,13.0,96.0
+2023,Schwyz,12,Fabrication de produits à base de tabac,0.0,0.0
+2023,Schwyz,13,Fabrication de textiles,21.0,141.0
+2023,Schwyz,14,Industrie de l'habillement,31.0,85.0
+2023,Schwyz,15,Industrie du cuir et de la chaussure,12.0,32.0
+2023,Schwyz,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",172.0,1242.0
+2023,Schwyz,17,Industrie du papier et du carton,4.0,59.0
+2023,Schwyz,18,Imprimerie et reproduction d'enregistrements,34.0,159.0
+2023,Schwyz,19,Cokéfaction et raffinage,0.0,0.0
+2023,Schwyz,20,Industrie chimique,28.0,1010.0
+2023,Schwyz,21,Industrie pharmaceutique,15.0,161.0
+2023,Schwyz,22,Fabrication de produits en caoutchouc et en plastique,24.0,554.0
+2023,Schwyz,23,Fabrication d'autres produits minéraux non métalliques,30.0,206.0
+2023,Schwyz,24,Métallurgie,5.0,75.0
+2023,Schwyz,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",171.0,2999.0
+2023,Schwyz,26,"Fabrication de produits informatiques, électroniques et optiques",42.0,808.0
+2023,Schwyz,27,Fabrication d'équipements électriques,24.0,376.0
+2023,Schwyz,28,Fabrication de machines et équipements n.c.a.,61.0,1679.0
+2023,Schwyz,29,Industrie automobile,7.0,71.0
+2023,Schwyz,30,Fabrication d'autres matériels de transport,9.0,38.0
+2023,Schwyz,31,Fabrication de meubles,19.0,316.0
+2023,Schwyz,32,Autres industries manufacturières,83.0,308.0
+2023,Schwyz,33,Réparation et installation de machines et d'équipements,100.0,582.0
+2023,Schwyz,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",25.0,612.0
+2023,Schwyz,36,"Captage, traitement et distribution d'eau",19.0,77.0
+2023,Schwyz,37,Collecte et traitement des eaux usées,14.0,100.0
+2023,Schwyz,38,"Collecte, traitement et élimination des déchets, récupération",21.0,239.0
+2023,Schwyz,39,Dépollution et autres services de gestion des déchets,,
+2023,Schwyz,41,Construction de bâtiments,266.0,2086.0
+2023,Schwyz,42,Génie civil,37.0,735.0
+2023,Schwyz,43,Travaux de construction spécialisés,1089.0,6114.0
+2023,Schwyz,45,Commerce et réparation d'automobiles et de motocycles,414.0,1704.0
+2023,Schwyz,46,"Commerce de gros, à l'exception des automobiles et des motocycles",676.0,4053.0
+2023,Schwyz,47,"Commerce de détail, à l'exception des automobiles et des motocycles",892.0,5337.0
+2023,Schwyz,49,Transports terrestres et transport par conduites,226.0,1963.0
+2023,Schwyz,50,Transports par eau,5.0,
+2023,Schwyz,51,Transports aériens,7.0,121.0
+2023,Schwyz,52,Entreposage et services auxiliaires des transports,37.0,399.0
+2023,Schwyz,53,Activités de poste et de courrier,38.0,287.0
+2023,Schwyz,55,Hébergement,99.0,1569.0
+2023,Schwyz,56,Restauration,552.0,2995.0
+2023,Schwyz,58,Édition,35.0,285.0
+2023,Schwyz,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",47.0,77.0
+2023,Schwyz,60,Programmation et diffusion,0.0,0.0
+2023,Schwyz,61,Télécommunications,23.0,105.0
+2023,Schwyz,62,"Programmation, conseil et autres activités informatiques",634.0,2071.0
+2023,Schwyz,63,Services d'information,33.0,102.0
+2023,Schwyz,64,"Activités des services financiers, hors assurance et caisses de retraite",409.0,1911.0
+2023,Schwyz,65,Assurance,25.0,130.0
+2023,Schwyz,66,Activités auxiliaires de services financiers et d'assurance,470.0,2434.0
+2023,Schwyz,68,Activités immobilières,708.0,1660.0
+2023,Schwyz,69,Activités juridiques et comptables,529.0,1473.0
+2023,Schwyz,70,"Activités des sièges sociaux, conseil de gestion",1138.0,2533.0
+2023,Schwyz,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",591.0,2704.0
+2023,Schwyz,72,Recherche-développement scientifique,51.0,368.0
+2023,Schwyz,73,Publicité et études de marché,128.0,295.0
+2023,Schwyz,74,"Autres activités spécialisées, scientifiques et techniques",347.0,577.0
+2023,Schwyz,75,Activités vétérinaires,38.0,318.0
+2023,Schwyz,77,Activités de location et location-bail,53.0,119.0
+2023,Schwyz,78,Activités liées à l'emploi,70.0,3936.0
+2023,Schwyz,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",51.0,972.0
+2023,Schwyz,80,Enquêtes et sécurité,28.0,250.0
+2023,Schwyz,81,Services relatifs aux bâtiments et aménagement paysager,446.0,1801.0
+2023,Schwyz,82,Activités administratives et autres activités de soutien aux entreprises,87.0,468.0
+2023,Schwyz,84,"Administration publique et défense, sécurité sociale obligatoire",126.0,2520.0
+2023,Schwyz,85,Enseignement,620.0,4643.0
+2023,Schwyz,86,Activités pour la santé humaine,1003.0,6071.0
+2023,Schwyz,87,Hébergement médico-social et social,46.0,3139.0
+2023,Schwyz,88,Action sociale sans hébergement,216.0,1650.0
+2023,Schwyz,90,"Activités créatives, artistiques et de spectacle",209.0,293.0
+2023,Schwyz,91,"Bibliothèques, archives, musées et autres activités culturelles",11.0,131.0
+2023,Schwyz,92,Organisation de jeux de hasard et d'argent,,128.0
+2023,Schwyz,93,"Activités sportives, récréatives et de loisirs",231.0,937.0
+2023,Schwyz,94,Activités des organisations associatives,194.0,1427.0
+2023,Schwyz,95,Réparation d'ordinateurs et de biens personnels et domestiques,43.0,106.0
+2023,Schwyz,96,Autres services personnels,882.0,1255.0
+2023,Obwalden,,Division économique - total,3772.0,23646.0
+2023,Obwalden,01,"Culture et production animale, chasse et services annexes",613.0,1572.0
+2023,Obwalden,02,Sylviculture et exploitation forestière,19.0,153.0
+2023,Obwalden,03,Pêche et aquaculture,0.0,0.0
+2023,Obwalden,05,Extraction de houille et de lignite,0.0,0.0
+2023,Obwalden,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Obwalden,07,Extraction de minerais métalliques,0.0,0.0
+2023,Obwalden,08,Autres industries extractives,4.0,101.0
+2023,Obwalden,09,Services de soutien aux industries extractives,0.0,0.0
+2023,Obwalden,10,Industries alimentaires,43.0,788.0
+2023,Obwalden,11,Fabrication de boissons,,
+2023,Obwalden,12,Fabrication de produits à base de tabac,0.0,0.0
+2023,Obwalden,13,Fabrication de textiles,8.0,9.0
+2023,Obwalden,14,Industrie de l'habillement,10.0,12.0
+2023,Obwalden,15,Industrie du cuir et de la chaussure,,7.0
+2023,Obwalden,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",47.0,417.0
+2023,Obwalden,17,Industrie du papier et du carton,0.0,0.0
+2023,Obwalden,18,Imprimerie et reproduction d'enregistrements,,118.0
+2023,Obwalden,19,Cokéfaction et raffinage,0.0,0.0
+2023,Obwalden,20,Industrie chimique,7.0,38.0
+2023,Obwalden,21,Industrie pharmaceutique,,
+2023,Obwalden,22,Fabrication de produits en caoutchouc et en plastique,,182.0
+2023,Obwalden,23,Fabrication d'autres produits minéraux non métalliques,8.0,80.0
+2023,Obwalden,24,Métallurgie,,8.0
+2023,Obwalden,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",34.0,366.0
+2023,Obwalden,26,"Fabrication de produits informatiques, électroniques et optiques",7.0,18.0
+2023,Obwalden,27,Fabrication d'équipements électriques,8.0,1213.0
+2023,Obwalden,28,Fabrication de machines et équipements n.c.a.,7.0,534.0
+2023,Obwalden,29,Industrie automobile,5.0,61.0
+2023,Obwalden,30,Fabrication d'autres matériels de transport,,151.0
+2023,Obwalden,31,Fabrication de meubles,13.0,176.0
+2023,Obwalden,32,Autres industries manufacturières,18.0,47.0
+2023,Obwalden,33,Réparation et installation de machines et d'équipements,13.0,44.0
+2023,Obwalden,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",12.0,147.0
+2023,Obwalden,36,"Captage, traitement et distribution d'eau",5.0,43.0
+2023,Obwalden,37,Collecte et traitement des eaux usées,4.0,33.0
+2023,Obwalden,38,"Collecte, traitement et élimination des déchets, récupération",,14.0
+2023,Obwalden,39,Dépollution et autres services de gestion des déchets,,
+2023,Obwalden,41,Construction de bâtiments,41.0,548.0
+2023,Obwalden,42,Génie civil,7.0,321.0
+2023,Obwalden,43,Travaux de construction spécialisés,213.0,1470.0
+2023,Obwalden,45,Commerce et réparation d'automobiles et de motocycles,91.0,400.0
+2023,Obwalden,46,"Commerce de gros, à l'exception des automobiles et des motocycles",110.0,611.0
+2023,Obwalden,47,"Commerce de détail, à l'exception des automobiles et des motocycles",202.0,969.0
+2023,Obwalden,49,Transports terrestres et transport par conduites,56.0,796.0
+2023,Obwalden,50,Transports par eau,,
+2023,Obwalden,51,Transports aériens,,56.0
+2023,Obwalden,52,Entreposage et services auxiliaires des transports,6.0,16.0
+2023,Obwalden,53,Activités de poste et de courrier,10.0,61.0
+2023,Obwalden,55,Hébergement,84.0,1292.0
+2023,Obwalden,56,Restauration,113.0,797.0
+2023,Obwalden,58,Édition,8.0,18.0
+2023,Obwalden,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",9.0,
+2023,Obwalden,60,Programmation et diffusion,,
+2023,Obwalden,61,Télécommunications,,
+2023,Obwalden,62,"Programmation, conseil et autres activités informatiques",86.0,488.0
+2023,Obwalden,63,Services d'information,7.0,10.0
+2023,Obwalden,64,"Activités des services financiers, hors assurance et caisses de retraite",91.0,456.0
+2023,Obwalden,65,Assurance,10.0,33.0
+2023,Obwalden,66,Activités auxiliaires de services financiers et d'assurance,36.0,129.0
+2023,Obwalden,68,Activités immobilières,114.0,289.0
+2023,Obwalden,69,Activités juridiques et comptables,91.0,234.0
+2023,Obwalden,70,"Activités des sièges sociaux, conseil de gestion",168.0,372.0
+2023,Obwalden,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",133.0,736.0
+2023,Obwalden,72,Recherche-développement scientifique,8.0,64.0
+2023,Obwalden,73,Publicité et études de marché,20.0,58.0
+2023,Obwalden,74,"Autres activités spécialisées, scientifiques et techniques",75.0,134.0
+2023,Obwalden,75,Activités vétérinaires,,23.0
+2023,Obwalden,77,Activités de location et location-bail,15.0,342.0
+2023,Obwalden,78,Activités liées à l'emploi,7.0,137.0
+2023,Obwalden,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",17.0,89.0
+2023,Obwalden,80,Enquêtes et sécurité,,
+2023,Obwalden,81,Services relatifs aux bâtiments et aménagement paysager,83.0,521.0
+2023,Obwalden,82,Activités administratives et autres activités de soutien aux entreprises,7.0,11.0
+2023,Obwalden,84,"Administration publique et défense, sécurité sociale obligatoire",49.0,876.0
+2023,Obwalden,85,Enseignement,139.0,1370.0
+2023,Obwalden,86,Activités pour la santé humaine,280.0,1258.0
+2023,Obwalden,87,Hébergement médico-social et social,13.0,858.0
+2023,Obwalden,88,Action sociale sans hébergement,53.0,419.0
+2023,Obwalden,90,"Activités créatives, artistiques et de spectacle",53.0,74.0
+2023,Obwalden,91,"Bibliothèques, archives, musées et autres activités culturelles",7.0,27.0
+2023,Obwalden,92,Organisation de jeux de hasard et d'argent,0.0,0.0
+2023,Obwalden,93,"Activités sportives, récréatives et de loisirs",90.0,284.0
+2023,Obwalden,94,Activités des organisations associatives,63.0,357.0
+2023,Obwalden,95,Réparation d'ordinateurs et de biens personnels et domestiques,11.0,22.0
+2023,Obwalden,96,Autres services personnels,176.0,240.0
+2023,Nidwalden,,Division économique - total,4269.0,25421.0
+2023,Nidwalden,01,"Culture et production animale, chasse et services annexes",404.0,1110.0
+2023,Nidwalden,02,Sylviculture et exploitation forestière,12.0,66.0
+2023,Nidwalden,03,Pêche et aquaculture,,
+2023,Nidwalden,05,Extraction de houille et de lignite,0.0,0.0
+2023,Nidwalden,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Nidwalden,07,Extraction de minerais métalliques,0.0,0.0
+2023,Nidwalden,08,Autres industries extractives,6.0,63.0
+2023,Nidwalden,09,Services de soutien aux industries extractives,0.0,0.0
+2023,Nidwalden,10,Industries alimentaires,33.0,245.0
+2023,Nidwalden,11,Fabrication de boissons,,13.0
+2023,Nidwalden,12,Fabrication de produits à base de tabac,0.0,0.0
+2023,Nidwalden,13,Fabrication de textiles,8.0,32.0
+2023,Nidwalden,14,Industrie de l'habillement,7.0,15.0
+2023,Nidwalden,15,Industrie du cuir et de la chaussure,4.0,6.0
+2023,Nidwalden,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",45.0,398.0
+2023,Nidwalden,17,Industrie du papier et du carton,,58.0
+2023,Nidwalden,18,Imprimerie et reproduction d'enregistrements,9.0,144.0
+2023,Nidwalden,19,Cokéfaction et raffinage,0.0,0.0
+2023,Nidwalden,20,Industrie chimique,4.0,56.0
+2023,Nidwalden,21,Industrie pharmaceutique,4.0,7.0
+2023,Nidwalden,22,Fabrication de produits en caoutchouc et en plastique,,41.0
+2023,Nidwalden,23,Fabrication d'autres produits minéraux non métalliques,8.0,241.0
+2023,Nidwalden,24,Métallurgie,,4.0
+2023,Nidwalden,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",36.0,441.0
+2023,Nidwalden,26,"Fabrication de produits informatiques, électroniques et optiques",6.0,116.0
+2023,Nidwalden,27,Fabrication d'équipements électriques,6.0,36.0
+2023,Nidwalden,28,Fabrication de machines et équipements n.c.a.,9.0,65.0
+2023,Nidwalden,29,Industrie automobile,4.0,35.0
+2023,Nidwalden,30,Fabrication d'autres matériels de transport,9.0,2667.0
+2023,Nidwalden,31,Fabrication de meubles,4.0,24.0
+2023,Nidwalden,32,Autres industries manufacturières,19.0,44.0
+2023,Nidwalden,33,Réparation et installation de machines et d'équipements,34.0,397.0
+2023,Nidwalden,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",10.0,137.0
+2023,Nidwalden,36,"Captage, traitement et distribution d'eau",,
+2023,Nidwalden,37,Collecte et traitement des eaux usées,4.0,14.0
+2023,Nidwalden,38,"Collecte, traitement et élimination des déchets, récupération",5.0,33.0
+2023,Nidwalden,39,Dépollution et autres services de gestion des déchets,0.0,0.0
+2023,Nidwalden,41,Construction de bâtiments,59.0,302.0
+2023,Nidwalden,42,Génie civil,5.0,137.0
+2023,Nidwalden,43,Travaux de construction spécialisés,226.0,1397.0
+2023,Nidwalden,45,Commerce et réparation d'automobiles et de motocycles,85.0,407.0
+2023,Nidwalden,46,"Commerce de gros, à l'exception des automobiles et des motocycles",178.0,926.0
+2023,Nidwalden,47,"Commerce de détail, à l'exception des automobiles et des motocycles",254.0,1513.0
+2023,Nidwalden,49,Transports terrestres et transport par conduites,51.0,736.0
+2023,Nidwalden,50,Transports par eau,,28.0
+2023,Nidwalden,51,Transports aériens,4.0,13.0
+2023,Nidwalden,52,Entreposage et services auxiliaires des transports,23.0,135.0
+2023,Nidwalden,53,Activités de poste et de courrier,6.0,68.0
+2023,Nidwalden,55,Hébergement,44.0,838.0
+2023,Nidwalden,56,Restauration,114.0,778.0
+2023,Nidwalden,58,Édition,9.0,25.0
+2023,Nidwalden,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",13.0,25.0
+2023,Nidwalden,60,Programmation et diffusion,0.0,0.0
+2023,Nidwalden,61,Télécommunications,5.0,32.0
+2023,Nidwalden,62,"Programmation, conseil et autres activités informatiques",111.0,238.0
+2023,Nidwalden,63,Services d'information,7.0,33.0
+2023,Nidwalden,64,"Activités des services financiers, hors assurance et caisses de retraite",130.0,575.0
+2023,Nidwalden,65,Assurance,9.0,72.0
+2023,Nidwalden,66,Activités auxiliaires de services financiers et d'assurance,74.0,230.0
+2023,Nidwalden,68,Activités immobilières,206.0,488.0
+2023,Nidwalden,69,Activités juridiques et comptables,152.0,352.0
+2023,Nidwalden,70,"Activités des sièges sociaux, conseil de gestion",216.0,647.0
+2023,Nidwalden,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",199.0,838.0
+2023,Nidwalden,72,Recherche-développement scientifique,12.0,24.0
+2023,Nidwalden,73,Publicité et études de marché,35.0,404.0
+2023,Nidwalden,74,"Autres activités spécialisées, scientifiques et techniques",90.0,259.0
+2023,Nidwalden,75,Activités vétérinaires,5.0,24.0
+2023,Nidwalden,77,Activités de location et location-bail,18.0,118.0
+2023,Nidwalden,78,Activités liées à l'emploi,13.0,305.0
+2023,Nidwalden,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",19.0,49.0
+2023,Nidwalden,80,Enquêtes et sécurité,,26.0
+2023,Nidwalden,81,Services relatifs aux bâtiments et aménagement paysager,94.0,387.0
+2023,Nidwalden,82,Activités administratives et autres activités de soutien aux entreprises,27.0,72.0
+2023,Nidwalden,84,"Administration publique et défense, sécurité sociale obligatoire",57.0,870.0
+2023,Nidwalden,85,Enseignement,174.0,1352.0
+2023,Nidwalden,86,Activités pour la santé humaine,331.0,1618.0
+2023,Nidwalden,87,Hébergement médico-social et social,13.0,916.0
+2023,Nidwalden,88,Action sociale sans hébergement,57.0,362.0
+2023,Nidwalden,90,"Activités créatives, artistiques et de spectacle",68.0,106.0
+2023,Nidwalden,91,"Bibliothèques, archives, musées et autres activités culturelles",,14.0
+2023,Nidwalden,92,Organisation de jeux de hasard et d'argent,,
+2023,Nidwalden,93,"Activités sportives, récréatives et de loisirs",71.0,259.0
+2023,Nidwalden,94,Activités des organisations associatives,78.0,494.0
+2023,Nidwalden,95,Réparation d'ordinateurs et de biens personnels et domestiques,14.0,49.0
+2023,Nidwalden,96,Autres services personnels,205.0,368.0
+2023,Glarus,,Division économique - total,3420.0,23131.0
+2023,Glarus,01,"Culture et production animale, chasse et services annexes",346.0,926.0
+2023,Glarus,02,Sylviculture et exploitation forestière,11.0,66.0
+2023,Glarus,03,Pêche et aquaculture,,
+2023,Glarus,05,Extraction de houille et de lignite,0.0,0.0
+2023,Glarus,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Glarus,07,Extraction de minerais métalliques,0.0,0.0
+2023,Glarus,08,Autres industries extractives,,
+2023,Glarus,09,Services de soutien aux industries extractives,0.0,0.0
+2023,Glarus,10,Industries alimentaires,44.0,1012.0
+2023,Glarus,11,Fabrication de boissons,,51.0
+2023,Glarus,12,Fabrication de produits à base de tabac,0.0,0.0
+2023,Glarus,13,Fabrication de textiles,9.0,167.0
+2023,Glarus,14,Industrie de l'habillement,7.0,9.0
+2023,Glarus,15,Industrie du cuir et de la chaussure,0.0,0.0
+2023,Glarus,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",45.0,266.0
+2023,Glarus,17,Industrie du papier et du carton,5.0,84.0
+2023,Glarus,18,Imprimerie et reproduction d'enregistrements,10.0,66.0
+2023,Glarus,19,Cokéfaction et raffinage,0.0,0.0
+2023,Glarus,20,Industrie chimique,4.0,31.0
+2023,Glarus,21,Industrie pharmaceutique,4.0,121.0
+2023,Glarus,22,Fabrication de produits en caoutchouc et en plastique,11.0,851.0
+2023,Glarus,23,Fabrication d'autres produits minéraux non métalliques,12.0,504.0
+2023,Glarus,24,Métallurgie,,208.0
+2023,Glarus,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",43.0,414.0
+2023,Glarus,26,"Fabrication de produits informatiques, électroniques et optiques",6.0,58.0
+2023,Glarus,27,Fabrication d'équipements électriques,4.0,51.0
+2023,Glarus,28,Fabrication de machines et équipements n.c.a.,17.0,754.0
+2023,Glarus,29,Industrie automobile,,8.0
+2023,Glarus,30,Fabrication d'autres matériels de transport,,101.0
+2023,Glarus,31,Fabrication de meubles,9.0,162.0
+2023,Glarus,32,Autres industries manufacturières,23.0,92.0
+2023,Glarus,33,Réparation et installation de machines et d'équipements,22.0,116.0
+2023,Glarus,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",20.0,301.0
+2023,Glarus,36,"Captage, traitement et distribution d'eau",,
+2023,Glarus,37,Collecte et traitement des eaux usées,,16.0
+2023,Glarus,38,"Collecte, traitement et élimination des déchets, récupération",10.0,208.0
+2023,Glarus,39,Dépollution et autres services de gestion des déchets,0.0,0.0
+2023,Glarus,41,Construction de bâtiments,67.0,1013.0
+2023,Glarus,42,Génie civil,11.0,152.0
+2023,Glarus,43,Travaux de construction spécialisés,248.0,1153.0
+2023,Glarus,45,Commerce et réparation d'automobiles et de motocycles,98.0,392.0
+2023,Glarus,46,"Commerce de gros, à l'exception des automobiles et des motocycles",90.0,795.0
+2023,Glarus,47,"Commerce de détail, à l'exception des automobiles et des motocycles",249.0,1508.0
+2023,Glarus,49,Transports terrestres et transport par conduites,60.0,536.0
+2023,Glarus,50,Transports par eau,0.0,0.0
+2023,Glarus,51,Transports aériens,,30.0
+2023,Glarus,52,Entreposage et services auxiliaires des transports,9.0,268.0
+2023,Glarus,53,Activités de poste et de courrier,15.0,169.0
+2023,Glarus,55,Hébergement,58.0,302.0
+2023,Glarus,56,Restauration,137.0,599.0
+2023,Glarus,58,Édition,5.0,43.0
+2023,Glarus,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",10.0,22.0
+2023,Glarus,60,Programmation et diffusion,,
+2023,Glarus,61,Télécommunications,,14.0
+2023,Glarus,62,"Programmation, conseil et autres activités informatiques",56.0,193.0
+2023,Glarus,63,Services d'information,,8.0
+2023,Glarus,64,"Activités des services financiers, hors assurance et caisses de retraite",41.0,597.0
+2023,Glarus,65,Assurance,9.0,134.0
+2023,Glarus,66,Activités auxiliaires de services financiers et d'assurance,31.0,158.0
+2023,Glarus,68,Activités immobilières,91.0,246.0
+2023,Glarus,69,Activités juridiques et comptables,84.0,276.0
+2023,Glarus,70,"Activités des sièges sociaux, conseil de gestion",57.0,156.0
+2023,Glarus,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",129.0,539.0
+2023,Glarus,72,Recherche-développement scientifique,,7.0
+2023,Glarus,73,Publicité et études de marché,23.0,67.0
+2023,Glarus,74,"Autres activités spécialisées, scientifiques et techniques",59.0,71.0
+2023,Glarus,75,Activités vétérinaires,4.0,34.0
+2023,Glarus,77,Activités de location et location-bail,12.0,40.0
+2023,Glarus,78,Activités liées à l'emploi,7.0,93.0
+2023,Glarus,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",12.0,40.0
+2023,Glarus,80,Enquêtes et sécurité,,24.0
+2023,Glarus,81,Services relatifs aux bâtiments et aménagement paysager,91.0,568.0
+2023,Glarus,82,Activités administratives et autres activités de soutien aux entreprises,13.0,79.0
+2023,Glarus,84,"Administration publique et défense, sécurité sociale obligatoire",36.0,630.0
+2023,Glarus,85,Enseignement,156.0,1458.0
+2023,Glarus,86,Activités pour la santé humaine,250.0,1592.0
+2023,Glarus,87,Hébergement médico-social et social,26.0,1026.0
+2023,Glarus,88,Action sociale sans hébergement,67.0,420.0
+2023,Glarus,90,"Activités créatives, artistiques et de spectacle",56.0,80.0
+2023,Glarus,91,"Bibliothèques, archives, musées et autres activités culturelles",7.0,45.0
+2023,Glarus,92,Organisation de jeux de hasard et d'argent,0.0,0.0
+2023,Glarus,93,"Activités sportives, récréatives et de loisirs",51.0,279.0
+2023,Glarus,94,Activités des organisations associatives,71.0,293.0
+2023,Glarus,95,Réparation d'ordinateurs et de biens personnels et domestiques,9.0,12.0
+2023,Glarus,96,Autres services personnels,224.0,308.0
+2023,Zug,,Division économique - total,20321.0,131705.0
+2023,Zug,01,"Culture et production animale, chasse et services annexes",554.0,1742.0
+2023,Zug,02,Sylviculture et exploitation forestière,17.0,79.0
+2023,Zug,03,Pêche et aquaculture,4.0,7.0
+2023,Zug,05,Extraction de houille et de lignite,0.0,0.0
+2023,Zug,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Zug,07,Extraction de minerais métalliques,0.0,0.0
+2023,Zug,08,Autres industries extractives,5.0,33.0
+2023,Zug,09,Services de soutien aux industries extractives,,
+2023,Zug,10,Industries alimentaires,84.0,1232.0
+2023,Zug,11,Fabrication de boissons,15.0,87.0
+2023,Zug,12,Fabrication de produits à base de tabac,,4.0
+2023,Zug,13,Fabrication de textiles,12.0,31.0
+2023,Zug,14,Industrie de l'habillement,33.0,124.0
+2023,Zug,15,Industrie du cuir et de la chaussure,,4.0
+2023,Zug,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",105.0,905.0
+2023,Zug,17,Industrie du papier et du carton,,35.0
+2023,Zug,18,Imprimerie et reproduction d'enregistrements,35.0,291.0
+2023,Zug,19,Cokéfaction et raffinage,0.0,0.0
+2023,Zug,20,Industrie chimique,33.0,175.0
+2023,Zug,21,Industrie pharmaceutique,40.0,728.0
+2023,Zug,22,Fabrication de produits en caoutchouc et en plastique,13.0,141.0
+2023,Zug,23,Fabrication d'autres produits minéraux non métalliques,24.0,192.0
+2023,Zug,24,Métallurgie,9.0,93.0
+2023,Zug,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",95.0,656.0
+2023,Zug,26,"Fabrication de produits informatiques, électroniques et optiques",59.0,5692.0
+2023,Zug,27,Fabrication d'équipements électriques,31.0,1345.0
+2023,Zug,28,Fabrication de machines et équipements n.c.a.,64.0,988.0
+2023,Zug,29,Industrie automobile,5.0,10.0
+2023,Zug,30,Fabrication d'autres matériels de transport,7.0,30.0
+2023,Zug,31,Fabrication de meubles,15.0,115.0
+2023,Zug,32,Autres industries manufacturières,91.0,613.0
+2023,Zug,33,Réparation et installation de machines et d'équipements,48.0,246.0
+2023,Zug,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",33.0,620.0
+2023,Zug,36,"Captage, traitement et distribution d'eau",8.0,38.0
+2023,Zug,37,Collecte et traitement des eaux usées,6.0,118.0
+2023,Zug,38,"Collecte, traitement et élimination des déchets, récupération",21.0,161.0
+2023,Zug,39,Dépollution et autres services de gestion des déchets,,
+2023,Zug,41,Construction de bâtiments,251.0,1731.0
+2023,Zug,42,Génie civil,26.0,479.0
+2023,Zug,43,Travaux de construction spécialisés,727.0,5077.0
+2023,Zug,45,Commerce et réparation d'automobiles et de motocycles,285.0,2365.0
+2023,Zug,46,"Commerce de gros, à l'exception des automobiles et des motocycles",1579.0,14693.0
+2023,Zug,47,"Commerce de détail, à l'exception des automobiles et des motocycles",921.0,5277.0
+2023,Zug,49,Transports terrestres et transport par conduites,187.0,1872.0
+2023,Zug,50,Transports par eau,52.0,1072.0
+2023,Zug,51,Transports aériens,4.0,31.0
+2023,Zug,52,Entreposage et services auxiliaires des transports,87.0,1718.0
+2023,Zug,53,Activités de poste et de courrier,33.0,372.0
+2023,Zug,55,Hébergement,47.0,620.0
+2023,Zug,56,Restauration,371.0,4537.0
+2023,Zug,58,Édition,57.0,464.0
+2023,Zug,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",79.0,316.0
+2023,Zug,60,Programmation et diffusion,7.0,65.0
+2023,Zug,61,Télécommunications,35.0,135.0
+2023,Zug,62,"Programmation, conseil et autres activités informatiques",1584.0,7093.0
+2023,Zug,63,Services d'information,114.0,433.0
+2023,Zug,64,"Activités des services financiers, hors assurance et caisses de retraite",1234.0,4946.0
+2023,Zug,65,Assurance,31.0,315.0
+2023,Zug,66,Activités auxiliaires de services financiers et d'assurance,895.0,4710.0
+2023,Zug,68,Activités immobilières,882.0,2516.0
+2023,Zug,69,Activités juridiques et comptables,1004.0,3302.0
+2023,Zug,70,"Activités des sièges sociaux, conseil de gestion",2121.0,7781.0
+2023,Zug,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",704.0,3338.0
+2023,Zug,72,Recherche-développement scientifique,147.0,1858.0
+2023,Zug,73,Publicité et études de marché,223.0,1513.0
+2023,Zug,74,"Autres activités spécialisées, scientifiques et techniques",552.0,977.0
+2023,Zug,75,Activités vétérinaires,26.0,205.0
+2023,Zug,77,Activités de location et location-bail,113.0,845.0
+2023,Zug,78,Activités liées à l'emploi,211.0,4721.0
+2023,Zug,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",82.0,498.0
+2023,Zug,80,Enquêtes et sécurité,27.0,304.0
+2023,Zug,81,Services relatifs aux bâtiments et aménagement paysager,373.0,3493.0
+2023,Zug,82,Activités administratives et autres activités de soutien aux entreprises,152.0,689.0
+2023,Zug,84,"Administration publique et défense, sécurité sociale obligatoire",116.0,2505.0
+2023,Zug,85,Enseignement,661.0,6363.0
+2023,Zug,86,Activités pour la santé humaine,1155.0,6205.0
+2023,Zug,87,Hébergement médico-social et social,41.0,2343.0
+2023,Zug,88,Action sociale sans hébergement,224.0,2069.0
+2023,Zug,90,"Activités créatives, artistiques et de spectacle",198.0,353.0
+2023,Zug,91,"Bibliothèques, archives, musées et autres activités culturelles",24.0,211.0
+2023,Zug,92,Organisation de jeux de hasard et d'argent,0.0,0.0
+2023,Zug,93,"Activités sportives, récréatives et de loisirs",266.0,1380.0
+2023,Zug,94,Activités des organisations associatives,248.0,1984.0
+2023,Zug,95,Réparation d'ordinateurs et de biens personnels et domestiques,50.0,227.0
+2023,Zug,96,Autres services personnels,638.0,1163.0
+2023,Fribourg / Freiburg,,Division économique - total,24121.0,166675.0
+2023,Fribourg / Freiburg,01,"Culture et production animale, chasse et services annexes",2646.0,8270.0
+2023,Fribourg / Freiburg,02,Sylviculture et exploitation forestière,56.0,292.0
+2023,Fribourg / Freiburg,03,Pêche et aquaculture,10.0,18.0
+2023,Fribourg / Freiburg,05,Extraction de houille et de lignite,0.0,0.0
+2023,Fribourg / Freiburg,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Fribourg / Freiburg,07,Extraction de minerais métalliques,0.0,0.0
+2023,Fribourg / Freiburg,08,Autres industries extractives,19.0,144.0
+2023,Fribourg / Freiburg,09,Services de soutien aux industries extractives,0.0,0.0
+2023,Fribourg / Freiburg,10,Industries alimentaires,306.0,6535.0
+2023,Fribourg / Freiburg,11,Fabrication de boissons,19.0,78.0
+2023,Fribourg / Freiburg,12,Fabrication de produits à base de tabac,0.0,0.0
+2023,Fribourg / Freiburg,13,Fabrication de textiles,26.0,236.0
+2023,Fribourg / Freiburg,14,Industrie de l'habillement,60.0,117.0
+2023,Fribourg / Freiburg,15,Industrie du cuir et de la chaussure,11.0,26.0
+2023,Fribourg / Freiburg,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",301.0,1588.0
+2023,Fribourg / Freiburg,17,Industrie du papier et du carton,5.0,46.0
+2023,Fribourg / Freiburg,18,Imprimerie et reproduction d'enregistrements,49.0,471.0
+2023,Fribourg / Freiburg,19,Cokéfaction et raffinage,0.0,0.0
+2023,Fribourg / Freiburg,20,Industrie chimique,33.0,487.0
+2023,Fribourg / Freiburg,21,Industrie pharmaceutique,12.0,1206.0
+2023,Fribourg / Freiburg,22,Fabrication de produits en caoutchouc et en plastique,14.0,450.0
+2023,Fribourg / Freiburg,23,Fabrication d'autres produits minéraux non métalliques,67.0,679.0
+2023,Fribourg / Freiburg,24,Métallurgie,12.0,366.0
+2023,Fribourg / Freiburg,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",255.0,3264.0
+2023,Fribourg / Freiburg,26,"Fabrication de produits informatiques, électroniques et optiques",46.0,3003.0
+2023,Fribourg / Freiburg,27,Fabrication d'équipements électriques,18.0,258.0
+2023,Fribourg / Freiburg,28,Fabrication de machines et équipements n.c.a.,64.0,2914.0
+2023,Fribourg / Freiburg,29,Industrie automobile,5.0,80.0
+2023,Fribourg / Freiburg,30,Fabrication d'autres matériels de transport,10.0,38.0
+2023,Fribourg / Freiburg,31,Fabrication de meubles,42.0,375.0
+2023,Fribourg / Freiburg,32,Autres industries manufacturières,107.0,463.0
+2023,Fribourg / Freiburg,33,Réparation et installation de machines et d'équipements,116.0,490.0
+2023,Fribourg / Freiburg,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",29.0,867.0
+2023,Fribourg / Freiburg,36,"Captage, traitement et distribution d'eau",15.0,132.0
+2023,Fribourg / Freiburg,37,Collecte et traitement des eaux usées,26.0,271.0
+2023,Fribourg / Freiburg,38,"Collecte, traitement et élimination des déchets, récupération",49.0,476.0
+2023,Fribourg / Freiburg,39,Dépollution et autres services de gestion des déchets,0.0,0.0
+2023,Fribourg / Freiburg,41,Construction de bâtiments,371.0,3962.0
+2023,Fribourg / Freiburg,42,Génie civil,33.0,559.0
+2023,Fribourg / Freiburg,43,Travaux de construction spécialisés,1619.0,10096.0
+2023,Fribourg / Freiburg,45,Commerce et réparation d'automobiles et de motocycles,692.0,3206.0
+2023,Fribourg / Freiburg,46,"Commerce de gros, à l'exception des automobiles et des motocycles",575.0,5954.0
+2023,Fribourg / Freiburg,47,"Commerce de détail, à l'exception des automobiles et des motocycles",1624.0,10372.0
+2023,Fribourg / Freiburg,49,Transports terrestres et transport par conduites,266.0,3535.0
+2023,Fribourg / Freiburg,50,Transports par eau,,34.0
+2023,Fribourg / Freiburg,51,Transports aériens,,21.0
+2023,Fribourg / Freiburg,52,Entreposage et services auxiliaires des transports,50.0,1243.0
+2023,Fribourg / Freiburg,53,Activités de poste et de courrier,73.0,1028.0
+2023,Fribourg / Freiburg,55,Hébergement,158.0,1335.0
+2023,Fribourg / Freiburg,56,Restauration,850.0,5641.0
+2023,Fribourg / Freiburg,58,Édition,49.0,540.0
+2023,Fribourg / Freiburg,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",91.0,289.0
+2023,Fribourg / Freiburg,60,Programmation et diffusion,6.0,163.0
+2023,Fribourg / Freiburg,61,Télécommunications,28.0,611.0
+2023,Fribourg / Freiburg,62,"Programmation, conseil et autres activités informatiques",403.0,1892.0
+2023,Fribourg / Freiburg,63,Services d'information,22.0,133.0
+2023,Fribourg / Freiburg,64,"Activités des services financiers, hors assurance et caisses de retraite",251.0,1933.0
+2023,Fribourg / Freiburg,65,Assurance,26.0,334.0
+2023,Fribourg / Freiburg,66,Activités auxiliaires de services financiers et d'assurance,250.0,1624.0
+2023,Fribourg / Freiburg,68,Activités immobilières,574.0,2038.0
+2023,Fribourg / Freiburg,69,Activités juridiques et comptables,620.0,1981.0
+2023,Fribourg / Freiburg,70,"Activités des sièges sociaux, conseil de gestion",545.0,2466.0
+2023,Fribourg / Freiburg,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",745.0,3888.0
+2023,Fribourg / Freiburg,72,Recherche-développement scientifique,59.0,645.0
+2023,Fribourg / Freiburg,73,Publicité et études de marché,88.0,441.0
+2023,Fribourg / Freiburg,74,"Autres activités spécialisées, scientifiques et techniques",650.0,1055.0
+2023,Fribourg / Freiburg,75,Activités vétérinaires,70.0,321.0
+2023,Fribourg / Freiburg,77,Activités de location et location-bail,73.0,334.0
+2023,Fribourg / Freiburg,78,Activités liées à l'emploi,55.0,3457.0
+2023,Fribourg / Freiburg,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",66.0,464.0
+2023,Fribourg / Freiburg,80,Enquêtes et sécurité,23.0,455.0
+2023,Fribourg / Freiburg,81,Services relatifs aux bâtiments et aménagement paysager,536.0,4659.0
+2023,Fribourg / Freiburg,82,Activités administratives et autres activités de soutien aux entreprises,106.0,387.0
+2023,Fribourg / Freiburg,84,"Administration publique et défense, sécurité sociale obligatoire",392.0,7589.0
+2023,Fribourg / Freiburg,85,Enseignement,1149.0,14390.0
+2023,Fribourg / Freiburg,86,Activités pour la santé humaine,2746.0,11941.0
+2023,Fribourg / Freiburg,87,Hébergement médico-social et social,150.0,7896.0
+2023,Fribourg / Freiburg,88,Action sociale sans hébergement,475.0,5089.0
+2023,Fribourg / Freiburg,90,"Activités créatives, artistiques et de spectacle",493.0,917.0
+2023,Fribourg / Freiburg,91,"Bibliothèques, archives, musées et autres activités culturelles",48.0,555.0
+2023,Fribourg / Freiburg,92,Organisation de jeux de hasard et d'argent,7.0,67.0
+2023,Fribourg / Freiburg,93,"Activités sportives, récréatives et de loisirs",272.0,1558.0
+2023,Fribourg / Freiburg,94,Activités des organisations associatives,468.0,3198.0
+2023,Fribourg / Freiburg,95,Réparation d'ordinateurs et de biens personnels et domestiques,80.0,108.0
+2023,Fribourg / Freiburg,96,Autres services personnels,1759.0,2631.0
+2023,Solothurn,,Division économique - total,18820.0,151879.0
+2023,Solothurn,01,"Culture et production animale, chasse et services annexes",1305.0,3868.0
+2023,Solothurn,02,Sylviculture et exploitation forestière,42.0,157.0
+2023,Solothurn,03,Pêche et aquaculture,,7.0
+2023,Solothurn,05,Extraction de houille et de lignite,0.0,0.0
+2023,Solothurn,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Solothurn,07,Extraction de minerais métalliques,0.0,0.0
+2023,Solothurn,08,Autres industries extractives,11.0,128.0
+2023,Solothurn,09,Services de soutien aux industries extractives,0.0,0.0
+2023,Solothurn,10,Industries alimentaires,121.0,2163.0
+2023,Solothurn,11,Fabrication de boissons,14.0,57.0
+2023,Solothurn,12,Fabrication de produits à base de tabac,0.0,0.0
+2023,Solothurn,13,Fabrication de textiles,15.0,177.0
+2023,Solothurn,14,Industrie de l'habillement,31.0,35.0
+2023,Solothurn,15,Industrie du cuir et de la chaussure,8.0,41.0
+2023,Solothurn,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",186.0,936.0
+2023,Solothurn,17,Industrie du papier et du carton,5.0,425.0
+2023,Solothurn,18,Imprimerie et reproduction d'enregistrements,51.0,481.0
+2023,Solothurn,19,Cokéfaction et raffinage,0.0,0.0
+2023,Solothurn,20,Industrie chimique,28.0,393.0
+2023,Solothurn,21,Industrie pharmaceutique,7.0,474.0
+2023,Solothurn,22,Fabrication de produits en caoutchouc et en plastique,34.0,1130.0
+2023,Solothurn,23,Fabrication d'autres produits minéraux non métalliques,58.0,381.0
+2023,Solothurn,24,Métallurgie,14.0,877.0
+2023,Solothurn,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",344.0,4597.0
+2023,Solothurn,26,"Fabrication de produits informatiques, électroniques et optiques",63.0,4603.0
+2023,Solothurn,27,Fabrication d'équipements électriques,42.0,2099.0
+2023,Solothurn,28,Fabrication de machines et équipements n.c.a.,130.0,3050.0
+2023,Solothurn,29,Industrie automobile,14.0,522.0
+2023,Solothurn,30,Fabrication d'autres matériels de transport,8.0,196.0
+2023,Solothurn,31,Fabrication de meubles,25.0,239.0
+2023,Solothurn,32,Autres industries manufacturières,115.0,2259.0
+2023,Solothurn,33,Réparation et installation de machines et d'équipements,93.0,548.0
+2023,Solothurn,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",41.0,1641.0
+2023,Solothurn,36,"Captage, traitement et distribution d'eau",16.0,146.0
+2023,Solothurn,37,Collecte et traitement des eaux usées,20.0,203.0
+2023,Solothurn,38,"Collecte, traitement et élimination des déchets, récupération",38.0,411.0
+2023,Solothurn,39,Dépollution et autres services de gestion des déchets,,5.0
+2023,Solothurn,41,Construction de bâtiments,227.0,1894.0
+2023,Solothurn,42,Génie civil,45.0,1030.0
+2023,Solothurn,43,Travaux de construction spécialisés,1271.0,7354.0
+2023,Solothurn,45,Commerce et réparation d'automobiles et de motocycles,613.0,2649.0
+2023,Solothurn,46,"Commerce de gros, à l'exception des automobiles et des motocycles",590.0,6357.0
+2023,Solothurn,47,"Commerce de détail, à l'exception des automobiles et des motocycles",1352.0,8155.0
+2023,Solothurn,49,Transports terrestres et transport par conduites,276.0,7197.0
+2023,Solothurn,50,Transports par eau,,
+2023,Solothurn,51,Transports aériens,0.0,0.0
+2023,Solothurn,52,Entreposage et services auxiliaires des transports,78.0,4148.0
+2023,Solothurn,53,Activités de poste et de courrier,72.0,2195.0
+2023,Solothurn,55,Hébergement,80.0,1065.0
+2023,Solothurn,56,Restauration,711.0,3955.0
+2023,Solothurn,58,Édition,44.0,297.0
+2023,Solothurn,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",77.0,168.0
+2023,Solothurn,60,Programmation et diffusion,0.0,0.0
+2023,Solothurn,61,Télécommunications,39.0,1062.0
+2023,Solothurn,62,"Programmation, conseil et autres activités informatiques",424.0,2387.0
+2023,Solothurn,63,Services d'information,15.0,347.0
+2023,Solothurn,64,"Activités des services financiers, hors assurance et caisses de retraite",164.0,1681.0
+2023,Solothurn,65,Assurance,19.0,361.0
+2023,Solothurn,66,Activités auxiliaires de services financiers et d'assurance,166.0,1250.0
+2023,Solothurn,68,Activités immobilières,457.0,1456.0
+2023,Solothurn,69,Activités juridiques et comptables,514.0,1677.0
+2023,Solothurn,70,"Activités des sièges sociaux, conseil de gestion",497.0,1915.0
+2023,Solothurn,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",654.0,3423.0
+2023,Solothurn,72,Recherche-développement scientifique,35.0,500.0
+2023,Solothurn,73,Publicité et études de marché,105.0,250.0
+2023,Solothurn,74,"Autres activités spécialisées, scientifiques et techniques",437.0,682.0
+2023,Solothurn,75,Activités vétérinaires,39.0,227.0
+2023,Solothurn,77,Activités de location et location-bail,59.0,192.0
+2023,Solothurn,78,Activités liées à l'emploi,81.0,4176.0
+2023,Solothurn,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",35.0,146.0
+2023,Solothurn,80,Enquêtes et sécurité,26.0,725.0
+2023,Solothurn,81,Services relatifs aux bâtiments et aménagement paysager,560.0,5390.0
+2023,Solothurn,82,Activités administratives et autres activités de soutien aux entreprises,89.0,379.0
+2023,Solothurn,84,"Administration publique et défense, sécurité sociale obligatoire",254.0,4830.0
+2023,Solothurn,85,Enseignement,950.0,10301.0
+2023,Solothurn,86,Activités pour la santé humaine,1682.0,10359.0
+2023,Solothurn,87,Hébergement médico-social et social,155.0,8598.0
+2023,Solothurn,88,Action sociale sans hébergement,386.0,2633.0
+2023,Solothurn,90,"Activités créatives, artistiques et de spectacle",394.0,748.0
+2023,Solothurn,91,"Bibliothèques, archives, musées et autres activités culturelles",32.0,272.0
+2023,Solothurn,92,Organisation de jeux de hasard et d'argent,,
+2023,Solothurn,93,"Activités sportives, récréatives et de loisirs",265.0,1541.0
+2023,Solothurn,94,Activités des organisations associatives,422.0,3328.0
+2023,Solothurn,95,Réparation d'ordinateurs et de biens personnels et domestiques,103.0,178.0
+2023,Solothurn,96,Autres services personnels,1442.0,2148.0
+2023,Basel-Stadt,,Division économique - total,18419.0,199745.0
+2023,Basel-Stadt,01,"Culture et production animale, chasse et services annexes",20.0,80.0
+2023,Basel-Stadt,02,Sylviculture et exploitation forestière,4.0,27.0
+2023,Basel-Stadt,03,Pêche et aquaculture,0.0,0.0
+2023,Basel-Stadt,05,Extraction de houille et de lignite,0.0,0.0
+2023,Basel-Stadt,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Basel-Stadt,07,Extraction de minerais métalliques,0.0,0.0
+2023,Basel-Stadt,08,Autres industries extractives,,14.0
+2023,Basel-Stadt,09,Services de soutien aux industries extractives,0.0,0.0
+2023,Basel-Stadt,10,Industries alimentaires,73.0,1888.0
+2023,Basel-Stadt,11,Fabrication de boissons,8.0,46.0
+2023,Basel-Stadt,12,Fabrication de produits à base de tabac,,
+2023,Basel-Stadt,13,Fabrication de textiles,15.0,17.0
+2023,Basel-Stadt,14,Industrie de l'habillement,63.0,114.0
+2023,Basel-Stadt,15,Industrie du cuir et de la chaussure,12.0,22.0
+2023,Basel-Stadt,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",75.0,335.0
+2023,Basel-Stadt,17,Industrie du papier et du carton,,17.0
+2023,Basel-Stadt,18,Imprimerie et reproduction d'enregistrements,51.0,198.0
+2023,Basel-Stadt,19,Cokéfaction et raffinage,0.0,0.0
+2023,Basel-Stadt,20,Industrie chimique,20.0,623.0
+2023,Basel-Stadt,21,Industrie pharmaceutique,33.0,17688.0
+2023,Basel-Stadt,22,Fabrication de produits en caoutchouc et en plastique,4.0,11.0
+2023,Basel-Stadt,23,Fabrication d'autres produits minéraux non métalliques,30.0,111.0
+2023,Basel-Stadt,24,Métallurgie,,
+2023,Basel-Stadt,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",52.0,232.0
+2023,Basel-Stadt,26,"Fabrication de produits informatiques, électroniques et optiques",18.0,875.0
+2023,Basel-Stadt,27,Fabrication d'équipements électriques,8.0,282.0
+2023,Basel-Stadt,28,Fabrication de machines et équipements n.c.a.,19.0,114.0
+2023,Basel-Stadt,29,Industrie automobile,,
+2023,Basel-Stadt,30,Fabrication d'autres matériels de transport,,
+2023,Basel-Stadt,31,Fabrication de meubles,13.0,62.0
+2023,Basel-Stadt,32,Autres industries manufacturières,132.0,1393.0
+2023,Basel-Stadt,33,Réparation et installation de machines et d'équipements,20.0,1131.0
+2023,Basel-Stadt,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",,1022.0
+2023,Basel-Stadt,36,"Captage, traitement et distribution d'eau",0.0,0.0
+2023,Basel-Stadt,37,Collecte et traitement des eaux usées,,10.0
+2023,Basel-Stadt,38,"Collecte, traitement et élimination des déchets, récupération",9.0,293.0
+2023,Basel-Stadt,39,Dépollution et autres services de gestion des déchets,0.0,0.0
+2023,Basel-Stadt,41,Construction de bâtiments,152.0,1436.0
+2023,Basel-Stadt,42,Génie civil,14.0,422.0
+2023,Basel-Stadt,43,Travaux de construction spécialisés,669.0,5325.0
+2023,Basel-Stadt,45,Commerce et réparation d'automobiles et de motocycles,126.0,820.0
+2023,Basel-Stadt,46,"Commerce de gros, à l'exception des automobiles et des motocycles",372.0,5334.0
+2023,Basel-Stadt,47,"Commerce de détail, à l'exception des automobiles et des motocycles",1297.0,8437.0
+2023,Basel-Stadt,49,Transports terrestres et transport par conduites,333.0,4040.0
+2023,Basel-Stadt,50,Transports par eau,38.0,2261.0
+2023,Basel-Stadt,51,Transports aériens,6.0,182.0
+2023,Basel-Stadt,52,Entreposage et services auxiliaires des transports,134.0,3860.0
+2023,Basel-Stadt,53,Activités de poste et de courrier,54.0,1702.0
+2023,Basel-Stadt,55,Hébergement,66.0,1767.0
+2023,Basel-Stadt,56,Restauration,758.0,9159.0
+2023,Basel-Stadt,58,Édition,66.0,876.0
+2023,Basel-Stadt,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",189.0,482.0
+2023,Basel-Stadt,60,Programmation et diffusion,13.0,499.0
+2023,Basel-Stadt,61,Télécommunications,38.0,575.0
+2023,Basel-Stadt,62,"Programmation, conseil et autres activités informatiques",558.0,3803.0
+2023,Basel-Stadt,63,Services d'information,40.0,171.0
+2023,Basel-Stadt,64,"Activités des services financiers, hors assurance et caisses de retraite",234.0,4522.0
+2023,Basel-Stadt,65,Assurance,39.0,4805.0
+2023,Basel-Stadt,66,Activités auxiliaires de services financiers et d'assurance,238.0,2644.0
+2023,Basel-Stadt,68,Activités immobilières,493.0,2638.0
+2023,Basel-Stadt,69,Activités juridiques et comptables,703.0,3164.0
+2023,Basel-Stadt,70,"Activités des sièges sociaux, conseil de gestion",914.0,6465.0
+2023,Basel-Stadt,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",815.0,6947.0
+2023,Basel-Stadt,72,Recherche-développement scientifique,166.0,3739.0
+2023,Basel-Stadt,73,Publicité et études de marché,170.0,1044.0
+2023,Basel-Stadt,74,"Autres activités spécialisées, scientifiques et techniques",989.0,1513.0
+2023,Basel-Stadt,75,Activités vétérinaires,12.0,69.0
+2023,Basel-Stadt,77,Activités de location et location-bail,43.0,562.0
+2023,Basel-Stadt,78,Activités liées à l'emploi,125.0,7640.0
+2023,Basel-Stadt,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",65.0,477.0
+2023,Basel-Stadt,80,Enquêtes et sécurité,23.0,1413.0
+2023,Basel-Stadt,81,Services relatifs aux bâtiments et aménagement paysager,347.0,4250.0
+2023,Basel-Stadt,82,Activités administratives et autres activités de soutien aux entreprises,106.0,667.0
+2023,Basel-Stadt,84,"Administration publique et défense, sécurité sociale obligatoire",119.0,6522.0
+2023,Basel-Stadt,85,Enseignement,1026.0,14558.0
+2023,Basel-Stadt,86,Activités pour la santé humaine,2325.0,23596.0
+2023,Basel-Stadt,87,Hébergement médico-social et social,148.0,6271.0
+2023,Basel-Stadt,88,Action sociale sans hébergement,414.0,5804.0
+2023,Basel-Stadt,90,"Activités créatives, artistiques et de spectacle",1277.0,2885.0
+2023,Basel-Stadt,91,"Bibliothèques, archives, musées et autres activités culturelles",50.0,1391.0
+2023,Basel-Stadt,92,Organisation de jeux de hasard et d'argent,4.0,426.0
+2023,Basel-Stadt,93,"Activités sportives, récréatives et de loisirs",263.0,1970.0
+2023,Basel-Stadt,94,Activités des organisations associatives,610.0,3814.0
+2023,Basel-Stadt,95,Réparation d'ordinateurs et de biens personnels et domestiques,78.0,134.0
+2023,Basel-Stadt,96,Autres services personnels,1004.0,2052.0
+2023,Basel-Landschaft,,Division économique - total,19879.0,160248.0
+2023,Basel-Landschaft,01,"Culture et production animale, chasse et services annexes",892.0,2862.0
+2023,Basel-Landschaft,02,Sylviculture et exploitation forestière,46.0,198.0
+2023,Basel-Landschaft,03,Pêche et aquaculture,,
+2023,Basel-Landschaft,05,Extraction de houille et de lignite,0.0,0.0
+2023,Basel-Landschaft,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Basel-Landschaft,07,Extraction de minerais métalliques,0.0,0.0
+2023,Basel-Landschaft,08,Autres industries extractives,8.0,347.0
+2023,Basel-Landschaft,09,Services de soutien aux industries extractives,0.0,0.0
+2023,Basel-Landschaft,10,Industries alimentaires,102.0,3281.0
+2023,Basel-Landschaft,11,Fabrication de boissons,10.0,74.0
+2023,Basel-Landschaft,12,Fabrication de produits à base de tabac,0.0,0.0
+2023,Basel-Landschaft,13,Fabrication de textiles,15.0,51.0
+2023,Basel-Landschaft,14,Industrie de l'habillement,44.0,68.0
+2023,Basel-Landschaft,15,Industrie du cuir et de la chaussure,8.0,43.0
+2023,Basel-Landschaft,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",181.0,967.0
+2023,Basel-Landschaft,17,Industrie du papier et du carton,8.0,189.0
+2023,Basel-Landschaft,18,Imprimerie et reproduction d'enregistrements,59.0,659.0
+2023,Basel-Landschaft,19,Cokéfaction et raffinage,0.0,0.0
+2023,Basel-Landschaft,20,Industrie chimique,28.0,2066.0
+2023,Basel-Landschaft,21,Industrie pharmaceutique,33.0,3740.0
+2023,Basel-Landschaft,22,Fabrication de produits en caoutchouc et en plastique,31.0,523.0
+2023,Basel-Landschaft,23,Fabrication d'autres produits minéraux non métalliques,50.0,697.0
+2023,Basel-Landschaft,24,Métallurgie,7.0,346.0
+2023,Basel-Landschaft,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",238.0,3292.0
+2023,Basel-Landschaft,26,"Fabrication de produits informatiques, électroniques et optiques",45.0,3169.0
+2023,Basel-Landschaft,27,Fabrication d'équipements électriques,26.0,1104.0
+2023,Basel-Landschaft,28,Fabrication de machines et équipements n.c.a.,73.0,4544.0
+2023,Basel-Landschaft,29,Industrie automobile,4.0,50.0
+2023,Basel-Landschaft,30,Fabrication d'autres matériels de transport,6.0,14.0
+2023,Basel-Landschaft,31,Fabrication de meubles,35.0,420.0
+2023,Basel-Landschaft,32,Autres industries manufacturières,91.0,507.0
+2023,Basel-Landschaft,33,Réparation et installation de machines et d'équipements,76.0,481.0
+2023,Basel-Landschaft,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",22.0,726.0
+2023,Basel-Landschaft,36,"Captage, traitement et distribution d'eau",14.0,91.0
+2023,Basel-Landschaft,37,Collecte et traitement des eaux usées,27.0,283.0
+2023,Basel-Landschaft,38,"Collecte, traitement et élimination des déchets, récupération",42.0,532.0
+2023,Basel-Landschaft,39,Dépollution et autres services de gestion des déchets,,12.0
+2023,Basel-Landschaft,41,Construction de bâtiments,246.0,2476.0
+2023,Basel-Landschaft,42,Génie civil,53.0,1463.0
+2023,Basel-Landschaft,43,Travaux de construction spécialisés,1502.0,9484.0
+2023,Basel-Landschaft,45,Commerce et réparation d'automobiles et de motocycles,582.0,3169.0
+2023,Basel-Landschaft,46,"Commerce de gros, à l'exception des automobiles et des motocycles",727.0,9313.0
+2023,Basel-Landschaft,47,"Commerce de détail, à l'exception des automobiles et des motocycles",1264.0,7681.0
+2023,Basel-Landschaft,49,Transports terrestres et transport par conduites,414.0,3875.0
+2023,Basel-Landschaft,50,Transports par eau,7.0,223.0
+2023,Basel-Landschaft,51,Transports aériens,,23.0
+2023,Basel-Landschaft,52,Entreposage et services auxiliaires des transports,126.0,3243.0
+2023,Basel-Landschaft,53,Activités de poste et de courrier,66.0,1517.0
+2023,Basel-Landschaft,55,Hébergement,61.0,681.0
+2023,Basel-Landschaft,56,Restauration,584.0,3365.0
+2023,Basel-Landschaft,58,Édition,24.0,106.0
+2023,Basel-Landschaft,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",78.0,110.0
+2023,Basel-Landschaft,60,Programmation et diffusion,,14.0
+2023,Basel-Landschaft,61,Télécommunications,16.0,147.0
+2023,Basel-Landschaft,62,"Programmation, conseil et autres activités informatiques",544.0,2667.0
+2023,Basel-Landschaft,63,Services d'information,16.0,62.0
+2023,Basel-Landschaft,64,"Activités des services financiers, hors assurance et caisses de retraite",161.0,1824.0
+2023,Basel-Landschaft,65,Assurance,20.0,376.0
+2023,Basel-Landschaft,66,Activités auxiliaires de services financiers et d'assurance,178.0,1438.0
+2023,Basel-Landschaft,68,Activités immobilières,498.0,1712.0
+2023,Basel-Landschaft,69,Activités juridiques et comptables,599.0,1538.0
+2023,Basel-Landschaft,70,"Activités des sièges sociaux, conseil de gestion",737.0,3280.0
+2023,Basel-Landschaft,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",740.0,4994.0
+2023,Basel-Landschaft,72,Recherche-développement scientifique,90.0,2643.0
+2023,Basel-Landschaft,73,Publicité et études de marché,97.0,394.0
+2023,Basel-Landschaft,74,"Autres activités spécialisées, scientifiques et techniques",477.0,798.0
+2023,Basel-Landschaft,75,Activités vétérinaires,38.0,278.0
+2023,Basel-Landschaft,77,Activités de location et location-bail,63.0,327.0
+2023,Basel-Landschaft,78,Activités liées à l'emploi,64.0,2584.0
+2023,Basel-Landschaft,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",33.0,121.0
+2023,Basel-Landschaft,80,Enquêtes et sécurité,24.0,352.0
+2023,Basel-Landschaft,81,Services relatifs aux bâtiments et aménagement paysager,716.0,6354.0
+2023,Basel-Landschaft,82,Activités administratives et autres activités de soutien aux entreprises,101.0,1181.0
+2023,Basel-Landschaft,84,"Administration publique et défense, sécurité sociale obligatoire",249.0,5475.0
+2023,Basel-Landschaft,85,Enseignement,1137.0,12222.0
+2023,Basel-Landschaft,86,Activités pour la santé humaine,2253.0,13523.0
+2023,Basel-Landschaft,87,Hébergement médico-social et social,135.0,7848.0
+2023,Basel-Landschaft,88,Action sociale sans hébergement,472.0,3029.0
+2023,Basel-Landschaft,90,"Activités créatives, artistiques et de spectacle",453.0,653.0
+2023,Basel-Landschaft,91,"Bibliothèques, archives, musées et autres activités culturelles",40.0,375.0
+2023,Basel-Landschaft,92,Organisation de jeux de hasard et d'argent,,
+2023,Basel-Landschaft,93,"Activités sportives, récréatives et de loisirs",322.0,1663.0
+2023,Basel-Landschaft,94,Activités des organisations associatives,346.0,2170.0
+2023,Basel-Landschaft,95,Réparation d'ordinateurs et de biens personnels et domestiques,68.0,135.0
+2023,Basel-Landschaft,96,Autres services personnels,1230.0,2003.0
+2023,Schaffhausen,,Division économique - total,6731.0,48550.0
+2023,Schaffhausen,01,"Culture et production animale, chasse et services annexes",510.0,1727.0
+2023,Schaffhausen,02,Sylviculture et exploitation forestière,22.0,86.0
+2023,Schaffhausen,03,Pêche et aquaculture,,
+2023,Schaffhausen,05,Extraction de houille et de lignite,0.0,0.0
+2023,Schaffhausen,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Schaffhausen,07,Extraction de minerais métalliques,0.0,0.0
+2023,Schaffhausen,08,Autres industries extractives,,47.0
+2023,Schaffhausen,09,Services de soutien aux industries extractives,0.0,0.0
+2023,Schaffhausen,10,Industries alimentaires,53.0,674.0
+2023,Schaffhausen,11,Fabrication de boissons,10.0,167.0
+2023,Schaffhausen,12,Fabrication de produits à base de tabac,0.0,0.0
+2023,Schaffhausen,13,Fabrication de textiles,11.0,38.0
+2023,Schaffhausen,14,Industrie de l'habillement,16.0,19.0
+2023,Schaffhausen,15,Industrie du cuir et de la chaussure,6.0,9.0
+2023,Schaffhausen,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",51.0,197.0
+2023,Schaffhausen,17,Industrie du papier et du carton,,6.0
+2023,Schaffhausen,18,Imprimerie et reproduction d'enregistrements,14.0,121.0
+2023,Schaffhausen,19,Cokéfaction et raffinage,0.0,0.0
+2023,Schaffhausen,20,Industrie chimique,14.0,157.0
+2023,Schaffhausen,21,Industrie pharmaceutique,9.0,2022.0
+2023,Schaffhausen,22,Fabrication de produits en caoutchouc et en plastique,22.0,1941.0
+2023,Schaffhausen,23,Fabrication d'autres produits minéraux non métalliques,17.0,164.0
+2023,Schaffhausen,24,Métallurgie,,81.0
+2023,Schaffhausen,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",79.0,703.0
+2023,Schaffhausen,26,"Fabrication de produits informatiques, électroniques et optiques",21.0,1656.0
+2023,Schaffhausen,27,Fabrication d'équipements électriques,9.0,321.0
+2023,Schaffhausen,28,Fabrication de machines et équipements n.c.a.,25.0,1359.0
+2023,Schaffhausen,29,Industrie automobile,0.0,0.0
+2023,Schaffhausen,30,Fabrication d'autres matériels de transport,6.0,91.0
+2023,Schaffhausen,31,Fabrication de meubles,10.0,33.0
+2023,Schaffhausen,32,Autres industries manufacturières,52.0,258.0
+2023,Schaffhausen,33,Réparation et installation de machines et d'équipements,38.0,304.0
+2023,Schaffhausen,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",13.0,266.0
+2023,Schaffhausen,36,"Captage, traitement et distribution d'eau",,18.0
+2023,Schaffhausen,37,Collecte et traitement des eaux usées,7.0,38.0
+2023,Schaffhausen,38,"Collecte, traitement et élimination des déchets, récupération",10.0,77.0
+2023,Schaffhausen,39,Dépollution et autres services de gestion des déchets,0.0,0.0
+2023,Schaffhausen,41,Construction de bâtiments,94.0,608.0
+2023,Schaffhausen,42,Génie civil,15.0,170.0
+2023,Schaffhausen,43,Travaux de construction spécialisés,365.0,2032.0
+2023,Schaffhausen,45,Commerce et réparation d'automobiles et de motocycles,204.0,735.0
+2023,Schaffhausen,46,"Commerce de gros, à l'exception des automobiles et des motocycles",247.0,2000.0
+2023,Schaffhausen,47,"Commerce de détail, à l'exception des automobiles et des motocycles",490.0,2804.0
+2023,Schaffhausen,49,Transports terrestres et transport par conduites,123.0,1269.0
+2023,Schaffhausen,50,Transports par eau,4.0,46.0
+2023,Schaffhausen,51,Transports aériens,0.0,0.0
+2023,Schaffhausen,52,Entreposage et services auxiliaires des transports,56.0,756.0
+2023,Schaffhausen,53,Activités de poste et de courrier,18.0,294.0
+2023,Schaffhausen,55,Hébergement,29.0,264.0
+2023,Schaffhausen,56,Restauration,244.0,1265.0
+2023,Schaffhausen,58,Édition,23.0,266.0
+2023,Schaffhausen,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",30.0,88.0
+2023,Schaffhausen,60,Programmation et diffusion,,40.0
+2023,Schaffhausen,61,Télécommunications,6.0,72.0
+2023,Schaffhausen,62,"Programmation, conseil et autres activités informatiques",185.0,796.0
+2023,Schaffhausen,63,Services d'information,,20.0
+2023,Schaffhausen,64,"Activités des services financiers, hors assurance et caisses de retraite",84.0,782.0
+2023,Schaffhausen,65,Assurance,10.0,52.0
+2023,Schaffhausen,66,Activités auxiliaires de services financiers et d'assurance,58.0,391.0
+2023,Schaffhausen,68,Activités immobilières,157.0,631.0
+2023,Schaffhausen,69,Activités juridiques et comptables,161.0,557.0
+2023,Schaffhausen,70,"Activités des sièges sociaux, conseil de gestion",222.0,1320.0
+2023,Schaffhausen,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",237.0,1195.0
+2023,Schaffhausen,72,Recherche-développement scientifique,19.0,122.0
+2023,Schaffhausen,73,Publicité et études de marché,59.0,215.0
+2023,Schaffhausen,74,"Autres activités spécialisées, scientifiques et techniques",169.0,258.0
+2023,Schaffhausen,75,Activités vétérinaires,8.0,63.0
+2023,Schaffhausen,77,Activités de location et location-bail,24.0,81.0
+2023,Schaffhausen,78,Activités liées à l'emploi,19.0,642.0
+2023,Schaffhausen,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",19.0,136.0
+2023,Schaffhausen,80,Enquêtes et sécurité,,
+2023,Schaffhausen,81,Services relatifs aux bâtiments et aménagement paysager,191.0,1408.0
+2023,Schaffhausen,82,Activités administratives et autres activités de soutien aux entreprises,40.0,214.0
+2023,Schaffhausen,84,"Administration publique et défense, sécurité sociale obligatoire",130.0,2167.0
+2023,Schaffhausen,85,Enseignement,353.0,2802.0
+2023,Schaffhausen,86,Activités pour la santé humaine,557.0,3549.0
+2023,Schaffhausen,87,Hébergement médico-social et social,32.0,2047.0
+2023,Schaffhausen,88,Action sociale sans hébergement,169.0,1428.0
+2023,Schaffhausen,90,"Activités créatives, artistiques et de spectacle",114.0,195.0
+2023,Schaffhausen,91,"Bibliothèques, archives, musées et autres activités culturelles",10.0,98.0
+2023,Schaffhausen,92,Organisation de jeux de hasard et d'argent,,70.0
+2023,Schaffhausen,93,"Activités sportives, récréatives et de loisirs",99.0,583.0
+2023,Schaffhausen,94,Activités des organisations associatives,165.0,728.0
+2023,Schaffhausen,95,Réparation d'ordinateurs et de biens personnels et domestiques,19.0,47.0
+2023,Schaffhausen,96,Autres services personnels,429.0,657.0
+2023,Appenzell Ausserrhoden,,Division économique - total,4982.0,27891.0
+2023,Appenzell Ausserrhoden,01,"Culture et production animale, chasse et services annexes",655.0,1536.0
+2023,Appenzell Ausserrhoden,02,Sylviculture et exploitation forestière,16.0,53.0
+2023,Appenzell Ausserrhoden,03,Pêche et aquaculture,0.0,0.0
+2023,Appenzell Ausserrhoden,05,Extraction de houille et de lignite,0.0,0.0
+2023,Appenzell Ausserrhoden,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Appenzell Ausserrhoden,07,Extraction de minerais métalliques,0.0,0.0
+2023,Appenzell Ausserrhoden,08,Autres industries extractives,0.0,0.0
+2023,Appenzell Ausserrhoden,09,Services de soutien aux industries extractives,0.0,0.0
+2023,Appenzell Ausserrhoden,10,Industries alimentaires,29.0,186.0
+2023,Appenzell Ausserrhoden,11,Fabrication de boissons,,5.0
+2023,Appenzell Ausserrhoden,12,Fabrication de produits à base de tabac,0.0,0.0
+2023,Appenzell Ausserrhoden,13,Fabrication de textiles,18.0,772.0
+2023,Appenzell Ausserrhoden,14,Industrie de l'habillement,7.0,12.0
+2023,Appenzell Ausserrhoden,15,Industrie du cuir et de la chaussure,7.0,18.0
+2023,Appenzell Ausserrhoden,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",96.0,704.0
+2023,Appenzell Ausserrhoden,17,Industrie du papier et du carton,,26.0
+2023,Appenzell Ausserrhoden,18,Imprimerie et reproduction d'enregistrements,15.0,114.0
+2023,Appenzell Ausserrhoden,19,Cokéfaction et raffinage,0.0,0.0
+2023,Appenzell Ausserrhoden,20,Industrie chimique,14.0,266.0
+2023,Appenzell Ausserrhoden,21,Industrie pharmaceutique,8.0,216.0
+2023,Appenzell Ausserrhoden,22,Fabrication de produits en caoutchouc et en plastique,8.0,165.0
+2023,Appenzell Ausserrhoden,23,Fabrication d'autres produits minéraux non métalliques,14.0,32.0
+2023,Appenzell Ausserrhoden,24,Métallurgie,,137.0
+2023,Appenzell Ausserrhoden,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",65.0,506.0
+2023,Appenzell Ausserrhoden,26,"Fabrication de produits informatiques, électroniques et optiques",10.0,904.0
+2023,Appenzell Ausserrhoden,27,Fabrication d'équipements électriques,6.0,713.0
+2023,Appenzell Ausserrhoden,28,Fabrication de machines et équipements n.c.a.,9.0,203.0
+2023,Appenzell Ausserrhoden,29,Industrie automobile,,5.0
+2023,Appenzell Ausserrhoden,30,Fabrication d'autres matériels de transport,,12.0
+2023,Appenzell Ausserrhoden,31,Fabrication de meubles,7.0,119.0
+2023,Appenzell Ausserrhoden,32,Autres industries manufacturières,35.0,89.0
+2023,Appenzell Ausserrhoden,33,Réparation et installation de machines et d'équipements,29.0,196.0
+2023,Appenzell Ausserrhoden,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",13.0,78.0
+2023,Appenzell Ausserrhoden,36,"Captage, traitement et distribution d'eau",11.0,35.0
+2023,Appenzell Ausserrhoden,37,Collecte et traitement des eaux usées,5.0,28.0
+2023,Appenzell Ausserrhoden,38,"Collecte, traitement et élimination des déchets, récupération",5.0,10.0
+2023,Appenzell Ausserrhoden,39,Dépollution et autres services de gestion des déchets,0.0,0.0
+2023,Appenzell Ausserrhoden,41,Construction de bâtiments,77.0,540.0
+2023,Appenzell Ausserrhoden,42,Génie civil,8.0,58.0
+2023,Appenzell Ausserrhoden,43,Travaux de construction spécialisés,324.0,1262.0
+2023,Appenzell Ausserrhoden,45,Commerce et réparation d'automobiles et de motocycles,86.0,313.0
+2023,Appenzell Ausserrhoden,46,"Commerce de gros, à l'exception des automobiles et des motocycles",174.0,1021.0
+2023,Appenzell Ausserrhoden,47,"Commerce de détail, à l'exception des automobiles et des motocycles",259.0,1248.0
+2023,Appenzell Ausserrhoden,49,Transports terrestres et transport par conduites,50.0,790.0
+2023,Appenzell Ausserrhoden,50,Transports par eau,0.0,0.0
+2023,Appenzell Ausserrhoden,51,Transports aériens,0.0,0.0
+2023,Appenzell Ausserrhoden,52,Entreposage et services auxiliaires des transports,7.0,35.0
+2023,Appenzell Ausserrhoden,53,Activités de poste et de courrier,15.0,106.0
+2023,Appenzell Ausserrhoden,55,Hébergement,44.0,632.0
+2023,Appenzell Ausserrhoden,56,Restauration,164.0,680.0
+2023,Appenzell Ausserrhoden,58,Édition,8.0,37.0
+2023,Appenzell Ausserrhoden,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",16.0,22.0
+2023,Appenzell Ausserrhoden,60,Programmation et diffusion,0.0,0.0
+2023,Appenzell Ausserrhoden,61,Télécommunications,0.0,0.0
+2023,Appenzell Ausserrhoden,62,"Programmation, conseil et autres activités informatiques",128.0,520.0
+2023,Appenzell Ausserrhoden,63,Services d'information,8.0,9.0
+2023,Appenzell Ausserrhoden,64,"Activités des services financiers, hors assurance et caisses de retraite",59.0,219.0
+2023,Appenzell Ausserrhoden,65,Assurance,8.0,39.0
+2023,Appenzell Ausserrhoden,66,Activités auxiliaires de services financiers et d'assurance,53.0,258.0
+2023,Appenzell Ausserrhoden,68,Activités immobilières,165.0,313.0
+2023,Appenzell Ausserrhoden,69,Activités juridiques et comptables,99.0,222.0
+2023,Appenzell Ausserrhoden,70,"Activités des sièges sociaux, conseil de gestion",202.0,350.0
+2023,Appenzell Ausserrhoden,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",165.0,566.0
+2023,Appenzell Ausserrhoden,72,Recherche-développement scientifique,5.0,24.0
+2023,Appenzell Ausserrhoden,73,Publicité et études de marché,31.0,75.0
+2023,Appenzell Ausserrhoden,74,"Autres activités spécialisées, scientifiques et techniques",111.0,173.0
+2023,Appenzell Ausserrhoden,75,Activités vétérinaires,9.0,68.0
+2023,Appenzell Ausserrhoden,77,Activités de location et location-bail,7.0,50.0
+2023,Appenzell Ausserrhoden,78,Activités liées à l'emploi,7.0,28.0
+2023,Appenzell Ausserrhoden,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",13.0,62.0
+2023,Appenzell Ausserrhoden,80,Enquêtes et sécurité,,9.0
+2023,Appenzell Ausserrhoden,81,Services relatifs aux bâtiments et aménagement paysager,143.0,577.0
+2023,Appenzell Ausserrhoden,82,Activités administratives et autres activités de soutien aux entreprises,25.0,37.0
+2023,Appenzell Ausserrhoden,84,"Administration publique et défense, sécurité sociale obligatoire",75.0,1069.0
+2023,Appenzell Ausserrhoden,85,Enseignement,237.0,1834.0
+2023,Appenzell Ausserrhoden,86,Activités pour la santé humaine,475.0,3569.0
+2023,Appenzell Ausserrhoden,87,Hébergement médico-social et social,52.0,2136.0
+2023,Appenzell Ausserrhoden,88,Action sociale sans hébergement,85.0,665.0
+2023,Appenzell Ausserrhoden,90,"Activités créatives, artistiques et de spectacle",104.0,110.0
+2023,Appenzell Ausserrhoden,91,"Bibliothèques, archives, musées et autres activités culturelles",14.0,50.0
+2023,Appenzell Ausserrhoden,92,Organisation de jeux de hasard et d'argent,0.0,0.0
+2023,Appenzell Ausserrhoden,93,"Activités sportives, récréatives et de loisirs",65.0,235.0
+2023,Appenzell Ausserrhoden,94,Activités des organisations associatives,75.0,380.0
+2023,Appenzell Ausserrhoden,95,Réparation d'ordinateurs et de biens personnels et domestiques,,11.0
+2023,Appenzell Ausserrhoden,96,Autres services personnels,226.0,349.0
+2023,Appenzell Innerrhoden,,Division économique - total,1862.0,9580.0
+2023,Appenzell Innerrhoden,01,"Culture et production animale, chasse et services annexes",420.0,986.0
+2023,Appenzell Innerrhoden,02,Sylviculture et exploitation forestière,8.0,34.0
+2023,Appenzell Innerrhoden,03,Pêche et aquaculture,0.0,0.0
+2023,Appenzell Innerrhoden,05,Extraction de houille et de lignite,0.0,0.0
+2023,Appenzell Innerrhoden,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Appenzell Innerrhoden,07,Extraction de minerais métalliques,0.0,0.0
+2023,Appenzell Innerrhoden,08,Autres industries extractives,0.0,0.0
+2023,Appenzell Innerrhoden,09,Services de soutien aux industries extractives,0.0,0.0
+2023,Appenzell Innerrhoden,10,Industries alimentaires,30.0,357.0
+2023,Appenzell Innerrhoden,11,Fabrication de boissons,6.0,376.0
+2023,Appenzell Innerrhoden,12,Fabrication de produits à base de tabac,0.0,0.0
+2023,Appenzell Innerrhoden,13,Fabrication de textiles,,31.0
+2023,Appenzell Innerrhoden,14,Industrie de l'habillement,7.0,14.0
+2023,Appenzell Innerrhoden,15,Industrie du cuir et de la chaussure,,
+2023,Appenzell Innerrhoden,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",27.0,237.0
+2023,Appenzell Innerrhoden,17,Industrie du papier et du carton,0.0,0.0
+2023,Appenzell Innerrhoden,18,Imprimerie et reproduction d'enregistrements,,47.0
+2023,Appenzell Innerrhoden,19,Cokéfaction et raffinage,,
+2023,Appenzell Innerrhoden,20,Industrie chimique,,14.0
+2023,Appenzell Innerrhoden,21,Industrie pharmaceutique,,
+2023,Appenzell Innerrhoden,22,Fabrication de produits en caoutchouc et en plastique,,61.0
+2023,Appenzell Innerrhoden,23,Fabrication d'autres produits minéraux non métalliques,,
+2023,Appenzell Innerrhoden,24,Métallurgie,0.0,0.0
+2023,Appenzell Innerrhoden,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",15.0,228.0
+2023,Appenzell Innerrhoden,26,"Fabrication de produits informatiques, électroniques et optiques",,236.0
+2023,Appenzell Innerrhoden,27,Fabrication d'équipements électriques,,185.0
+2023,Appenzell Innerrhoden,28,Fabrication de machines et équipements n.c.a.,8.0,149.0
+2023,Appenzell Innerrhoden,29,Industrie automobile,0.0,0.0
+2023,Appenzell Innerrhoden,30,Fabrication d'autres matériels de transport,0.0,0.0
+2023,Appenzell Innerrhoden,31,Fabrication de meubles,6.0,37.0
+2023,Appenzell Innerrhoden,32,Autres industries manufacturières,10.0,23.0
+2023,Appenzell Innerrhoden,33,Réparation et installation de machines et d'équipements,8.0,28.0
+2023,Appenzell Innerrhoden,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",,26.0
+2023,Appenzell Innerrhoden,36,"Captage, traitement et distribution d'eau",,
+2023,Appenzell Innerrhoden,37,Collecte et traitement des eaux usées,0.0,0.0
+2023,Appenzell Innerrhoden,38,"Collecte, traitement et élimination des déchets, récupération",,12.0
+2023,Appenzell Innerrhoden,39,Dépollution et autres services de gestion des déchets,0.0,0.0
+2023,Appenzell Innerrhoden,41,Construction de bâtiments,34.0,187.0
+2023,Appenzell Innerrhoden,42,Génie civil,14.0,141.0
+2023,Appenzell Innerrhoden,43,Travaux de construction spécialisés,122.0,662.0
+2023,Appenzell Innerrhoden,45,Commerce et réparation d'automobiles et de motocycles,32.0,213.0
+2023,Appenzell Innerrhoden,46,"Commerce de gros, à l'exception des automobiles et des motocycles",67.0,380.0
+2023,Appenzell Innerrhoden,47,"Commerce de détail, à l'exception des automobiles et des motocycles",100.0,543.0
+2023,Appenzell Innerrhoden,49,Transports terrestres et transport par conduites,22.0,223.0
+2023,Appenzell Innerrhoden,50,Transports par eau,0.0,0.0
+2023,Appenzell Innerrhoden,51,Transports aériens,0.0,0.0
+2023,Appenzell Innerrhoden,52,Entreposage et services auxiliaires des transports,6.0,7.0
+2023,Appenzell Innerrhoden,53,Activités de poste et de courrier,5.0,43.0
+2023,Appenzell Innerrhoden,55,Hébergement,31.0,514.0
+2023,Appenzell Innerrhoden,56,Restauration,54.0,340.0
+2023,Appenzell Innerrhoden,58,Édition,,
+2023,Appenzell Innerrhoden,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",,
+2023,Appenzell Innerrhoden,60,Programmation et diffusion,0.0,0.0
+2023,Appenzell Innerrhoden,61,Télécommunications,0.0,0.0
+2023,Appenzell Innerrhoden,62,"Programmation, conseil et autres activités informatiques",38.0,94.0
+2023,Appenzell Innerrhoden,63,Services d'information,8.0,26.0
+2023,Appenzell Innerrhoden,64,"Activités des services financiers, hors assurance et caisses de retraite",43.0,204.0
+2023,Appenzell Innerrhoden,65,Assurance,4.0,19.0
+2023,Appenzell Innerrhoden,66,Activités auxiliaires de services financiers et d'assurance,26.0,107.0
+2023,Appenzell Innerrhoden,68,Activités immobilières,48.0,86.0
+2023,Appenzell Innerrhoden,69,Activités juridiques et comptables,28.0,179.0
+2023,Appenzell Innerrhoden,70,"Activités des sièges sociaux, conseil de gestion",79.0,115.0
+2023,Appenzell Innerrhoden,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",51.0,245.0
+2023,Appenzell Innerrhoden,72,Recherche-développement scientifique,,5.0
+2023,Appenzell Innerrhoden,73,Publicité et études de marché,14.0,44.0
+2023,Appenzell Innerrhoden,74,"Autres activités spécialisées, scientifiques et techniques",35.0,50.0
+2023,Appenzell Innerrhoden,75,Activités vétérinaires,,20.0
+2023,Appenzell Innerrhoden,77,Activités de location et location-bail,5.0,9.0
+2023,Appenzell Innerrhoden,78,Activités liées à l'emploi,,10.0
+2023,Appenzell Innerrhoden,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",,40.0
+2023,Appenzell Innerrhoden,80,Enquêtes et sécurité,,
+2023,Appenzell Innerrhoden,81,Services relatifs aux bâtiments et aménagement paysager,21.0,99.0
+2023,Appenzell Innerrhoden,82,Activités administratives et autres activités de soutien aux entreprises,8.0,10.0
+2023,Appenzell Innerrhoden,84,"Administration publique et défense, sécurité sociale obligatoire",51.0,302.0
+2023,Appenzell Innerrhoden,85,Enseignement,63.0,407.0
+2023,Appenzell Innerrhoden,86,Activités pour la santé humaine,82.0,322.0
+2023,Appenzell Innerrhoden,87,Hébergement médico-social et social,7.0,309.0
+2023,Appenzell Innerrhoden,88,Action sociale sans hébergement,13.0,85.0
+2023,Appenzell Innerrhoden,90,"Activités créatives, artistiques et de spectacle",42.0,55.0
+2023,Appenzell Innerrhoden,91,"Bibliothèques, archives, musées et autres activités culturelles",,22.0
+2023,Appenzell Innerrhoden,92,Organisation de jeux de hasard et d'argent,,
+2023,Appenzell Innerrhoden,93,"Activités sportives, récréatives et de loisirs",24.0,73.0
+2023,Appenzell Innerrhoden,94,Activités des organisations associatives,27.0,182.0
+2023,Appenzell Innerrhoden,95,Réparation d'ordinateurs et de biens personnels et domestiques,,4.0
+2023,Appenzell Innerrhoden,96,Autres services personnels,64.0,99.0
+2023,St. Gallen,,Division économique - total,39458.0,318271.0
+2023,St. Gallen,01,"Culture et production animale, chasse et services annexes",3784.0,10751.0
+2023,St. Gallen,02,Sylviculture et exploitation forestière,83.0,359.0
+2023,St. Gallen,03,Pêche et aquaculture,8.0,8.0
+2023,St. Gallen,05,Extraction de houille et de lignite,0.0,0.0
+2023,St. Gallen,06,Extraction d'hydrocarbures,0.0,0.0
+2023,St. Gallen,07,Extraction de minerais métalliques,0.0,0.0
+2023,St. Gallen,08,Autres industries extractives,21.0,307.0
+2023,St. Gallen,09,Services de soutien aux industries extractives,0.0,0.0
+2023,St. Gallen,10,Industries alimentaires,335.0,7137.0
+2023,St. Gallen,11,Fabrication de boissons,28.0,587.0
+2023,St. Gallen,12,Fabrication de produits à base de tabac,,8.0
+2023,St. Gallen,13,Fabrication de textiles,94.0,1467.0
+2023,St. Gallen,14,Industrie de l'habillement,96.0,697.0
+2023,St. Gallen,15,Industrie du cuir et de la chaussure,16.0,44.0
+2023,St. Gallen,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",481.0,3214.0
+2023,St. Gallen,17,Industrie du papier et du carton,26.0,752.0
+2023,St. Gallen,18,Imprimerie et reproduction d'enregistrements,125.0,1582.0
+2023,St. Gallen,19,Cokéfaction et raffinage,,
+2023,St. Gallen,20,Industrie chimique,56.0,1957.0
+2023,St. Gallen,21,Industrie pharmaceutique,8.0,650.0
+2023,St. Gallen,22,Fabrication de produits en caoutchouc et en plastique,93.0,3904.0
+2023,St. Gallen,23,Fabrication d'autres produits minéraux non métalliques,88.0,1827.0
+2023,St. Gallen,24,Métallurgie,19.0,1728.0
+2023,St. Gallen,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",562.0,10196.0
+2023,St. Gallen,26,"Fabrication de produits informatiques, électroniques et optiques",106.0,6667.0
+2023,St. Gallen,27,Fabrication d'équipements électriques,70.0,2350.0
+2023,St. Gallen,28,Fabrication de machines et équipements n.c.a.,210.0,10815.0
+2023,St. Gallen,29,Industrie automobile,24.0,731.0
+2023,St. Gallen,30,Fabrication d'autres matériels de transport,20.0,1712.0
+2023,St. Gallen,31,Fabrication de meubles,63.0,1004.0
+2023,St. Gallen,32,Autres industries manufacturières,218.0,2238.0
+2023,St. Gallen,33,Réparation et installation de machines et d'équipements,245.0,1469.0
+2023,St. Gallen,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",88.0,1635.0
+2023,St. Gallen,36,"Captage, traitement et distribution d'eau",56.0,289.0
+2023,St. Gallen,37,Collecte et traitement des eaux usées,55.0,399.0
+2023,St. Gallen,38,"Collecte, traitement et élimination des déchets, récupération",58.0,908.0
+2023,St. Gallen,39,Dépollution et autres services de gestion des déchets,,
+2023,St. Gallen,41,Construction de bâtiments,520.0,4558.0
+2023,St. Gallen,42,Génie civil,105.0,2174.0
+2023,St. Gallen,43,Travaux de construction spécialisés,2697.0,16519.0
+2023,St. Gallen,45,Commerce et réparation d'automobiles et de motocycles,1110.0,5937.0
+2023,St. Gallen,46,"Commerce de gros, à l'exception des automobiles et des motocycles",1325.0,10301.0
+2023,St. Gallen,47,"Commerce de détail, à l'exception des automobiles et des motocycles",2943.0,18131.0
+2023,St. Gallen,49,Transports terrestres et transport par conduites,490.0,6936.0
+2023,St. Gallen,50,Transports par eau,5.0,125.0
+2023,St. Gallen,51,Transports aériens,12.0,40.0
+2023,St. Gallen,52,Entreposage et services auxiliaires des transports,126.0,3506.0
+2023,St. Gallen,53,Activités de poste et de courrier,129.0,4064.0
+2023,St. Gallen,55,Hébergement,248.0,2953.0
+2023,St. Gallen,56,Restauration,1522.0,9632.0
+2023,St. Gallen,58,Édition,80.0,615.0
+2023,St. Gallen,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",120.0,322.0
+2023,St. Gallen,60,Programmation et diffusion,7.0,95.0
+2023,St. Gallen,61,Télécommunications,52.0,1044.0
+2023,St. Gallen,62,"Programmation, conseil et autres activités informatiques",880.0,5741.0
+2023,St. Gallen,63,Services d'information,53.0,323.0
+2023,St. Gallen,64,"Activités des services financiers, hors assurance et caisses de retraite",394.0,6137.0
+2023,St. Gallen,65,Assurance,74.0,2643.0
+2023,St. Gallen,66,Activités auxiliaires de services financiers et d'assurance,403.0,2889.0
+2023,St. Gallen,68,Activités immobilières,1203.0,4188.0
+2023,St. Gallen,69,Activités juridiques et comptables,1171.0,3938.0
+2023,St. Gallen,70,"Activités des sièges sociaux, conseil de gestion",1155.0,6002.0
+2023,St. Gallen,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",1506.0,8473.0
+2023,St. Gallen,72,Recherche-développement scientifique,47.0,449.0
+2023,St. Gallen,73,Publicité et études de marché,269.0,1289.0
+2023,St. Gallen,74,"Autres activités spécialisées, scientifiques et techniques",877.0,1503.0
+2023,St. Gallen,75,Activités vétérinaires,68.0,390.0
+2023,St. Gallen,77,Activités de location et location-bail,123.0,554.0
+2023,St. Gallen,78,Activités liées à l'emploi,147.0,5727.0
+2023,St. Gallen,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",123.0,550.0
+2023,St. Gallen,80,Enquêtes et sécurité,55.0,1055.0
+2023,St. Gallen,81,Services relatifs aux bâtiments et aménagement paysager,980.0,7567.0
+2023,St. Gallen,82,Activités administratives et autres activités de soutien aux entreprises,183.0,1162.0
+2023,St. Gallen,84,"Administration publique et défense, sécurité sociale obligatoire",347.0,9349.0
+2023,St. Gallen,85,Enseignement,1945.0,22545.0
+2023,St. Gallen,86,Activités pour la santé humaine,3148.0,25723.0
+2023,St. Gallen,87,Hébergement médico-social et social,223.0,13074.0
+2023,St. Gallen,88,Action sociale sans hébergement,643.0,6211.0
+2023,St. Gallen,90,"Activités créatives, artistiques et de spectacle",720.0,1734.0
+2023,St. Gallen,91,"Bibliothèques, archives, musées et autres activités culturelles",67.0,738.0
+2023,St. Gallen,92,Organisation de jeux de hasard et d'argent,,152.0
+2023,St. Gallen,93,"Activités sportives, récréatives et de loisirs",521.0,3249.0
+2023,St. Gallen,94,Activités des organisations associatives,703.0,5904.0
+2023,St. Gallen,95,Réparation d'ordinateurs et de biens personnels et domestiques,133.0,249.0
+2023,St. Gallen,96,Autres services personnels,2664.0,4412.0
+2023,Graubünden / Grigioni / Grischun,,Division économique - total,21073.0,141221.0
+2023,Graubünden / Grigioni / Grischun,01,"Culture et production animale, chasse et services annexes",2165.0,6148.0
+2023,Graubünden / Grigioni / Grischun,02,Sylviculture et exploitation forestière,133.0,773.0
+2023,Graubünden / Grigioni / Grischun,03,Pêche et aquaculture,10.0,51.0
+2023,Graubünden / Grigioni / Grischun,05,Extraction de houille et de lignite,0.0,0.0
+2023,Graubünden / Grigioni / Grischun,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Graubünden / Grigioni / Grischun,07,Extraction de minerais métalliques,0.0,0.0
+2023,Graubünden / Grigioni / Grischun,08,Autres industries extractives,25.0,305.0
+2023,Graubünden / Grigioni / Grischun,09,Services de soutien aux industries extractives,0.0,0.0
+2023,Graubünden / Grigioni / Grischun,10,Industries alimentaires,199.0,1898.0
+2023,Graubünden / Grigioni / Grischun,11,Fabrication de boissons,35.0,355.0
+2023,Graubünden / Grigioni / Grischun,12,Fabrication de produits à base de tabac,0.0,0.0
+2023,Graubünden / Grigioni / Grischun,13,Fabrication de textiles,25.0,38.0
+2023,Graubünden / Grigioni / Grischun,14,Industrie de l'habillement,32.0,46.0
+2023,Graubünden / Grigioni / Grischun,15,Industrie du cuir et de la chaussure,9.0,
+2023,Graubünden / Grigioni / Grischun,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",326.0,1636.0
+2023,Graubünden / Grigioni / Grischun,17,Industrie du papier et du carton,4.0,265.0
+2023,Graubünden / Grigioni / Grischun,18,Imprimerie et reproduction d'enregistrements,38.0,165.0
+2023,Graubünden / Grigioni / Grischun,19,Cokéfaction et raffinage,0.0,0.0
+2023,Graubünden / Grigioni / Grischun,20,Industrie chimique,20.0,1000.0
+2023,Graubünden / Grigioni / Grischun,21,Industrie pharmaceutique,,235.0
+2023,Graubünden / Grigioni / Grischun,22,Fabrication de produits en caoutchouc et en plastique,8.0,42.0
+2023,Graubünden / Grigioni / Grischun,23,Fabrication d'autres produits minéraux non métalliques,44.0,439.0
+2023,Graubünden / Grigioni / Grischun,24,Métallurgie,4.0,36.0
+2023,Graubünden / Grigioni / Grischun,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",155.0,1134.0
+2023,Graubünden / Grigioni / Grischun,26,"Fabrication de produits informatiques, électroniques et optiques",20.0,1702.0
+2023,Graubünden / Grigioni / Grischun,27,Fabrication d'équipements électriques,14.0,195.0
+2023,Graubünden / Grigioni / Grischun,28,Fabrication de machines et équipements n.c.a.,44.0,1672.0
+2023,Graubünden / Grigioni / Grischun,29,Industrie automobile,5.0,18.0
+2023,Graubünden / Grigioni / Grischun,30,Fabrication d'autres matériels de transport,,33.0
+2023,Graubünden / Grigioni / Grischun,31,Fabrication de meubles,35.0,174.0
+2023,Graubünden / Grigioni / Grischun,32,Autres industries manufacturières,80.0,215.0
+2023,Graubünden / Grigioni / Grischun,33,Réparation et installation de machines et d'équipements,80.0,1066.0
+2023,Graubünden / Grigioni / Grischun,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",67.0,1349.0
+2023,Graubünden / Grigioni / Grischun,36,"Captage, traitement et distribution d'eau",13.0,
+2023,Graubünden / Grigioni / Grischun,37,Collecte et traitement des eaux usées,40.0,136.0
+2023,Graubünden / Grigioni / Grischun,38,"Collecte, traitement et élimination des déchets, récupération",33.0,282.0
+2023,Graubünden / Grigioni / Grischun,39,Dépollution et autres services de gestion des déchets,,
+2023,Graubünden / Grigioni / Grischun,41,Construction de bâtiments,372.0,4489.0
+2023,Graubünden / Grigioni / Grischun,42,Génie civil,54.0,1049.0
+2023,Graubünden / Grigioni / Grischun,43,Travaux de construction spécialisés,1183.0,8232.0
+2023,Graubünden / Grigioni / Grischun,45,Commerce et réparation d'automobiles et de motocycles,469.0,2301.0
+2023,Graubünden / Grigioni / Grischun,46,"Commerce de gros, à l'exception des automobiles et des motocycles",462.0,3156.0
+2023,Graubünden / Grigioni / Grischun,47,"Commerce de détail, à l'exception des automobiles et des motocycles",1607.0,9194.0
+2023,Graubünden / Grigioni / Grischun,49,Transports terrestres et transport par conduites,366.0,5816.0
+2023,Graubünden / Grigioni / Grischun,50,Transports par eau,,690.0
+2023,Graubünden / Grigioni / Grischun,51,Transports aériens,7.0,92.0
+2023,Graubünden / Grigioni / Grischun,52,Entreposage et services auxiliaires des transports,65.0,907.0
+2023,Graubünden / Grigioni / Grischun,53,Activités de poste et de courrier,73.0,790.0
+2023,Graubünden / Grigioni / Grischun,55,Hébergement,820.0,12994.0
+2023,Graubünden / Grigioni / Grischun,56,Restauration,946.0,6408.0
+2023,Graubünden / Grigioni / Grischun,58,Édition,38.0,264.0
+2023,Graubünden / Grigioni / Grischun,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",74.0,175.0
+2023,Graubünden / Grigioni / Grischun,60,Programmation et diffusion,10.0,283.0
+2023,Graubünden / Grigioni / Grischun,61,Télécommunications,16.0,358.0
+2023,Graubünden / Grigioni / Grischun,62,"Programmation, conseil et autres activités informatiques",304.0,1347.0
+2023,Graubünden / Grigioni / Grischun,63,Services d'information,19.0,147.0
+2023,Graubünden / Grigioni / Grischun,64,"Activités des services financiers, hors assurance et caisses de retraite",224.0,1778.0
+2023,Graubünden / Grigioni / Grischun,65,Assurance,49.0,590.0
+2023,Graubünden / Grigioni / Grischun,66,Activités auxiliaires de services financiers et d'assurance,225.0,1192.0
+2023,Graubünden / Grigioni / Grischun,68,Activités immobilières,732.0,1922.0
+2023,Graubünden / Grigioni / Grischun,69,Activités juridiques et comptables,567.0,1982.0
+2023,Graubünden / Grigioni / Grischun,70,"Activités des sièges sociaux, conseil de gestion",546.0,1261.0
+2023,Graubünden / Grigioni / Grischun,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",977.0,4155.0
+2023,Graubünden / Grigioni / Grischun,72,Recherche-développement scientifique,41.0,544.0
+2023,Graubünden / Grigioni / Grischun,73,Publicité et études de marché,126.0,385.0
+2023,Graubünden / Grigioni / Grischun,74,"Autres activités spécialisées, scientifiques et techniques",500.0,809.0
+2023,Graubünden / Grigioni / Grischun,75,Activités vétérinaires,41.0,205.0
+2023,Graubünden / Grigioni / Grischun,77,Activités de location et location-bail,53.0,161.0
+2023,Graubünden / Grigioni / Grischun,78,Activités liées à l'emploi,32.0,720.0
+2023,Graubünden / Grigioni / Grischun,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",112.0,605.0
+2023,Graubünden / Grigioni / Grischun,80,Enquêtes et sécurité,14.0,301.0
+2023,Graubünden / Grigioni / Grischun,81,Services relatifs aux bâtiments et aménagement paysager,562.0,3240.0
+2023,Graubünden / Grigioni / Grischun,82,Activités administratives et autres activités de soutien aux entreprises,75.0,168.0
+2023,Graubünden / Grigioni / Grischun,84,"Administration publique et défense, sécurité sociale obligatoire",397.0,4829.0
+2023,Graubünden / Grigioni / Grischun,85,Enseignement,978.0,10190.0
+2023,Graubünden / Grigioni / Grischun,86,Activités pour la santé humaine,1444.0,11468.0
+2023,Graubünden / Grigioni / Grischun,87,Hébergement médico-social et social,100.0,5198.0
+2023,Graubünden / Grigioni / Grischun,88,Action sociale sans hébergement,285.0,1957.0
+2023,Graubünden / Grigioni / Grischun,90,"Activités créatives, artistiques et de spectacle",386.0,658.0
+2023,Graubünden / Grigioni / Grischun,91,"Bibliothèques, archives, musées et autres activités culturelles",62.0,433.0
+2023,Graubünden / Grigioni / Grischun,92,Organisation de jeux de hasard et d'argent,,88.0
+2023,Graubünden / Grigioni / Grischun,93,"Activités sportives, récréatives et de loisirs",446.0,1769.0
+2023,Graubünden / Grigioni / Grischun,94,Activités des organisations associatives,469.0,2613.0
+2023,Graubünden / Grigioni / Grischun,95,Réparation d'ordinateurs et de biens personnels et domestiques,80.0,180.0
+2023,Graubünden / Grigioni / Grischun,96,Autres services personnels,992.0,1655.0
+2023,Aargau,,Division économique - total,46890.0,363288.0
+2023,Aargau,01,"Culture et production animale, chasse et services annexes",3022.0,9370.0
+2023,Aargau,02,Sylviculture et exploitation forestière,91.0,501.0
+2023,Aargau,03,Pêche et aquaculture,4.0,12.0
+2023,Aargau,05,Extraction de houille et de lignite,0.0,0.0
+2023,Aargau,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Aargau,07,Extraction de minerais métalliques,0.0,0.0
+2023,Aargau,08,Autres industries extractives,29.0,427.0
+2023,Aargau,09,Services de soutien aux industries extractives,0.0,0.0
+2023,Aargau,10,Industries alimentaires,314.0,6857.0
+2023,Aargau,11,Fabrication de boissons,46.0,797.0
+2023,Aargau,12,Fabrication de produits à base de tabac,,53.0
+2023,Aargau,13,Fabrication de textiles,65.0,512.0
+2023,Aargau,14,Industrie de l'habillement,117.0,307.0
+2023,Aargau,15,Industrie du cuir et de la chaussure,19.0,67.0
+2023,Aargau,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",434.0,2668.0
+2023,Aargau,17,Industrie du papier et du carton,21.0,1178.0
+2023,Aargau,18,Imprimerie et reproduction d'enregistrements,146.0,1722.0
+2023,Aargau,19,Cokéfaction et raffinage,,40.0
+2023,Aargau,20,Industrie chimique,59.0,2864.0
+2023,Aargau,21,Industrie pharmaceutique,20.0,8181.0
+2023,Aargau,22,Fabrication de produits en caoutchouc et en plastique,82.0,3323.0
+2023,Aargau,23,Fabrication d'autres produits minéraux non métalliques,106.0,1765.0
+2023,Aargau,24,Métallurgie,16.0,1140.0
+2023,Aargau,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",581.0,6874.0
+2023,Aargau,26,"Fabrication de produits informatiques, électroniques et optiques",113.0,6554.0
+2023,Aargau,27,Fabrication d'équipements électriques,88.0,3424.0
+2023,Aargau,28,Fabrication de machines et équipements n.c.a.,211.0,7608.0
+2023,Aargau,29,Industrie automobile,10.0,100.0
+2023,Aargau,30,Fabrication d'autres matériels de transport,9.0,110.0
+2023,Aargau,31,Fabrication de meubles,66.0,712.0
+2023,Aargau,32,Autres industries manufacturières,260.0,1284.0
+2023,Aargau,33,Réparation et installation de machines et d'équipements,227.0,1202.0
+2023,Aargau,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",118.0,4847.0
+2023,Aargau,36,"Captage, traitement et distribution d'eau",25.0,71.0
+2023,Aargau,37,Collecte et traitement des eaux usées,57.0,548.0
+2023,Aargau,38,"Collecte, traitement et élimination des déchets, récupération",79.0,1273.0
+2023,Aargau,39,Dépollution et autres services de gestion des déchets,4.0,47.0
+2023,Aargau,41,Construction de bâtiments,590.0,5500.0
+2023,Aargau,42,Génie civil,99.0,2099.0
+2023,Aargau,43,Travaux de construction spécialisés,3278.0,19012.0
+2023,Aargau,45,Commerce et réparation d'automobiles et de motocycles,1504.0,7682.0
+2023,Aargau,46,"Commerce de gros, à l'exception des automobiles et des motocycles",1583.0,18945.0
+2023,Aargau,47,"Commerce de détail, à l'exception des automobiles et des motocycles",3365.0,23079.0
+2023,Aargau,49,Transports terrestres et transport par conduites,776.0,8046.0
+2023,Aargau,50,Transports par eau,7.0,592.0
+2023,Aargau,51,Transports aériens,7.0,16.0
+2023,Aargau,52,Entreposage et services auxiliaires des transports,163.0,9313.0
+2023,Aargau,53,Activités de poste et de courrier,157.0,2678.0
+2023,Aargau,55,Hébergement,153.0,1981.0
+2023,Aargau,56,Restauration,1487.0,9119.0
+2023,Aargau,58,Édition,84.0,1084.0
+2023,Aargau,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",192.0,567.0
+2023,Aargau,60,Programmation et diffusion,6.0,84.0
+2023,Aargau,61,Télécommunications,58.0,664.0
+2023,Aargau,62,"Programmation, conseil et autres activités informatiques",1213.0,6246.0
+2023,Aargau,63,Services d'information,68.0,304.0
+2023,Aargau,64,"Activités des services financiers, hors assurance et caisses de retraite",347.0,4299.0
+2023,Aargau,65,Assurance,74.0,1416.0
+2023,Aargau,66,Activités auxiliaires de services financiers et d'assurance,413.0,2921.0
+2023,Aargau,68,Activités immobilières,1462.0,4060.0
+2023,Aargau,69,Activités juridiques et comptables,1306.0,3661.0
+2023,Aargau,70,"Activités des sièges sociaux, conseil de gestion",1508.0,6298.0
+2023,Aargau,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",1700.0,8789.0
+2023,Aargau,72,Recherche-développement scientifique,72.0,4067.0
+2023,Aargau,73,Publicité et études de marché,318.0,814.0
+2023,Aargau,74,"Autres activités spécialisées, scientifiques et techniques",1195.0,2006.0
+2023,Aargau,75,Activités vétérinaires,108.0,778.0
+2023,Aargau,77,Activités de location et location-bail,159.0,1209.0
+2023,Aargau,78,Activités liées à l'emploi,169.0,8241.0
+2023,Aargau,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",144.0,931.0
+2023,Aargau,80,Enquêtes et sécurité,47.0,430.0
+2023,Aargau,81,Services relatifs aux bâtiments et aménagement paysager,1664.0,11113.0
+2023,Aargau,82,Activités administratives et autres activités de soutien aux entreprises,259.0,1019.0
+2023,Aargau,84,"Administration publique et défense, sécurité sociale obligatoire",541.0,10462.0
+2023,Aargau,85,Enseignement,2708.0,26020.0
+2023,Aargau,86,Activités pour la santé humaine,4153.0,30966.0
+2023,Aargau,87,Hébergement médico-social et social,223.0,13925.0
+2023,Aargau,88,Action sociale sans hébergement,1099.0,8002.0
+2023,Aargau,90,"Activités créatives, artistiques et de spectacle",975.0,1700.0
+2023,Aargau,91,"Bibliothèques, archives, musées et autres activités culturelles",78.0,790.0
+2023,Aargau,92,Organisation de jeux de hasard et d'argent,7.0,317.0
+2023,Aargau,93,"Activités sportives, récréatives et de loisirs",610.0,2897.0
+2023,Aargau,94,Activités des organisations associatives,726.0,6046.0
+2023,Aargau,95,Réparation d'ordinateurs et de biens personnels et domestiques,199.0,595.0
+2023,Aargau,96,Autres services personnels,3392.0,6067.0
+2023,Thurgau,,Division économique - total,22004.0,148637.0
+2023,Thurgau,01,"Culture et production animale, chasse et services annexes",2486.0,8714.0
+2023,Thurgau,02,Sylviculture et exploitation forestière,51.0,190.0
+2023,Thurgau,03,Pêche et aquaculture,7.0,29.0
+2023,Thurgau,05,Extraction de houille et de lignite,0.0,0.0
+2023,Thurgau,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Thurgau,07,Extraction de minerais métalliques,0.0,0.0
+2023,Thurgau,08,Autres industries extractives,12.0,136.0
+2023,Thurgau,09,Services de soutien aux industries extractives,0.0,0.0
+2023,Thurgau,10,Industries alimentaires,191.0,3857.0
+2023,Thurgau,11,Fabrication de boissons,17.0,244.0
+2023,Thurgau,12,Fabrication de produits à base de tabac,0.0,0.0
+2023,Thurgau,13,Fabrication de textiles,47.0,292.0
+2023,Thurgau,14,Industrie de l'habillement,27.0,126.0
+2023,Thurgau,15,Industrie du cuir et de la chaussure,15.0,73.0
+2023,Thurgau,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",291.0,1936.0
+2023,Thurgau,17,Industrie du papier et du carton,5.0,533.0
+2023,Thurgau,18,Imprimerie et reproduction d'enregistrements,59.0,317.0
+2023,Thurgau,19,Cokéfaction et raffinage,0.0,0.0
+2023,Thurgau,20,Industrie chimique,38.0,995.0
+2023,Thurgau,21,Industrie pharmaceutique,12.0,582.0
+2023,Thurgau,22,Fabrication de produits en caoutchouc et en plastique,42.0,1436.0
+2023,Thurgau,23,Fabrication d'autres produits minéraux non métalliques,52.0,872.0
+2023,Thurgau,24,Métallurgie,14.0,839.0
+2023,Thurgau,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",348.0,4772.0
+2023,Thurgau,26,"Fabrication de produits informatiques, électroniques et optiques",44.0,1538.0
+2023,Thurgau,27,Fabrication d'équipements électriques,32.0,1528.0
+2023,Thurgau,28,Fabrication de machines et équipements n.c.a.,112.0,2692.0
+2023,Thurgau,29,Industrie automobile,12.0,896.0
+2023,Thurgau,30,Fabrication d'autres matériels de transport,23.0,2098.0
+2023,Thurgau,31,Fabrication de meubles,48.0,1039.0
+2023,Thurgau,32,Autres industries manufacturières,103.0,827.0
+2023,Thurgau,33,Réparation et installation de machines et d'équipements,153.0,1083.0
+2023,Thurgau,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",54.0,656.0
+2023,Thurgau,36,"Captage, traitement et distribution d'eau",5.0,
+2023,Thurgau,37,Collecte et traitement des eaux usées,28.0,163.0
+2023,Thurgau,38,"Collecte, traitement et élimination des déchets, récupération",41.0,467.0
+2023,Thurgau,39,Dépollution et autres services de gestion des déchets,,
+2023,Thurgau,41,Construction de bâtiments,293.0,2636.0
+2023,Thurgau,42,Génie civil,53.0,1037.0
+2023,Thurgau,43,Travaux de construction spécialisés,1397.0,8170.0
+2023,Thurgau,45,Commerce et réparation d'automobiles et de motocycles,782.0,3190.0
+2023,Thurgau,46,"Commerce de gros, à l'exception des automobiles et des motocycles",744.0,6761.0
+2023,Thurgau,47,"Commerce de détail, à l'exception des automobiles et des motocycles",1441.0,7955.0
+2023,Thurgau,49,Transports terrestres et transport par conduites,292.0,2979.0
+2023,Thurgau,50,Transports par eau,4.0,90.0
+2023,Thurgau,51,Transports aériens,4.0,
+2023,Thurgau,52,Entreposage et services auxiliaires des transports,68.0,1605.0
+2023,Thurgau,53,Activités de poste et de courrier,58.0,1275.0
+2023,Thurgau,55,Hébergement,105.0,1136.0
+2023,Thurgau,56,Restauration,720.0,3138.0
+2023,Thurgau,58,Édition,42.0,196.0
+2023,Thurgau,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",66.0,131.0
+2023,Thurgau,60,Programmation et diffusion,,
+2023,Thurgau,61,Télécommunications,22.0,169.0
+2023,Thurgau,62,"Programmation, conseil et autres activités informatiques",521.0,1907.0
+2023,Thurgau,63,Services d'information,27.0,219.0
+2023,Thurgau,64,"Activités des services financiers, hors assurance et caisses de retraite",212.0,1859.0
+2023,Thurgau,65,Assurance,34.0,203.0
+2023,Thurgau,66,Activités auxiliaires de services financiers et d'assurance,210.0,1168.0
+2023,Thurgau,68,Activités immobilières,663.0,1705.0
+2023,Thurgau,69,Activités juridiques et comptables,541.0,1368.0
+2023,Thurgau,70,"Activités des sièges sociaux, conseil de gestion",676.0,2178.0
+2023,Thurgau,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",713.0,3603.0
+2023,Thurgau,72,Recherche-développement scientifique,36.0,636.0
+2023,Thurgau,73,Publicité et études de marché,161.0,595.0
+2023,Thurgau,74,"Autres activités spécialisées, scientifiques et techniques",488.0,915.0
+2023,Thurgau,75,Activités vétérinaires,48.0,301.0
+2023,Thurgau,77,Activités de location et location-bail,65.0,331.0
+2023,Thurgau,78,Activités liées à l'emploi,77.0,1934.0
+2023,Thurgau,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",47.0,345.0
+2023,Thurgau,80,Enquêtes et sécurité,23.0,578.0
+2023,Thurgau,81,Services relatifs aux bâtiments et aménagement paysager,673.0,3593.0
+2023,Thurgau,82,Activités administratives et autres activités de soutien aux entreprises,92.0,1072.0
+2023,Thurgau,84,"Administration publique et défense, sécurité sociale obligatoire",270.0,4667.0
+2023,Thurgau,85,Enseignement,1102.0,9972.0
+2023,Thurgau,86,Activités pour la santé humaine,1691.0,12818.0
+2023,Thurgau,87,Hébergement médico-social et social,115.0,6849.0
+2023,Thurgau,88,Action sociale sans hébergement,426.0,3366.0
+2023,Thurgau,90,"Activités créatives, artistiques et de spectacle",370.0,581.0
+2023,Thurgau,91,"Bibliothèques, archives, musées et autres activités culturelles",30.0,218.0
+2023,Thurgau,92,Organisation de jeux de hasard et d'argent,4.0,17.0
+2023,Thurgau,93,"Activités sportives, récréatives et de loisirs",307.0,1400.0
+2023,Thurgau,94,Activités des organisations associatives,380.0,2475.0
+2023,Thurgau,95,Réparation d'ordinateurs et de biens personnels et domestiques,74.0,113.0
+2023,Thurgau,96,Autres services personnels,1466.0,2221.0
+2023,Ticino,,Division économique - total,40669.0,252486.0
+2023,Ticino,01,"Culture et production animale, chasse et services annexes",1052.0,2989.0
+2023,Ticino,02,Sylviculture et exploitation forestière,84.0,456.0
+2023,Ticino,03,Pêche et aquaculture,5.0,5.0
+2023,Ticino,05,Extraction de houille et de lignite,0.0,0.0
+2023,Ticino,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Ticino,07,Extraction de minerais métalliques,0.0,0.0
+2023,Ticino,08,Autres industries extractives,19.0,242.0
+2023,Ticino,09,Services de soutien aux industries extractives,0.0,0.0
+2023,Ticino,10,Industries alimentaires,221.0,2373.0
+2023,Ticino,11,Fabrication de boissons,50.0,276.0
+2023,Ticino,12,Fabrication de produits à base de tabac,,56.0
+2023,Ticino,13,Fabrication de textiles,22.0,131.0
+2023,Ticino,14,Industrie de l'habillement,124.0,1519.0
+2023,Ticino,15,Industrie du cuir et de la chaussure,21.0,338.0
+2023,Ticino,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",247.0,1155.0
+2023,Ticino,17,Industrie du papier et du carton,11.0,243.0
+2023,Ticino,18,Imprimerie et reproduction d'enregistrements,86.0,438.0
+2023,Ticino,19,Cokéfaction et raffinage,,16.0
+2023,Ticino,20,Industrie chimique,47.0,554.0
+2023,Ticino,21,Industrie pharmaceutique,32.0,2418.0
+2023,Ticino,22,Fabrication de produits en caoutchouc et en plastique,29.0,895.0
+2023,Ticino,23,Fabrication d'autres produits minéraux non métalliques,89.0,720.0
+2023,Ticino,24,Métallurgie,15.0,1732.0
+2023,Ticino,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",324.0,3806.0
+2023,Ticino,26,"Fabrication de produits informatiques, électroniques et optiques",101.0,4265.0
+2023,Ticino,27,Fabrication d'équipements électriques,34.0,1470.0
+2023,Ticino,28,Fabrication de machines et équipements n.c.a.,67.0,1631.0
+2023,Ticino,29,Industrie automobile,15.0,230.0
+2023,Ticino,30,Fabrication d'autres matériels de transport,20.0,186.0
+2023,Ticino,31,Fabrication de meubles,29.0,99.0
+2023,Ticino,32,Autres industries manufacturières,196.0,3128.0
+2023,Ticino,33,Réparation et installation de machines et d'équipements,160.0,670.0
+2023,Ticino,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",60.0,1824.0
+2023,Ticino,36,"Captage, traitement et distribution d'eau",16.0,87.0
+2023,Ticino,37,Collecte et traitement des eaux usées,25.0,317.0
+2023,Ticino,38,"Collecte, traitement et élimination des déchets, récupération",59.0,624.0
+2023,Ticino,39,Dépollution et autres services de gestion des déchets,,16.0
+2023,Ticino,41,Construction de bâtiments,875.0,6760.0
+2023,Ticino,42,Génie civil,65.0,1038.0
+2023,Ticino,43,Travaux de construction spécialisés,2403.0,12578.0
+2023,Ticino,45,Commerce et réparation d'automobiles et de motocycles,1058.0,4729.0
+2023,Ticino,46,"Commerce de gros, à l'exception des automobiles et des motocycles",2065.0,12449.0
+2023,Ticino,47,"Commerce de détail, à l'exception des automobiles et des motocycles",3100.0,15244.0
+2023,Ticino,49,Transports terrestres et transport par conduites,730.0,6632.0
+2023,Ticino,50,Transports par eau,21.0,155.0
+2023,Ticino,51,Transports aériens,11.0,106.0
+2023,Ticino,52,Entreposage et services auxiliaires des transports,245.0,2795.0
+2023,Ticino,53,Activités de poste et de courrier,119.0,1560.0
+2023,Ticino,55,Hébergement,466.0,3922.0
+2023,Ticino,56,Restauration,1702.0,9088.0
+2023,Ticino,58,Édition,75.0,524.0
+2023,Ticino,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",222.0,732.0
+2023,Ticino,60,Programmation et diffusion,8.0,1378.0
+2023,Ticino,61,Télécommunications,51.0,734.0
+2023,Ticino,62,"Programmation, conseil et autres activités informatiques",1088.0,5584.0
+2023,Ticino,63,Services d'information,70.0,746.0
+2023,Ticino,64,"Activités des services financiers, hors assurance et caisses de retraite",512.0,6327.0
+2023,Ticino,65,Assurance,50.0,1105.0
+2023,Ticino,66,Activités auxiliaires de services financiers et d'assurance,825.0,4945.0
+2023,Ticino,68,Activités immobilières,1219.0,3318.0
+2023,Ticino,69,Activités juridiques et comptables,1545.0,5679.0
+2023,Ticino,70,"Activités des sièges sociaux, conseil de gestion",1804.0,4621.0
+2023,Ticino,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",1982.0,7457.0
+2023,Ticino,72,Recherche-développement scientifique,157.0,1158.0
+2023,Ticino,73,Publicité et études de marché,298.0,1055.0
+2023,Ticino,74,"Autres activités spécialisées, scientifiques et techniques",1275.0,1985.0
+2023,Ticino,75,Activités vétérinaires,77.0,344.0
+2023,Ticino,77,Activités de location et location-bail,126.0,577.0
+2023,Ticino,78,Activités liées à l'emploi,84.0,6819.0
+2023,Ticino,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",203.0,900.0
+2023,Ticino,80,Enquêtes et sécurité,67.0,1278.0
+2023,Ticino,81,Services relatifs aux bâtiments et aménagement paysager,1267.0,7067.0
+2023,Ticino,82,Activités administratives et autres activités de soutien aux entreprises,239.0,1062.0
+2023,Ticino,84,"Administration publique et défense, sécurité sociale obligatoire",649.0,10314.0
+2023,Ticino,85,Enseignement,1518.0,15801.0
+2023,Ticino,86,Activités pour la santé humaine,3750.0,21191.0
+2023,Ticino,87,Hébergement médico-social et social,140.0,9158.0
+2023,Ticino,88,Action sociale sans hébergement,383.0,4825.0
+2023,Ticino,90,"Activités créatives, artistiques et de spectacle",612.0,1244.0
+2023,Ticino,91,"Bibliothèques, archives, musées et autres activités culturelles",56.0,554.0
+2023,Ticino,92,Organisation de jeux de hasard et d'argent,4.0,533.0
+2023,Ticino,93,"Activités sportives, récréatives et de loisirs",571.0,3285.0
+2023,Ticino,94,Activités des organisations associatives,692.0,3409.0
+2023,Ticino,95,Réparation d'ordinateurs et de biens personnels et domestiques,148.0,260.0
+2023,Ticino,96,Autres services personnels,2777.0,4552.0
+2023,Vaud,,Division économique - total,66791.0,494652.0
+2023,Vaud,01,"Culture et production animale, chasse et services annexes",3590.0,12401.0
+2023,Vaud,02,Sylviculture et exploitation forestière,126.0,573.0
+2023,Vaud,03,Pêche et aquaculture,43.0,84.0
+2023,Vaud,05,Extraction de houille et de lignite,0.0,0.0
+2023,Vaud,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Vaud,07,Extraction de minerais métalliques,0.0,0.0
+2023,Vaud,08,Autres industries extractives,21.0,277.0
+2023,Vaud,09,Services de soutien aux industries extractives,0.0,0.0
+2023,Vaud,10,Industries alimentaires,462.0,6444.0
+2023,Vaud,11,Fabrication de boissons,80.0,746.0
+2023,Vaud,12,Fabrication de produits à base de tabac,,20.0
+2023,Vaud,13,Fabrication de textiles,56.0,117.0
+2023,Vaud,14,Industrie de l'habillement,150.0,194.0
+2023,Vaud,15,Industrie du cuir et de la chaussure,22.0,39.0
+2023,Vaud,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",628.0,2694.0
+2023,Vaud,17,Industrie du papier et du carton,13.0,211.0
+2023,Vaud,18,Imprimerie et reproduction d'enregistrements,132.0,808.0
+2023,Vaud,19,Cokéfaction et raffinage,0.0,0.0
+2023,Vaud,20,Industrie chimique,90.0,1681.0
+2023,Vaud,21,Industrie pharmaceutique,28.0,3556.0
+2023,Vaud,22,Fabrication de produits en caoutchouc et en plastique,39.0,554.0
+2023,Vaud,23,Fabrication d'autres produits minéraux non métalliques,131.0,1232.0
+2023,Vaud,24,Métallurgie,12.0,268.0
+2023,Vaud,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",571.0,4027.0
+2023,Vaud,26,"Fabrication de produits informatiques, électroniques et optiques",204.0,9650.0
+2023,Vaud,27,Fabrication d'équipements électriques,70.0,1378.0
+2023,Vaud,28,Fabrication de machines et équipements n.c.a.,63.0,3031.0
+2023,Vaud,29,Industrie automobile,13.0,291.0
+2023,Vaud,30,Fabrication d'autres matériels de transport,34.0,857.0
+2023,Vaud,31,Fabrication de meubles,77.0,432.0
+2023,Vaud,32,Autres industries manufacturières,313.0,2338.0
+2023,Vaud,33,Réparation et installation de machines et d'équipements,224.0,1107.0
+2023,Vaud,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",72.0,2684.0
+2023,Vaud,36,"Captage, traitement et distribution d'eau",47.0,353.0
+2023,Vaud,37,Collecte et traitement des eaux usées,73.0,534.0
+2023,Vaud,38,"Collecte, traitement et élimination des déchets, récupération",119.0,1220.0
+2023,Vaud,39,Dépollution et autres services de gestion des déchets,,28.0
+2023,Vaud,41,Construction de bâtiments,1017.0,6986.0
+2023,Vaud,42,Génie civil,46.0,1781.0
+2023,Vaud,43,Travaux de construction spécialisés,3800.0,22485.0
+2023,Vaud,45,Commerce et réparation d'automobiles et de motocycles,1495.0,7839.0
+2023,Vaud,46,"Commerce de gros, à l'exception des automobiles et des motocycles",1782.0,18157.0
+2023,Vaud,47,"Commerce de détail, à l'exception des automobiles et des motocycles",4851.0,29500.0
+2023,Vaud,49,Transports terrestres et transport par conduites,1161.0,12048.0
+2023,Vaud,50,Transports par eau,9.0,336.0
+2023,Vaud,51,Transports aériens,8.0,87.0
+2023,Vaud,52,Entreposage et services auxiliaires des transports,176.0,2928.0
+2023,Vaud,53,Activités de poste et de courrier,181.0,2913.0
+2023,Vaud,55,Hébergement,378.0,5631.0
+2023,Vaud,56,Restauration,2562.0,16662.0
+2023,Vaud,58,Édition,216.0,1894.0
+2023,Vaud,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",473.0,1113.0
+2023,Vaud,60,Programmation et diffusion,11.0,820.0
+2023,Vaud,61,Télécommunications,95.0,2442.0
+2023,Vaud,62,"Programmation, conseil et autres activités informatiques",1666.0,11557.0
+2023,Vaud,63,Services d'information,97.0,667.0
+2023,Vaud,64,"Activités des services financiers, hors assurance et caisses de retraite",561.0,6953.0
+2023,Vaud,65,Assurance,96.0,5275.0
+2023,Vaud,66,Activités auxiliaires de services financiers et d'assurance,1051.0,6489.0
+2023,Vaud,68,Activités immobilières,1686.0,6918.0
+2023,Vaud,69,Activités juridiques et comptables,2059.0,7696.0
+2023,Vaud,70,"Activités des sièges sociaux, conseil de gestion",2591.0,14703.0
+2023,Vaud,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",2163.0,12159.0
+2023,Vaud,72,Recherche-développement scientifique,347.0,5390.0
+2023,Vaud,73,Publicité et études de marché,365.0,1672.0
+2023,Vaud,74,"Autres activités spécialisées, scientifiques et techniques",2599.0,4891.0
+2023,Vaud,75,Activités vétérinaires,142.0,757.0
+2023,Vaud,77,Activités de location et location-bail,206.0,1119.0
+2023,Vaud,78,Activités liées à l'emploi,235.0,14981.0
+2023,Vaud,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",223.0,1012.0
+2023,Vaud,80,Enquêtes et sécurité,75.0,2786.0
+2023,Vaud,81,Services relatifs aux bâtiments et aménagement paysager,1761.0,15988.0
+2023,Vaud,82,Activités administratives et autres activités de soutien aux entreprises,309.0,1426.0
+2023,Vaud,84,"Administration publique et défense, sécurité sociale obligatoire",1037.0,18449.0
+2023,Vaud,85,Enseignement,3786.0,43635.0
+2023,Vaud,86,Activités pour la santé humaine,8381.0,52004.0
+2023,Vaud,87,Hébergement médico-social et social,343.0,16919.0
+2023,Vaud,88,Action sociale sans hébergement,1335.0,19536.0
+2023,Vaud,90,"Activités créatives, artistiques et de spectacle",1363.0,3331.0
+2023,Vaud,91,"Bibliothèques, archives, musées et autres activités culturelles",129.0,1653.0
+2023,Vaud,92,Organisation de jeux de hasard et d'argent,5.0,500.0
+2023,Vaud,93,"Activités sportives, récréatives et de loisirs",1026.0,7117.0
+2023,Vaud,94,Activités des organisations associatives,1143.0,8431.0
+2023,Vaud,95,Réparation d'ordinateurs et de biens personnels et domestiques,250.0,556.0
+2023,Vaud,96,Autres services personnels,3992.0,6631.0
+2023,Valais / Wallis,,Division économique - total,32000.0,198758.0
+2023,Valais / Wallis,01,"Culture et production animale, chasse et services annexes",2690.0,10021.0
+2023,Valais / Wallis,02,Sylviculture et exploitation forestière,57.0,476.0
+2023,Valais / Wallis,03,Pêche et aquaculture,9.0,75.0
+2023,Valais / Wallis,05,Extraction de houille et de lignite,0.0,0.0
+2023,Valais / Wallis,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Valais / Wallis,07,Extraction de minerais métalliques,0.0,0.0
+2023,Valais / Wallis,08,Autres industries extractives,12.0,138.0
+2023,Valais / Wallis,09,Services de soutien aux industries extractives,0.0,0.0
+2023,Valais / Wallis,10,Industries alimentaires,227.0,1978.0
+2023,Valais / Wallis,11,Fabrication de boissons,96.0,837.0
+2023,Valais / Wallis,12,Fabrication de produits à base de tabac,0.0,0.0
+2023,Valais / Wallis,13,Fabrication de textiles,28.0,39.0
+2023,Valais / Wallis,14,Industrie de l'habillement,83.0,91.0
+2023,Valais / Wallis,15,Industrie du cuir et de la chaussure,7.0,14.0
+2023,Valais / Wallis,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",485.0,2355.0
+2023,Valais / Wallis,17,Industrie du papier et du carton,5.0,21.0
+2023,Valais / Wallis,18,Imprimerie et reproduction d'enregistrements,81.0,437.0
+2023,Valais / Wallis,19,Cokéfaction et raffinage,0.0,0.0
+2023,Valais / Wallis,20,Industrie chimique,50.0,1878.0
+2023,Valais / Wallis,21,Industrie pharmaceutique,11.0,5994.0
+2023,Valais / Wallis,22,Fabrication de produits en caoutchouc et en plastique,16.0,159.0
+2023,Valais / Wallis,23,Fabrication d'autres produits minéraux non métalliques,51.0,375.0
+2023,Valais / Wallis,24,Métallurgie,12.0,1193.0
+2023,Valais / Wallis,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",240.0,2270.0
+2023,Valais / Wallis,26,"Fabrication de produits informatiques, électroniques et optiques",34.0,792.0
+2023,Valais / Wallis,27,Fabrication d'équipements électriques,22.0,465.0
+2023,Valais / Wallis,28,Fabrication de machines et équipements n.c.a.,32.0,1492.0
+2023,Valais / Wallis,29,Industrie automobile,5.0,30.0
+2023,Valais / Wallis,30,Fabrication d'autres matériels de transport,8.0,72.0
+2023,Valais / Wallis,31,Fabrication de meubles,51.0,229.0
+2023,Valais / Wallis,32,Autres industries manufacturières,119.0,509.0
+2023,Valais / Wallis,33,Réparation et installation de machines et d'équipements,109.0,499.0
+2023,Valais / Wallis,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",84.0,2541.0
+2023,Valais / Wallis,36,"Captage, traitement et distribution d'eau",15.0,42.0
+2023,Valais / Wallis,37,Collecte et traitement des eaux usées,31.0,162.0
+2023,Valais / Wallis,38,"Collecte, traitement et élimination des déchets, récupération",75.0,559.0
+2023,Valais / Wallis,39,Dépollution et autres services de gestion des déchets,,
+2023,Valais / Wallis,41,Construction de bâtiments,617.0,4808.0
+2023,Valais / Wallis,42,Génie civil,50.0,794.0
+2023,Valais / Wallis,43,Travaux de construction spécialisés,2109.0,12120.0
+2023,Valais / Wallis,45,Commerce et réparation d'automobiles et de motocycles,825.0,3817.0
+2023,Valais / Wallis,46,"Commerce de gros, à l'exception des automobiles et des motocycles",676.0,4125.0
+2023,Valais / Wallis,47,"Commerce de détail, à l'exception des automobiles et des motocycles",2516.0,14475.0
+2023,Valais / Wallis,49,Transports terrestres et transport par conduites,524.0,7670.0
+2023,Valais / Wallis,50,Transports par eau,,
+2023,Valais / Wallis,51,Transports aériens,11.0,358.0
+2023,Valais / Wallis,52,Entreposage et services auxiliaires des transports,72.0,892.0
+2023,Valais / Wallis,53,Activités de poste et de courrier,104.0,1146.0
+2023,Valais / Wallis,55,Hébergement,958.0,8846.0
+2023,Valais / Wallis,56,Restauration,1796.0,10185.0
+2023,Valais / Wallis,58,Édition,41.0,179.0
+2023,Valais / Wallis,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",146.0,223.0
+2023,Valais / Wallis,60,Programmation et diffusion,6.0,194.0
+2023,Valais / Wallis,61,Télécommunications,40.0,525.0
+2023,Valais / Wallis,62,"Programmation, conseil et autres activités informatiques",460.0,1498.0
+2023,Valais / Wallis,63,Services d'information,28.0,63.0
+2023,Valais / Wallis,64,"Activités des services financiers, hors assurance et caisses de retraite",266.0,2147.0
+2023,Valais / Wallis,65,Assurance,40.0,283.0
+2023,Valais / Wallis,66,Activités auxiliaires de services financiers et d'assurance,349.0,3378.0
+2023,Valais / Wallis,68,Activités immobilières,1276.0,3067.0
+2023,Valais / Wallis,69,Activités juridiques et comptables,787.0,2517.0
+2023,Valais / Wallis,70,"Activités des sièges sociaux, conseil de gestion",643.0,1524.0
+2023,Valais / Wallis,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",1050.0,5052.0
+2023,Valais / Wallis,72,Recherche-développement scientifique,69.0,1402.0
+2023,Valais / Wallis,73,Publicité et études de marché,154.0,529.0
+2023,Valais / Wallis,74,"Autres activités spécialisées, scientifiques et techniques",878.0,1259.0
+2023,Valais / Wallis,75,Activités vétérinaires,40.0,204.0
+2023,Valais / Wallis,77,Activités de location et location-bail,78.0,261.0
+2023,Valais / Wallis,78,Activités liées à l'emploi,70.0,4346.0
+2023,Valais / Wallis,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",164.0,1096.0
+2023,Valais / Wallis,80,Enquêtes et sécurité,41.0,572.0
+2023,Valais / Wallis,81,Services relatifs aux bâtiments et aménagement paysager,806.0,4290.0
+2023,Valais / Wallis,82,Activités administratives et autres activités de soutien aux entreprises,150.0,462.0
+2023,Valais / Wallis,84,"Administration publique et défense, sécurité sociale obligatoire",467.0,7207.0
+2023,Valais / Wallis,85,Enseignement,1509.0,11855.0
+2023,Valais / Wallis,86,Activités pour la santé humaine,2708.0,15638.0
+2023,Valais / Wallis,87,Hébergement médico-social et social,137.0,8236.0
+2023,Valais / Wallis,88,Action sociale sans hébergement,361.0,5085.0
+2023,Valais / Wallis,90,"Activités créatives, artistiques et de spectacle",665.0,935.0
+2023,Valais / Wallis,91,"Bibliothèques, archives, musées et autres activités culturelles",59.0,400.0
+2023,Valais / Wallis,92,Organisation de jeux de hasard et d'argent,5.0,68.0
+2023,Valais / Wallis,93,"Activités sportives, récréatives et de loisirs",780.0,2467.0
+2023,Valais / Wallis,94,Activités des organisations associatives,513.0,3081.0
+2023,Valais / Wallis,95,Réparation d'ordinateurs et de biens personnels et domestiques,81.0,129.0
+2023,Valais / Wallis,96,Autres services personnels,2128.0,3604.0
+2023,Neuchâtel,,Division économique - total,14333.0,114700.0
+2023,Neuchâtel,01,"Culture et production animale, chasse et services annexes",762.0,2196.0
+2023,Neuchâtel,02,Sylviculture et exploitation forestière,48.0,181.0
+2023,Neuchâtel,03,Pêche et aquaculture,10.0,15.0
+2023,Neuchâtel,05,Extraction de houille et de lignite,0.0,0.0
+2023,Neuchâtel,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Neuchâtel,07,Extraction de minerais métalliques,0.0,0.0
+2023,Neuchâtel,08,Autres industries extractives,,34.0
+2023,Neuchâtel,09,Services de soutien aux industries extractives,0.0,0.0
+2023,Neuchâtel,10,Industries alimentaires,99.0,906.0
+2023,Neuchâtel,11,Fabrication de boissons,28.0,86.0
+2023,Neuchâtel,12,Fabrication de produits à base de tabac,,1374.0
+2023,Neuchâtel,13,Fabrication de textiles,13.0,18.0
+2023,Neuchâtel,14,Industrie de l'habillement,32.0,48.0
+2023,Neuchâtel,15,Industrie du cuir et de la chaussure,10.0,218.0
+2023,Neuchâtel,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",195.0,779.0
+2023,Neuchâtel,17,Industrie du papier et du carton,5.0,152.0
+2023,Neuchâtel,18,Imprimerie et reproduction d'enregistrements,38.0,150.0
+2023,Neuchâtel,19,Cokéfaction et raffinage,,302.0
+2023,Neuchâtel,20,Industrie chimique,16.0,145.0
+2023,Neuchâtel,21,Industrie pharmaceutique,9.0,1583.0
+2023,Neuchâtel,22,Fabrication de produits en caoutchouc et en plastique,9.0,61.0
+2023,Neuchâtel,23,Fabrication d'autres produits minéraux non métalliques,34.0,506.0
+2023,Neuchâtel,24,Métallurgie,6.0,504.0
+2023,Neuchâtel,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",264.0,3368.0
+2023,Neuchâtel,26,"Fabrication de produits informatiques, électroniques et optiques",337.0,17307.0
+2023,Neuchâtel,27,Fabrication d'équipements électriques,29.0,838.0
+2023,Neuchâtel,28,Fabrication de machines et équipements n.c.a.,37.0,1767.0
+2023,Neuchâtel,29,Industrie automobile,,13.0
+2023,Neuchâtel,30,Fabrication d'autres matériels de transport,4.0,
+2023,Neuchâtel,31,Fabrication de meubles,15.0,15.0
+2023,Neuchâtel,32,Autres industries manufacturières,116.0,1776.0
+2023,Neuchâtel,33,Réparation et installation de machines et d'équipements,65.0,242.0
+2023,Neuchâtel,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",15.0,578.0
+2023,Neuchâtel,36,"Captage, traitement et distribution d'eau",8.0,17.0
+2023,Neuchâtel,37,Collecte et traitement des eaux usées,12.0,73.0
+2023,Neuchâtel,38,"Collecte, traitement et élimination des déchets, récupération",18.0,197.0
+2023,Neuchâtel,39,Dépollution et autres services de gestion des déchets,0.0,0.0
+2023,Neuchâtel,41,Construction de bâtiments,175.0,1372.0
+2023,Neuchâtel,42,Génie civil,14.0,252.0
+2023,Neuchâtel,43,Travaux de construction spécialisés,831.0,4143.0
+2023,Neuchâtel,45,Commerce et réparation d'automobiles et de motocycles,351.0,1629.0
+2023,Neuchâtel,46,"Commerce de gros, à l'exception des automobiles et des motocycles",318.0,2710.0
+2023,Neuchâtel,47,"Commerce de détail, à l'exception des automobiles et des motocycles",1063.0,5709.0
+2023,Neuchâtel,49,Transports terrestres et transport par conduites,141.0,1577.0
+2023,Neuchâtel,50,Transports par eau,,28.0
+2023,Neuchâtel,51,Transports aériens,,
+2023,Neuchâtel,52,Entreposage et services auxiliaires des transports,41.0,398.0
+2023,Neuchâtel,53,Activités de poste et de courrier,48.0,627.0
+2023,Neuchâtel,55,Hébergement,82.0,723.0
+2023,Neuchâtel,56,Restauration,660.0,3420.0
+2023,Neuchâtel,58,Édition,28.0,156.0
+2023,Neuchâtel,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",73.0,219.0
+2023,Neuchâtel,60,Programmation et diffusion,,87.0
+2023,Neuchâtel,61,Télécommunications,18.0,171.0
+2023,Neuchâtel,62,"Programmation, conseil et autres activités informatiques",250.0,796.0
+2023,Neuchâtel,63,Services d'information,15.0,51.0
+2023,Neuchâtel,64,"Activités des services financiers, hors assurance et caisses de retraite",104.0,837.0
+2023,Neuchâtel,65,Assurance,23.0,423.0
+2023,Neuchâtel,66,Activités auxiliaires de services financiers et d'assurance,165.0,983.0
+2023,Neuchâtel,68,Activités immobilières,251.0,1299.0
+2023,Neuchâtel,69,Activités juridiques et comptables,455.0,1435.0
+2023,Neuchâtel,70,"Activités des sièges sociaux, conseil de gestion",348.0,1473.0
+2023,Neuchâtel,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",407.0,2013.0
+2023,Neuchâtel,72,Recherche-développement scientifique,80.0,1389.0
+2023,Neuchâtel,73,Publicité et études de marché,73.0,327.0
+2023,Neuchâtel,74,"Autres activités spécialisées, scientifiques et techniques",464.0,737.0
+2023,Neuchâtel,75,Activités vétérinaires,38.0,192.0
+2023,Neuchâtel,77,Activités de location et location-bail,32.0,131.0
+2023,Neuchâtel,78,Activités liées à l'emploi,59.0,4196.0
+2023,Neuchâtel,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",28.0,139.0
+2023,Neuchâtel,80,Enquêtes et sécurité,18.0,1277.0
+2023,Neuchâtel,81,Services relatifs aux bâtiments et aménagement paysager,322.0,3181.0
+2023,Neuchâtel,82,Activités administratives et autres activités de soutien aux entreprises,68.0,211.0
+2023,Neuchâtel,84,"Administration publique et défense, sécurité sociale obligatoire",274.0,5520.0
+2023,Neuchâtel,85,Enseignement,765.0,6931.0
+2023,Neuchâtel,86,Activités pour la santé humaine,1730.0,8948.0
+2023,Neuchâtel,87,Hébergement médico-social et social,105.0,4580.0
+2023,Neuchâtel,88,Action sociale sans hébergement,284.0,3617.0
+2023,Neuchâtel,90,"Activités créatives, artistiques et de spectacle",294.0,682.0
+2023,Neuchâtel,91,"Bibliothèques, archives, musées et autres activités culturelles",47.0,538.0
+2023,Neuchâtel,92,Organisation de jeux de hasard et d'argent,5.0,73.0
+2023,Neuchâtel,93,"Activités sportives, récréatives et de loisirs",202.0,953.0
+2023,Neuchâtel,94,Activités des organisations associatives,268.0,1511.0
+2023,Neuchâtel,95,Réparation d'ordinateurs et de biens personnels et domestiques,73.0,96.0
+2023,Neuchâtel,96,Autres services personnels,997.0,1480.0
+2023,Genève,,Division économique - total,45503.0,396090.0
+2023,Genève,01,"Culture et production animale, chasse et services annexes",410.0,1994.0
+2023,Genève,02,Sylviculture et exploitation forestière,13.0,41.0
+2023,Genève,03,Pêche et aquaculture,8.0,12.0
+2023,Genève,05,Extraction de houille et de lignite,0.0,0.0
+2023,Genève,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Genève,07,Extraction de minerais métalliques,0.0,0.0
+2023,Genève,08,Autres industries extractives,9.0,90.0
+2023,Genève,09,Services de soutien aux industries extractives,,18.0
+2023,Genève,10,Industries alimentaires,170.0,1792.0
+2023,Genève,11,Fabrication de boissons,24.0,91.0
+2023,Genève,12,Fabrication de produits à base de tabac,,
+2023,Genève,13,Fabrication de textiles,24.0,55.0
+2023,Genève,14,Industrie de l'habillement,96.0,148.0
+2023,Genève,15,Industrie du cuir et de la chaussure,20.0,345.0
+2023,Genève,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",285.0,1079.0
+2023,Genève,17,Industrie du papier et du carton,6.0,21.0
+2023,Genève,18,Imprimerie et reproduction d'enregistrements,100.0,362.0
+2023,Genève,19,Cokéfaction et raffinage,0.0,0.0
+2023,Genève,20,Industrie chimique,57.0,2719.0
+2023,Genève,21,Industrie pharmaceutique,23.0,465.0
+2023,Genève,22,Fabrication de produits en caoutchouc et en plastique,11.0,42.0
+2023,Genève,23,Fabrication d'autres produits minéraux non métalliques,57.0,455.0
+2023,Genève,24,Métallurgie,7.0,91.0
+2023,Genève,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",256.0,1729.0
+2023,Genève,26,"Fabrication de produits informatiques, électroniques et optiques",173.0,13224.0
+2023,Genève,27,Fabrication d'équipements électriques,24.0,799.0
+2023,Genève,28,Fabrication de machines et équipements n.c.a.,24.0,487.0
+2023,Genève,29,Industrie automobile,,7.0
+2023,Genève,30,Fabrication d'autres matériels de transport,12.0,308.0
+2023,Genève,31,Fabrication de meubles,34.0,142.0
+2023,Genève,32,Autres industries manufacturières,274.0,2030.0
+2023,Genève,33,Réparation et installation de machines et d'équipements,80.0,957.0
+2023,Genève,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",10.0,1644.0
+2023,Genève,36,"Captage, traitement et distribution d'eau",,6.0
+2023,Genève,37,Collecte et traitement des eaux usées,16.0,348.0
+2023,Genève,38,"Collecte, traitement et élimination des déchets, récupération",34.0,685.0
+2023,Genève,39,Dépollution et autres services de gestion des déchets,,
+2023,Genève,41,Construction de bâtiments,761.0,6010.0
+2023,Genève,42,Génie civil,25.0,597.0
+2023,Genève,43,Travaux de construction spécialisés,2306.0,15389.0
+2023,Genève,45,Commerce et réparation d'automobiles et de motocycles,677.0,3776.0
+2023,Genève,46,"Commerce de gros, à l'exception des automobiles et des motocycles",1497.0,19153.0
+2023,Genève,47,"Commerce de détail, à l'exception des automobiles et des motocycles",3260.0,20023.0
+2023,Genève,49,Transports terrestres et transport par conduites,1607.0,8602.0
+2023,Genève,50,Transports par eau,23.0,1193.0
+2023,Genève,51,Transports aériens,39.0,1691.0
+2023,Genève,52,Entreposage et services auxiliaires des transports,228.0,6187.0
+2023,Genève,53,Activités de poste et de courrier,117.0,2662.0
+2023,Genève,55,Hébergement,153.0,4629.0
+2023,Genève,56,Restauration,2230.0,15647.0
+2023,Genève,58,Édition,110.0,866.0
+2023,Genève,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",301.0,988.0
+2023,Genève,60,Programmation et diffusion,12.0,1560.0
+2023,Genève,61,Télécommunications,67.0,1327.0
+2023,Genève,62,"Programmation, conseil et autres activités informatiques",1186.0,9989.0
+2023,Genève,63,Services d'information,89.0,526.0
+2023,Genève,64,"Activités des services financiers, hors assurance et caisses de retraite",663.0,19201.0
+2023,Genève,65,Assurance,42.0,1028.0
+2023,Genève,66,Activités auxiliaires de services financiers et d'assurance,1661.0,10942.0
+2023,Genève,68,Activités immobilières,1149.0,8165.0
+2023,Genève,69,Activités juridiques et comptables,2348.0,10292.0
+2023,Genève,70,"Activités des sièges sociaux, conseil de gestion",1919.0,10498.0
+2023,Genève,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",1318.0,8016.0
+2023,Genève,72,Recherche-développement scientifique,164.0,1941.0
+2023,Genève,73,Publicité et études de marché,341.0,1172.0
+2023,Genève,74,"Autres activités spécialisées, scientifiques et techniques",1644.0,2911.0
+2023,Genève,75,Activités vétérinaires,50.0,306.0
+2023,Genève,77,Activités de location et location-bail,174.0,1210.0
+2023,Genève,78,Activités liées à l'emploi,244.0,17248.0
+2023,Genève,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",168.0,1314.0
+2023,Genève,80,Enquêtes et sécurité,105.0,4792.0
+2023,Genève,81,Services relatifs aux bâtiments et aménagement paysager,893.0,14666.0
+2023,Genève,82,Activités administratives et autres activités de soutien aux entreprises,239.0,1525.0
+2023,Genève,84,"Administration publique et défense, sécurité sociale obligatoire",557.0,16054.0
+2023,Genève,85,Enseignement,2120.0,28521.0
+2023,Genève,86,Activités pour la santé humaine,6143.0,33866.0
+2023,Genève,87,Hébergement médico-social et social,254.0,10315.0
+2023,Genève,88,Action sociale sans hébergement,1046.0,14301.0
+2023,Genève,90,"Activités créatives, artistiques et de spectacle",846.0,3361.0
+2023,Genève,91,"Bibliothèques, archives, musées et autres activités culturelles",96.0,1247.0
+2023,Genève,92,Organisation de jeux de hasard et d'argent,,152.0
+2023,Genève,93,"Activités sportives, récréatives et de loisirs",648.0,4199.0
+2023,Genève,94,Activités des organisations associatives,1291.0,11047.0
+2023,Genève,95,Réparation d'ordinateurs et de biens personnels et domestiques,157.0,294.0
+2023,Genève,96,Autres services personnels,2265.0,4500.0
+2023,Jura,,Division économique - total,6840.0,48533.0
+2023,Jura,01,"Culture et production animale, chasse et services annexes",1007.0,2842.0
+2023,Jura,02,Sylviculture et exploitation forestière,35.0,109.0
+2023,Jura,03,Pêche et aquaculture,,9.0
+2023,Jura,05,Extraction de houille et de lignite,0.0,0.0
+2023,Jura,06,Extraction d'hydrocarbures,0.0,0.0
+2023,Jura,07,Extraction de minerais métalliques,0.0,0.0
+2023,Jura,08,Autres industries extractives,,
+2023,Jura,09,Services de soutien aux industries extractives,0.0,0.0
+2023,Jura,10,Industries alimentaires,49.0,384.0
+2023,Jura,11,Fabrication de boissons,11.0,63.0
+2023,Jura,12,Fabrication de produits à base de tabac,,164.0
+2023,Jura,13,Fabrication de textiles,6.0,82.0
+2023,Jura,14,Industrie de l'habillement,16.0,21.0
+2023,Jura,15,Industrie du cuir et de la chaussure,4.0,15.0
+2023,Jura,16,"Travail du bois et fabrication d'articles en bois et en liège, à l'exception des meubles, fabrication d'articles en vannerie et sparterie",126.0,593.0
+2023,Jura,17,Industrie du papier et du carton,0.0,0.0
+2023,Jura,18,Imprimerie et reproduction d'enregistrements,15.0,92.0
+2023,Jura,19,Cokéfaction et raffinage,0.0,0.0
+2023,Jura,20,Industrie chimique,8.0,49.0
+2023,Jura,21,Industrie pharmaceutique,5.0,177.0
+2023,Jura,22,Fabrication de produits en caoutchouc et en plastique,7.0,383.0
+2023,Jura,23,Fabrication d'autres produits minéraux non métalliques,22.0,369.0
+2023,Jura,24,Métallurgie,4.0,152.0
+2023,Jura,25,"Fabrication de produits métalliques, à l'exception des machines et des équipements",170.0,3194.0
+2023,Jura,26,"Fabrication de produits informatiques, électroniques et optiques",145.0,7358.0
+2023,Jura,27,Fabrication d'équipements électriques,6.0,209.0
+2023,Jura,28,Fabrication de machines et équipements n.c.a.,23.0,1404.0
+2023,Jura,29,Industrie automobile,,
+2023,Jura,30,Fabrication d'autres matériels de transport,,
+2023,Jura,31,Fabrication de meubles,5.0,10.0
+2023,Jura,32,Autres industries manufacturières,27.0,249.0
+2023,Jura,33,Réparation et installation de machines et d'équipements,39.0,279.0
+2023,Jura,35,"Production et distribution d'électricité, de gaz, de vapeur et d'air conditionné",18.0,151.0
+2023,Jura,36,"Captage, traitement et distribution d'eau",7.0,20.0
+2023,Jura,37,Collecte et traitement des eaux usées,8.0,43.0
+2023,Jura,38,"Collecte, traitement et élimination des déchets, récupération",17.0,72.0
+2023,Jura,39,Dépollution et autres services de gestion des déchets,0.0,0.0
+2023,Jura,41,Construction de bâtiments,102.0,697.0
+2023,Jura,42,Génie civil,12.0,272.0
+2023,Jura,43,Travaux de construction spécialisés,385.0,1812.0
+2023,Jura,45,Commerce et réparation d'automobiles et de motocycles,198.0,856.0
+2023,Jura,46,"Commerce de gros, à l'exception des automobiles et des motocycles",137.0,838.0
+2023,Jura,47,"Commerce de détail, à l'exception des automobiles et des motocycles",482.0,2445.0
+2023,Jura,49,Transports terrestres et transport par conduites,81.0,677.0
+2023,Jura,50,Transports par eau,0.0,0.0
+2023,Jura,51,Transports aériens,0.0,0.0
+2023,Jura,52,Entreposage et services auxiliaires des transports,13.0,88.0
+2023,Jura,53,Activités de poste et de courrier,29.0,251.0
+2023,Jura,55,Hébergement,74.0,424.0
+2023,Jura,56,Restauration,228.0,1109.0
+2023,Jura,58,Édition,8.0,76.0
+2023,Jura,59,"Production de films cinématographiques, de vidéo et de programmes de télévision, enregistrement sonore et édition musicale",29.0,120.0
+2023,Jura,60,Programmation et diffusion,,10.0
+2023,Jura,61,Télécommunications,10.0,66.0
+2023,Jura,62,"Programmation, conseil et autres activités informatiques",90.0,427.0
+2023,Jura,63,Services d'information,5.0,6.0
+2023,Jura,64,"Activités des services financiers, hors assurance et caisses de retraite",50.0,555.0
+2023,Jura,65,Assurance,11.0,141.0
+2023,Jura,66,Activités auxiliaires de services financiers et d'assurance,64.0,402.0
+2023,Jura,68,Activités immobilières,180.0,355.0
+2023,Jura,69,Activités juridiques et comptables,144.0,410.0
+2023,Jura,70,"Activités des sièges sociaux, conseil de gestion",84.0,185.0
+2023,Jura,71,"Activités d'architecture et d'ingénierie, activités de contrôle et analyses techniques",176.0,772.0
+2023,Jura,72,Recherche-développement scientifique,15.0,359.0
+2023,Jura,73,Publicité et études de marché,22.0,39.0
+2023,Jura,74,"Autres activités spécialisées, scientifiques et techniques",141.0,303.0
+2023,Jura,75,Activités vétérinaires,20.0,117.0
+2023,Jura,77,Activités de location et location-bail,16.0,49.0
+2023,Jura,78,Activités liées à l'emploi,21.0,2164.0
+2023,Jura,79,"Activités des agences de voyage, voyagistes, services de réservation et activités connexes",21.0,75.0
+2023,Jura,80,Enquêtes et sécurité,10.0,154.0
+2023,Jura,81,Services relatifs aux bâtiments et aménagement paysager,159.0,711.0
+2023,Jura,82,Activités administratives et autres activités de soutien aux entreprises,25.0,46.0
+2023,Jura,84,"Administration publique et défense, sécurité sociale obligatoire",152.0,1689.0
+2023,Jura,85,Enseignement,243.0,2438.0
+2023,Jura,86,Activités pour la santé humaine,610.0,3453.0
+2023,Jura,87,Hébergement médico-social et social,35.0,2018.0
+2023,Jura,88,Action sociale sans hébergement,97.0,1321.0
+2023,Jura,90,"Activités créatives, artistiques et de spectacle",138.0,198.0
+2023,Jura,91,"Bibliothèques, archives, musées et autres activités culturelles",17.0,95.0
+2023,Jura,92,Organisation de jeux de hasard et d'argent,,44.0
+2023,Jura,93,"Activités sportives, récréatives et de loisirs",93.0,421.0
+2023,Jura,94,Activités des organisations associatives,149.0,702.0
+2023,Jura,95,Réparation d'ordinateurs et de biens personnels et domestiques,26.0,37.0
+2023,Jura,96,Autres services personnels,446.0,606.0

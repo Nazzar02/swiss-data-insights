@@ -1,0 +1,136 @@
+year,canton,size_class,etablissements,emplois
+2023,Suisse,Classe de taille - total,721727.0,5644870
+2023,Suisse,1 à 9 emplois,622273.0,1433062
+2023,Suisse,10 à 49 emplois,82358.0,1625112
+2023,Suisse,50 à 249 emplois,15197.0,1477898
+2023,Suisse,250 emplois ou plus,1899.0,1108798
+2023,Zürich,Classe de taille - total,125493.0,1141903
+2023,Zürich,1 à 9 emplois,106801.0,236013
+2023,Zürich,10 à 49 emplois,15235.0,306806
+2023,Zürich,50 à 249 emplois,2982.0,291908
+2023,Zürich,250 emplois ou plus,475.0,307176
+2023,Bern / Berne,Classe de taille - total,80883.0,673902
+2023,Bern / Berne,1 à 9 emplois,68753.0,167099
+2023,Bern / Berne,10 à 49 emplois,10036.0,198178
+2023,Bern / Berne,50 à 249 emplois,1863.0,179304
+2023,Bern / Berne,250 emplois ou plus,231.0,129321
+2023,Luzern,Classe de taille - total,33840.0,272217
+2023,Luzern,1 à 9 emplois,28959.0,69685
+2023,Luzern,10 à 49 emplois,4017.0,78883
+2023,Luzern,50 à 249 emplois,777.0,76323
+2023,Luzern,250 emplois ou plus,87.0,47326
+2023,Uri,Classe de taille - total,2833.0,19586
+2023,Uri,1 à 9 emplois,2435.0,5962
+2023,Uri,10 à 49 emplois,,6606
+2023,Uri,50 à 249 emplois,,5035
+2023,Uri,250 emplois ou plus,5.0,1983
+2023,Schwyz,Classe de taille - total,16521.0,92155
+2023,Schwyz,1 à 9 emplois,14753.0,33200
+2023,Schwyz,10 à 49 emplois,1533.0,30170
+2023,Schwyz,50 à 249 emplois,225.0,21087
+2023,Schwyz,250 emplois ou plus,10.0,7698
+2023,Obwalden,Classe de taille - total,3772.0,23646
+2023,Obwalden,1 à 9 emplois,3318.0,7754
+2023,Obwalden,10 à 49 emplois,,7356
+2023,Obwalden,50 à 249 emplois,70.0,6316
+2023,Obwalden,250 emplois ou plus,,2220
+2023,Nidwalden,Classe de taille - total,4269.0,25421
+2023,Nidwalden,1 à 9 emplois,3804.0,8924
+2023,Nidwalden,10 à 49 emplois,400.0,7876
+2023,Nidwalden,50 à 249 emplois,,5103
+2023,Nidwalden,250 emplois ou plus,,3518
+2023,Glarus,Classe de taille - total,3420.0,23131
+2023,Glarus,1 à 9 emplois,2962.0,7172
+2023,Glarus,10 à 49 emplois,385.0,7640
+2023,Glarus,50 à 249 emplois,67.0,5511
+2023,Glarus,250 emplois ou plus,6.0,2808
+2023,Zug,Classe de taille - total,20321.0,131705
+2023,Zug,1 à 9 emplois,17999.0,39496
+2023,Zug,10 à 49 emplois,1948.0,38665
+2023,Zug,50 à 249 emplois,337.0,32553
+2023,Zug,250 emplois ou plus,37.0,20991
+2023,Fribourg / Freiburg,Classe de taille - total,24121.0,166675
+2023,Fribourg / Freiburg,1 à 9 emplois,20953.0,49038
+2023,Fribourg / Freiburg,10 à 49 emplois,2648.0,51829
+2023,Fribourg / Freiburg,50 à 249 emplois,482.0,46601
+2023,Fribourg / Freiburg,250 emplois ou plus,38.0,19207
+2023,Solothurn,Classe de taille - total,18820.0,151879
+2023,Solothurn,1 à 9 emplois,16117.0,37800
+2023,Solothurn,10 à 49 emplois,2216.0,43665
+2023,Solothurn,50 à 249 emplois,429.0,41152
+2023,Solothurn,250 emplois ou plus,58.0,29262
+2023,Basel-Stadt,Classe de taille - total,18419.0,199745
+2023,Basel-Stadt,1 à 9 emplois,15673.0,33932
+2023,Basel-Stadt,10 à 49 emplois,2113.0,42665
+2023,Basel-Stadt,50 à 249 emplois,563.0,57997
+2023,Basel-Stadt,250 emplois ou plus,70.0,65151
+2023,Basel-Landschaft,Classe de taille - total,19879.0,160248
+2023,Basel-Landschaft,1 à 9 emplois,17025.0,39202
+2023,Basel-Landschaft,10 à 49 emplois,2311.0,46017
+2023,Basel-Landschaft,50 à 249 emplois,485.0,47369
+2023,Basel-Landschaft,250 emplois ou plus,58.0,27660
+2023,Schaffhausen,Classe de taille - total,6731.0,48550
+2023,Schaffhausen,1 à 9 emplois,5824.0,13933
+2023,Schaffhausen,10 à 49 emplois,761.0,14959
+2023,Schaffhausen,50 à 249 emplois,132.0,12297
+2023,Schaffhausen,250 emplois ou plus,14.0,7361
+2023,Appenzell Ausserrhoden,Classe de taille - total,4982.0,27891
+2023,Appenzell Ausserrhoden,1 à 9 emplois,4462.0,9907
+2023,Appenzell Ausserrhoden,10 à 49 emplois,439.0,8325
+2023,Appenzell Ausserrhoden,50 à 249 emplois,73.0,6287
+2023,Appenzell Ausserrhoden,250 emplois ou plus,8.0,3372
+2023,Appenzell Innerrhoden,Classe de taille - total,1862.0,9580
+2023,Appenzell Innerrhoden,1 à 9 emplois,1670.0,4002
+2023,Appenzell Innerrhoden,10 à 49 emplois,168.0,3169
+2023,Appenzell Innerrhoden,50 à 249 emplois,24.0,2409
+2023,Appenzell Innerrhoden,250 emplois ou plus,0.0,0
+2023,St. Gallen,Classe de taille - total,39458.0,318271
+2023,St. Gallen,1 à 9 emplois,33581.0,81255
+2023,St. Gallen,10 à 49 emplois,4915.0,97239
+2023,St. Gallen,50 à 249 emplois,858.0,81512
+2023,St. Gallen,250 emplois ou plus,104.0,58265
+2023,Graubünden / Grigioni / Grischun,Classe de taille - total,21073.0,141221
+2023,Graubünden / Grigioni / Grischun,1 à 9 emplois,18228.0,45150
+2023,Graubünden / Grigioni / Grischun,10 à 49 emplois,2473.0,48871
+2023,Graubünden / Grigioni / Grischun,50 à 249 emplois,341.0,32532
+2023,Graubünden / Grigioni / Grischun,250 emplois ou plus,31.0,14668
+2023,Aargau,Classe de taille - total,46890.0,363288
+2023,Aargau,1 à 9 emplois,40461.0,93325
+2023,Aargau,10 à 49 emplois,5312.0,104859
+2023,Aargau,50 à 249 emplois,995.0,96278
+2023,Aargau,250 emplois ou plus,122.0,68826
+2023,Thurgau,Classe de taille - total,22004.0,148637
+2023,Thurgau,1 à 9 emplois,19162.0,44845
+2023,Thurgau,10 à 49 emplois,2423.0,47576
+2023,Thurgau,50 à 249 emplois,381.0,36232
+2023,Thurgau,250 emplois ou plus,38.0,19984
+2023,Ticino,Classe de taille - total,40669.0,252486
+2023,Ticino,1 à 9 emplois,35992.0,81517
+2023,Ticino,10 à 49 emplois,3933.0,74392
+2023,Ticino,50 à 249 emplois,677.0,65687
+2023,Ticino,250 emplois ou plus,67.0,30890
+2023,Vaud,Classe de taille - total,66791.0,494652
+2023,Vaud,1 à 9 emplois,57943.0,128954
+2023,Vaud,10 à 49 emplois,7356.0,144275
+2023,Vaud,50 à 249 emplois,1322.0,128746
+2023,Vaud,250 emplois ou plus,170.0,92677
+2023,Valais / Wallis,Classe de taille - total,32000.0,198758
+2023,Valais / Wallis,1 à 9 emplois,27961.0,64622
+2023,Valais / Wallis,10 à 49 emplois,3543.0,67086
+2023,Valais / Wallis,50 à 249 emplois,460.0,44524
+2023,Valais / Wallis,250 emplois ou plus,36.0,22526
+2023,Neuchâtel,Classe de taille - total,14333.0,114700
+2023,Neuchâtel,1 à 9 emplois,12278.0,27709
+2023,Neuchâtel,10 à 49 emplois,1681.0,33656
+2023,Neuchâtel,50 à 249 emplois,335.0,33154
+2023,Neuchâtel,250 emplois ou plus,39.0,20181
+2023,Genève,Classe de taille - total,45503.0,396090
+2023,Genève,1 à 9 emplois,39172.0,88232
+2023,Genève,10 à 49 emplois,5101.0,100427
+2023,Genève,50 à 249 emplois,1056.0,107328
+2023,Genève,250 emplois ou plus,174.0,100103
+2023,Jura,Classe de taille - total,6840.0,48533
+2023,Jura,1 à 9 emplois,5987.0,14334
+2023,Jura,10 à 49 emplois,693.0,13922
+2023,Jura,50 à 249 emplois,146.0,14653
+2023,Jura,250 emplois ou plus,14.0,5624
