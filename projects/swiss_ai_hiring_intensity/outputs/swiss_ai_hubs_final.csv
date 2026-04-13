@@ -1,0 +1,6 @@
+﻿canton,ai_job_postings,total_jobs,ai_per_10000_total_jobs,it_jobs,finance_jobs,research_education_jobs,pharma_chemicals_jobs,consulting_jobs,it_share,finance_share,research_education_share,pharma_chemicals_share,consulting_share,largest_proxy_sector
+Basel-Stadt,448,199745,22.43,4549,11971,18297,18311,18089,6.39,16.81,25.69,25.71,25.4,Pharma_Chemicals
+Zug,229,131705,17.39,7661,9971,8221,903,15398,18.17,23.65,19.5,2.14,36.53,Consulting
+Zürich,1773,1141903,15.53,61324,90928,112897,4067,122766,15.64,23.2,28.8,1.04,31.32,Consulting
+Genève,536,396090,13.53,11842,31171,30462,3184,31717,10.93,28.76,28.11,2.94,29.27,Consulting
+Vaud,281,494652,5.68,14666,18717,49025,5237,39449,11.54,14.73,38.57,4.12,31.04,Research_Education

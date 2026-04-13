@@ -2,7 +2,7 @@
 
 `Swiss Data Insights` is a public repository for small, portfolio-ready analyses built from Swiss public datasets.
 
-The repository is designed to grow into a collection of focused mini projects:
+The repository is designed as a collection of focused mini projects with:
 
 - clear public data sources
 - lightweight, reproducible Python pipelines
@@ -16,22 +16,20 @@ brand/
 assets/
 projects/
   swiss_hiring_lead_lag/
+  swiss_ai_hiring_intensity/
 src/
 ```
 
-- `brand/` stores reusable visual direction, palette notes, and brand references.
-- `assets/` stores shared reusable files such as icons or illustrations.
-- `projects/` stores each standalone analysis project.
-- `src/main.py` is a small root runner that forwards to the current featured project for convenience.
+- `brand/` stores shared visual direction and references.
+- `assets/` stores shared reusable visual assets.
+- `projects/` stores standalone analysis projects.
+- `src/main.py` currently forwards to the lead-lag project for convenience.
 
-## Current project
+## Projects
 
 ### `projects/swiss_hiring_lead_lag`
 
-This first project studies whether Swiss weekly economic activity appears to lead hiring demand by a few weeks, using:
-
-- SECO Weekly Economic Activity indicator
-- KOF Swiss Job Tracker
+This project studies whether Swiss weekly economic activity appears to lead hiring demand by a few weeks, using the SECO Weekly Economic Activity indicator and the KOF Swiss Job Tracker.
 
 Tracked showcase outputs:
 
@@ -40,16 +38,25 @@ Tracked showcase outputs:
 - `projects/swiss_hiring_lead_lag/outputs/figure_finale_fr.png`
 - `projects/swiss_hiring_lead_lag/outputs/figure_finale_fr.svg`
 
-## Public data sources
+### `projects/swiss_ai_hiring_intensity`
 
-- SECO WEA: [Weekly economic activity: measurement and informational content](https://www.seco.admin.ch/seco/en/home/Publikationen_Dienstleistungen/Publikationen_und_Formulare/konjunktur/wp17_weekly_economic_activity.html)
-- KOF Swiss Job Tracker: [Swiss Job Tracker](https://kof.ethz.ch/en/forecasts-and-indicators/indicators/swiss-job-tracker.html)
+This project maps AI hiring intensity by Swiss canton using public Swiss data and a normalized score based on AI job postings per 10,000 canton jobs. It also adds a proxy-sector composition view for selected hubs.
 
-The repository does not track raw downloaded Excel files. Download the source files from the public source pages above and place them in:
+Tracked showcase outputs:
 
-```text
-projects/swiss_hiring_lead_lag/data/
-```
+- `projects/swiss_ai_hiring_intensity/outputs/swiss_ai_visibility_map.png`
+- `projects/swiss_ai_hiring_intensity/outputs/swiss_ai_hub_breakdown.png`
+- `projects/swiss_ai_hiring_intensity/outputs/swiss_ai_canton_final.csv`
+- `projects/swiss_ai_hiring_intensity/outputs/swiss_ai_hubs_final.csv`
+
+## Public data and reproducibility
+
+Each project folder contains its own README and `requirements.txt`.
+
+- `projects/swiss_hiring_lead_lag` relies on public source downloads placed locally in `data/`
+- `projects/swiss_ai_hiring_intensity` tracks a curated set of small public input files needed to reproduce the published outputs
+
+Large raw backups, local virtual environments, caches, and OS-specific files are intentionally not tracked.
 
 ## Run locally
 
@@ -58,12 +65,18 @@ From the repository root:
 ```bash
 python -m venv .venv
 .venv\Scripts\Activate.ps1
+```
+
+Lead-lag project:
+
+```bash
 pip install -r projects/swiss_hiring_lead_lag/requirements.txt
 python src/main.py
 ```
 
-This regenerates the English and French final figures inside:
+Swiss AI hiring intensity project:
 
-```text
-projects/swiss_hiring_lead_lag/outputs/
+```bash
+pip install -r projects/swiss_ai_hiring_intensity/requirements.txt
+python projects/swiss_ai_hiring_intensity/src/main.py
 ```
