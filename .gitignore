@@ -1,0 +1,27 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+*.tmp
+*.bak
+
+# Raw data downloads
+projects/*/data/*
+!projects/*/data/.gitkeep
+
+# Generated outputs: keep only final showcase figures
+projects/*/outputs/*
+!projects/swiss_hiring_lead_lag/outputs/final_figure_en.png
+!projects/swiss_hiring_lead_lag/outputs/final_figure_en.svg
+!projects/swiss_hiring_lead_lag/outputs/figure_finale_fr.png
+!projects/swiss_hiring_lead_lag/outputs/figure_finale_fr.svg
