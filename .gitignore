@@ -24,6 +24,22 @@ projects/*/data/*
 !projects/swiss_ai_hiring_intensity/data/05_swiss_ai_intensity_by_canton_v1.csv
 !projects/swiss_ai_hiring_intensity/data/06_swiss_ai_selected_hubs_enriched.csv
 !projects/swiss_ai_hiring_intensity/data/07_swiss_cantons_2026.geojson
+!projects/swiss_cross_border_flows_video/data/raw/
+!projects/swiss_cross_border_flows_video/data/raw/.gitkeep
+!projects/swiss_cross_border_flows_video/data/processed/
+projects/swiss_cross_border_flows_video/data/raw/*
+!projects/swiss_cross_border_flows_video/data/raw/.gitkeep
+projects/swiss_cross_border_flows_video/data/interim/*
+projects/swiss_cross_border_flows_video/data/tmp/*
+projects/swiss_cross_border_flows_video/data/processed/*
+!projects/swiss_cross_border_flows_video/data/processed/canton_flows_latest.csv
+!projects/swiss_cross_border_flows_video/data/processed/canton_totals_latest.csv
+!projects/swiss_cross_border_flows_video/data/processed/country_to_canton_flows_latest.csv
+!projects/swiss_cross_border_flows_video/data/processed/cantonal_jobs_latest.csv
+!projects/swiss_cross_border_flows_video/data/processed/canton_relative_shares_latest.csv
+!projects/swiss_cross_border_flows_video/data/processed/geneva_relative_share_timeseries.csv
+!projects/swiss_cross_border_flows_video/data/processed/flow_points.json
+!projects/swiss_cross_border_flows_video/data/processed/cantons_2026_simplified.geojson
 
 # Generated outputs: keep only final showcase figures
 projects/*/outputs/*
@@ -35,3 +51,12 @@ projects/*/outputs/*
 !projects/swiss_ai_hiring_intensity/outputs/swiss_ai_hub_breakdown.png
 !projects/swiss_ai_hiring_intensity/outputs/swiss_ai_canton_final.csv
 !projects/swiss_ai_hiring_intensity/outputs/swiss_ai_hubs_final.csv
+
+# Cross-border flows video exports: keep only final showcase assets
+projects/swiss_cross_border_flows_video/exports/*
+!projects/swiss_cross_border_flows_video/exports/poster.png
+!projects/swiss_cross_border_flows_video/exports/swiss_cross_border_flows_v2.mp4
+!projects/swiss_cross_border_flows_video/exports/linkedin_caption.md
+projects/swiss_cross_border_flows_video/**/__pycache__/
+projects/swiss_cross_border_flows_video/**/*.log
+projects/swiss_cross_border_flows_video/**/*.tmp

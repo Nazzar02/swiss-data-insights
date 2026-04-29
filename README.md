@@ -17,6 +17,7 @@ assets/
 projects/
   swiss_hiring_lead_lag/
   swiss_ai_hiring_intensity/
+  swiss_cross_border_flows_video/
 src/
 ```
 
@@ -49,14 +50,27 @@ Tracked showcase outputs:
 - `projects/swiss_ai_hiring_intensity/outputs/swiss_ai_canton_final.csv`
 - `projects/swiss_ai_hiring_intensity/outputs/swiss_ai_hubs_final.csv`
 
+### `projects/swiss_cross_border_flows_video`
+
+This project turns official Swiss public data into a short animated data story about cross-border workers entering Switzerland. It combines OFS cross-border commuter statistics, OFS STATENT employment data and swisstopo canton boundaries to show both raw commuter volumes and their relative weight in cantonal labour markets.
+
+It includes an animated flow map, raw cross-border worker counts by canton, cross-border workers as a share of cantonal jobs, a Geneva focus scene, and final labour-shortage context based on KOF.
+
+Tracked showcase outputs:
+
+- `projects/swiss_cross_border_flows_video/exports/poster.png`
+- `projects/swiss_cross_border_flows_video/exports/swiss_cross_border_flows_v2.mp4`
+- `projects/swiss_cross_border_flows_video/exports/linkedin_caption.md`
+
 ## Public data and reproducibility
 
 Each project folder contains its own README and `requirements.txt`.
 
 - `projects/swiss_hiring_lead_lag` relies on public source downloads placed locally in `data/`
 - `projects/swiss_ai_hiring_intensity` tracks a curated set of small public input files needed to reproduce the published outputs
+- `projects/swiss_cross_border_flows_video` uses OFS cross-border commuter statistics, OFS STATENT jobs, swisstopo swissBOUNDARIES3D canton boundaries, OCSTAT Geneva context, and KOF labour shortage context
 
-Large raw backups, local virtual environments, caches, and OS-specific files are intentionally not tracked.
+Large raw backups, map archives, extracted geodatabases, local virtual environments, caches, and temporary render files are intentionally not tracked.
 
 ## Run locally
 
@@ -80,3 +94,21 @@ Swiss AI hiring intensity project:
 pip install -r projects/swiss_ai_hiring_intensity/requirements.txt
 python projects/swiss_ai_hiring_intensity/src/main.py
 ```
+
+Swiss cross-border flows video project:
+
+```bash
+pip install -r projects/swiss_cross_border_flows_video/requirements.txt
+cd projects/swiss_cross_border_flows_video
+python src/inspect_inputs.py
+python src/prepare_data.py
+python src/prepare_map.py
+```
+
+Preview the video from the project folder with HyperFrames if available, or with a local static server:
+
+```bash
+python -m http.server 3037
+```
+
+Then open `http://127.0.0.1:3037/video/index.html`. See the project README for the MP4 render workflow.

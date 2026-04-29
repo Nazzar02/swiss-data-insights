@@ -1,0 +1,2240 @@
+{
+  "flows": [
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Genève",
+      "canton": "Genève",
+      "canton_abbr": "GE",
+      "cross_border_workers": 115584.0,
+      "workers": 115584.0,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 6.146655420119141,
+        "lat": 46.22299787877343
+      },
+      "weight": 1.0
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Ticino",
+      "canton": "Ticino",
+      "canton_abbr": "TI",
+      "cross_border_workers": 78491.4,
+      "workers": 78491.4,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 8.793160944928989,
+        "lat": 46.22515792309517
+      },
+      "weight": 0.6790853405315614
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Vaud",
+      "canton": "Vaud",
+      "canton_abbr": "VD",
+      "cross_border_workers": 46201.3,
+      "workers": 46201.3,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 6.517069956524751,
+        "lat": 46.56167184919012
+      },
+      "weight": 0.3997205495570321
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Basel-Stadt",
+      "canton": "Basel-Stadt",
+      "canton_abbr": "BS",
+      "cross_border_workers": 19251.5,
+      "workers": 19251.5,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 7.5913314466100354,
+        "lat": 47.56007329990215
+      },
+      "weight": 0.16655852021040973
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Basel-Stadt",
+      "canton": "Basel-Stadt",
+      "canton_abbr": "BS",
+      "cross_border_workers": 16328.8,
+      "workers": 16328.8,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 7.5913314466100354,
+        "lat": 47.56007329990215
+      },
+      "weight": 0.1412721483942414
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Neuchâtel",
+      "canton": "Neuchâtel",
+      "canton_abbr": "NE",
+      "cross_border_workers": 16170.7,
+      "workers": 16170.7,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 6.834392692647533,
+        "lat": 47.006315229506555
+      },
+      "weight": 0.13990431201550388
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Basel-Landschaft",
+      "canton": "Basel-Landschaft",
+      "canton_abbr": "BL",
+      "cross_border_workers": 15304.7,
+      "workers": 15304.7,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 7.822630354295677,
+        "lat": 47.451123692397374
+      },
+      "weight": 0.13241192552602438
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Aargau",
+      "canton": "Aargau",
+      "canton_abbr": "AG",
+      "cross_border_workers": 12745.8,
+      "workers": 12745.8,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 8.212970381050791,
+        "lat": 47.379191501700106
+      },
+      "weight": 0.11027304817275747
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Jura",
+      "canton": "Jura",
+      "canton_abbr": "JU",
+      "cross_border_workers": 11630.8,
+      "workers": 11630.8,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 7.288410215306531,
+        "lat": 47.32718680240775
+      },
+      "weight": 0.10062638427464009
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Basel-Landschaft",
+      "canton": "Basel-Landschaft",
+      "canton_abbr": "BL",
+      "cross_border_workers": 10661.8,
+      "workers": 10661.8,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 7.822630354295677,
+        "lat": 47.451123692397374
+      },
+      "weight": 0.09224287098560353
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Zürich",
+      "canton": "Zürich",
+      "canton_abbr": "ZH",
+      "cross_border_workers": 9726.7,
+      "workers": 9726.7,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 8.651092653647144,
+        "lat": 47.42694718492788
+      },
+      "weight": 0.08415265088593578
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Graubünden / Grigioni / Grischun",
+      "canton": "Graubünden / Grigioni / Grischun",
+      "canton_abbr": "GR",
+      "cross_border_workers": 8435.5,
+      "workers": 8435.5,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 9.564422236669646,
+        "lat": 46.61716771925519
+      },
+      "weight": 0.07298155454042082
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "St. Gallen",
+      "canton": "St. Gallen",
+      "canton_abbr": "SG",
+      "cross_border_workers": 7034.5,
+      "workers": 7034.5,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 9.234345072495511,
+        "lat": 47.21131653094197
+      },
+      "weight": 0.06086049972314507
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Thurgau",
+      "canton": "Thurgau",
+      "canton_abbr": "TG",
+      "cross_border_workers": 6027.5,
+      "workers": 6027.5,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 9.162864764503942,
+        "lat": 47.535659468566294
+      },
+      "weight": 0.05214822120708749
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Schaffhausen",
+      "canton": "Schaffhausen",
+      "canton_abbr": "SH",
+      "cross_border_workers": 5660.5,
+      "workers": 5660.5,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 8.585531103861097,
+        "lat": 47.72340711025194
+      },
+      "weight": 0.048973041251384276
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Bern / Berne",
+      "canton": "Bern / Berne",
+      "canton_abbr": "BE",
+      "cross_border_workers": 4042.7,
+      "workers": 4042.7,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 7.616750416233776,
+        "lat": 46.82386919744804
+      },
+      "weight": 0.03497629429678848
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Valais / Wallis",
+      "canton": "Valais / Wallis",
+      "canton_abbr": "VS",
+      "cross_border_workers": 2891.9,
+      "workers": 2891.9,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 7.62412066149896,
+        "lat": 46.25614699999696
+      },
+      "weight": 0.025019898947951275
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Valais / Wallis",
+      "canton": "Valais / Wallis",
+      "canton_abbr": "VS",
+      "cross_border_workers": 2765.2,
+      "workers": 2765.2,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 7.62412066149896,
+        "lat": 46.25614699999696
+      },
+      "weight": 0.023923726467331118
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Aargau",
+      "canton": "Aargau",
+      "canton_abbr": "AG",
+      "cross_border_workers": 2684.6,
+      "workers": 2684.6,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 8.212970381050791,
+        "lat": 47.379191501700106
+      },
+      "weight": 0.023226398117386488
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "St. Gallen",
+      "canton": "St. Gallen",
+      "canton_abbr": "SG",
+      "cross_border_workers": 2285.9,
+      "workers": 2285.9,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 9.234345072495511,
+        "lat": 47.21131653094197
+      },
+      "weight": 0.019776958748615726
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Fribourg / Freiburg",
+      "canton": "Fribourg / Freiburg",
+      "canton_abbr": "FR",
+      "cross_border_workers": 1792.4,
+      "workers": 1792.4,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 7.1107531011253755,
+        "lat": 46.7224020511288
+      },
+      "weight": 0.015507336655592471
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Zürich",
+      "canton": "Zürich",
+      "canton_abbr": "ZH",
+      "cross_border_workers": 1432.9,
+      "workers": 1432.9,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 8.651092653647144,
+        "lat": 47.42694718492788
+      },
+      "weight": 0.012397044573643412
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Solothurn",
+      "canton": "Solothurn",
+      "canton_abbr": "SO",
+      "cross_border_workers": 1416.2,
+      "workers": 1416.2,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 7.575414537779414,
+        "lat": 47.28565550628024
+      },
+      "weight": 0.012252560908084164
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Solothurn",
+      "canton": "Solothurn",
+      "canton_abbr": "SO",
+      "cross_border_workers": 950.6,
+      "workers": 950.6,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 7.575414537779414,
+        "lat": 47.28565550628024
+      },
+      "weight": 0.008224321705426356
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Bern / Berne",
+      "canton": "Bern / Berne",
+      "canton_abbr": "BE",
+      "cross_border_workers": 841.7,
+      "workers": 841.7,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 7.616750416233776,
+        "lat": 46.82386919744804
+      },
+      "weight": 0.007282149778516058
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Zug",
+      "canton": "Zug",
+      "canton_abbr": "ZG",
+      "cross_border_workers": 713.0,
+      "workers": 713.0,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 8.53798732704007,
+        "lat": 47.1646666637724
+      },
+      "weight": 0.006168673864894795
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Zug",
+      "canton": "Zug",
+      "canton_abbr": "ZG",
+      "cross_border_workers": 488.3,
+      "workers": 488.3,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 8.53798732704007,
+        "lat": 47.1646666637724
+      },
+      "weight": 0.004224633167220377
+    },
+    {
+      "residence_country": "Liechtenstein",
+      "country": "Liechtenstein",
+      "canton_name": "St. Gallen",
+      "canton": "St. Gallen",
+      "canton_abbr": "SG",
+      "cross_border_workers": 445.0,
+      "workers": 445.0,
+      "source": {
+        "lon": 9.62,
+        "lat": 47.16
+      },
+      "target": {
+        "lon": 9.234345072495511,
+        "lat": 47.21131653094197
+      },
+      "weight": 0.003850013842746401
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Luzern",
+      "canton": "Luzern",
+      "canton_abbr": "LU",
+      "cross_border_workers": 427.2,
+      "workers": 427.2,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 8.190163259254783,
+        "lat": 47.03110723214451
+      },
+      "weight": 0.003696013289036545
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "Graubünden / Grigioni / Grischun",
+      "canton": "Graubünden / Grigioni / Grischun",
+      "canton_abbr": "GR",
+      "cross_border_workers": 419.1,
+      "workers": 419.1,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 9.564422236669646,
+        "lat": 46.61716771925519
+      },
+      "weight": 0.00362593438538206
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "Zürich",
+      "canton": "Zürich",
+      "canton_abbr": "ZH",
+      "cross_border_workers": 408.9,
+      "workers": 408.9,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 8.651092653647144,
+        "lat": 47.42694718492788
+      },
+      "weight": 0.003537686877076412
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "Thurgau",
+      "canton": "Thurgau",
+      "canton_abbr": "TG",
+      "cross_border_workers": 285.2,
+      "workers": 285.2,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 9.162864764503942,
+        "lat": 47.535659468566294
+      },
+      "weight": 0.002467469545957918
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "Appenzell Ausserrhoden",
+      "canton": "Appenzell Ausserrhoden",
+      "canton_abbr": "AR",
+      "cross_border_workers": 277.5,
+      "workers": 277.5,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 9.27982578887108,
+        "lat": 47.358050716428934
+      },
+      "weight": 0.0024008513289036546
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Graubünden / Grigioni / Grischun",
+      "canton": "Graubünden / Grigioni / Grischun",
+      "canton_abbr": "GR",
+      "cross_border_workers": 254.7,
+      "workers": 254.7,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 9.564422236669646,
+        "lat": 46.61716771925519
+      },
+      "weight": 0.0022035921926910297
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Zürich",
+      "canton": "Zürich",
+      "canton_abbr": "ZH",
+      "cross_border_workers": 247.1,
+      "workers": 247.1,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 8.651092653647144,
+        "lat": 47.42694718492788
+      },
+      "weight": 0.0021378391472868215
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Schwyz",
+      "canton": "Schwyz",
+      "canton_abbr": "SZ",
+      "cross_border_workers": 239.1,
+      "workers": 239.1,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 8.702309027684294,
+        "lat": 47.05414461182045
+      },
+      "weight": 0.002068625415282392
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Luzern",
+      "canton": "Luzern",
+      "canton_abbr": "LU",
+      "cross_border_workers": 206.6,
+      "workers": 206.6,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 8.190163259254783,
+        "lat": 47.03110723214451
+      },
+      "weight": 0.0017874446290143964
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Genève",
+      "canton": "Genève",
+      "canton_abbr": "GE",
+      "cross_border_workers": 165.5,
+      "workers": 165.5,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 6.146655420119141,
+        "lat": 46.22299787877343
+      },
+      "weight": 0.001431859080841639
+    },
+    {
+      "residence_country": "Liechtenstein",
+      "country": "Liechtenstein",
+      "canton_name": "Zürich",
+      "canton": "Zürich",
+      "canton_abbr": "ZH",
+      "cross_border_workers": 159.4,
+      "workers": 159.4,
+      "source": {
+        "lon": 9.62,
+        "lat": 47.16
+      },
+      "target": {
+        "lon": 8.651092653647144,
+        "lat": 47.42694718492788
+      },
+      "weight": 0.0013790836101882614
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Bern / Berne",
+      "canton": "Bern / Berne",
+      "canton_abbr": "BE",
+      "cross_border_workers": 158.3,
+      "workers": 158.3,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 7.616750416233776,
+        "lat": 46.82386919744804
+      },
+      "weight": 0.0013695667220376523
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Zug",
+      "canton": "Zug",
+      "canton_abbr": "ZG",
+      "cross_border_workers": 149.1,
+      "workers": 149.1,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 8.53798732704007,
+        "lat": 47.1646666637724
+      },
+      "weight": 0.0012899709302325582
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Appenzell Ausserrhoden",
+      "canton": "Appenzell Ausserrhoden",
+      "canton_abbr": "AR",
+      "cross_border_workers": 142.6,
+      "workers": 142.6,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 9.27982578887108,
+        "lat": 47.358050716428934
+      },
+      "weight": 0.001233734772978959
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Vaud",
+      "canton": "Vaud",
+      "canton_abbr": "VD",
+      "cross_border_workers": 117.2,
+      "workers": 117.2,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 6.517069956524751,
+        "lat": 46.56167184919012
+      },
+      "weight": 0.0010139811738648949
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Aargau",
+      "canton": "Aargau",
+      "canton_abbr": "AG",
+      "cross_border_workers": 113.6,
+      "workers": 113.6,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 8.212970381050791,
+        "lat": 47.379191501700106
+      },
+      "weight": 0.0009828349944629015
+    },
+    {
+      "residence_country": "Liechtenstein",
+      "country": "Liechtenstein",
+      "canton_name": "Graubünden / Grigioni / Grischun",
+      "canton": "Graubünden / Grigioni / Grischun",
+      "canton_abbr": "GR",
+      "cross_border_workers": 92.1,
+      "workers": 92.1,
+      "source": {
+        "lon": 9.62,
+        "lat": 47.16
+      },
+      "target": {
+        "lon": 9.564422236669646,
+        "lat": 46.61716771925519
+      },
+      "weight": 0.0007968230897009966
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Ticino",
+      "canton": "Ticino",
+      "canton_abbr": "TI",
+      "cross_border_workers": 85.4,
+      "workers": 85.4,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 8.793160944928989,
+        "lat": 46.22515792309517
+      },
+      "weight": 0.0007388565891472869
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Schwyz",
+      "canton": "Schwyz",
+      "canton_abbr": "SZ",
+      "cross_border_workers": 85.3,
+      "workers": 85.3,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 8.702309027684294,
+        "lat": 47.05414461182045
+      },
+      "weight": 0.0007379914174972315
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Fribourg / Freiburg",
+      "canton": "Fribourg / Freiburg",
+      "canton_abbr": "FR",
+      "cross_border_workers": 83.9,
+      "workers": 83.9,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 7.1107531011253755,
+        "lat": 46.7224020511288
+      },
+      "weight": 0.0007258790143964563
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Obwalden",
+      "canton": "Obwalden",
+      "canton_abbr": "OW",
+      "cross_border_workers": 82.5,
+      "workers": 82.5,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 8.199815997387203,
+        "lat": 46.866648685635354
+      },
+      "weight": 0.0007137666112956811
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Thurgau",
+      "canton": "Thurgau",
+      "canton_abbr": "TG",
+      "cross_border_workers": 82.3,
+      "workers": 82.3,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 9.162864764503942,
+        "lat": 47.535659468566294
+      },
+      "weight": 0.0007120362679955703
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "St. Gallen",
+      "canton": "St. Gallen",
+      "canton_abbr": "SG",
+      "cross_border_workers": 80.7,
+      "workers": 80.7,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 9.234345072495511,
+        "lat": 47.21131653094197
+      },
+      "weight": 0.0006981935215946844
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "Aargau",
+      "canton": "Aargau",
+      "canton_abbr": "AG",
+      "cross_border_workers": 76.6,
+      "workers": 76.6,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 8.212970381050791,
+        "lat": 47.379191501700106
+      },
+      "weight": 0.0006627214839424142
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Schwyz",
+      "canton": "Schwyz",
+      "canton_abbr": "SZ",
+      "cross_border_workers": 68.0,
+      "workers": 68.0,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 8.702309027684294,
+        "lat": 47.05414461182045
+      },
+      "weight": 0.0005883167220376523
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Basel-Stadt",
+      "canton": "Basel-Stadt",
+      "canton_abbr": "BS",
+      "cross_border_workers": 63.6,
+      "workers": 63.6,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 7.5913314466100354,
+        "lat": 47.56007329990215
+      },
+      "weight": 0.0005502491694352159
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Genève",
+      "canton": "Genève",
+      "canton_abbr": "GE",
+      "cross_border_workers": 59.4,
+      "workers": 59.4,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 6.146655420119141,
+        "lat": 46.22299787877343
+      },
+      "weight": 0.0005139119601328903
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Luzern",
+      "canton": "Luzern",
+      "canton_abbr": "LU",
+      "cross_border_workers": 57.5,
+      "workers": 57.5,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 8.190163259254783,
+        "lat": 47.03110723214451
+      },
+      "weight": 0.0004974736987818383
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Ticino",
+      "canton": "Ticino",
+      "canton_abbr": "TI",
+      "cross_border_workers": 55.6,
+      "workers": 55.6,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 8.793160944928989,
+        "lat": 46.22515792309517
+      },
+      "weight": 0.0004810354374307863
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Vaud",
+      "canton": "Vaud",
+      "canton_abbr": "VD",
+      "cross_border_workers": 55.1,
+      "workers": 55.1,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 6.517069956524751,
+        "lat": 46.56167184919012
+      },
+      "weight": 0.0004767095791805094
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "Appenzell Innerrhoden",
+      "canton": "Appenzell Innerrhoden",
+      "canton_abbr": "AI",
+      "cross_border_workers": 54.8,
+      "workers": 54.8,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 9.405122778130298,
+        "lat": 47.31060775225548
+      },
+      "weight": 0.0004741140642303433
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Nidwalden",
+      "canton": "Nidwalden",
+      "canton_abbr": "NW",
+      "cross_border_workers": 51.5,
+      "workers": 51.5,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 8.404146215916622,
+        "lat": 46.895619011972
+      },
+      "weight": 0.00044556339977851607
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "Zug",
+      "canton": "Zug",
+      "canton_abbr": "ZG",
+      "cross_border_workers": 50.6,
+      "workers": 50.6,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 8.53798732704007,
+        "lat": 47.1646666637724
+      },
+      "weight": 0.0004377768549280177
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Solothurn",
+      "canton": "Solothurn",
+      "canton_abbr": "SO",
+      "cross_border_workers": 48.2,
+      "workers": 48.2,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 7.575414537779414,
+        "lat": 47.28565550628024
+      },
+      "weight": 0.00041701273532668883
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "St. Gallen",
+      "canton": "St. Gallen",
+      "canton_abbr": "SG",
+      "cross_border_workers": 43.7,
+      "workers": 43.7,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 9.234345072495511,
+        "lat": 47.21131653094197
+      },
+      "weight": 0.00037808001107419715
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Valais / Wallis",
+      "canton": "Valais / Wallis",
+      "canton_abbr": "VS",
+      "cross_border_workers": 41.3,
+      "workers": 41.3,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 7.62412066149896,
+        "lat": 46.25614699999696
+      },
+      "weight": 0.0003573158914728682
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Nidwalden",
+      "canton": "Nidwalden",
+      "canton_abbr": "NW",
+      "cross_border_workers": 39.6,
+      "workers": 39.6,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 8.404146215916622,
+        "lat": 46.895619011972
+      },
+      "weight": 0.0003426079734219269
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Basel-Landschaft",
+      "canton": "Basel-Landschaft",
+      "canton_abbr": "BL",
+      "cross_border_workers": 37.4,
+      "workers": 37.4,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 7.822630354295677,
+        "lat": 47.451123692397374
+      },
+      "weight": 0.00032357419712070873
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Glarus",
+      "canton": "Glarus",
+      "canton_abbr": "GL",
+      "cross_border_workers": 37.2,
+      "workers": 37.2,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 9.093273399919488,
+        "lat": 46.985229938912134
+      },
+      "weight": 0.00032184385382059803
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Appenzell Innerrhoden",
+      "canton": "Appenzell Innerrhoden",
+      "canton_abbr": "AI",
+      "cross_border_workers": 34.1,
+      "workers": 34.1,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 9.405122778130298,
+        "lat": 47.31060775225548
+      },
+      "weight": 0.0002950235326688815
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "Bern / Berne",
+      "canton": "Bern / Berne",
+      "canton_abbr": "BE",
+      "cross_border_workers": 31.4,
+      "workers": 31.4,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 7.616750416233776,
+        "lat": 46.82386919744804
+      },
+      "weight": 0.00027166389811738645
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Nidwalden",
+      "canton": "Nidwalden",
+      "canton_abbr": "NW",
+      "cross_border_workers": 31.3,
+      "workers": 31.3,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 8.404146215916622,
+        "lat": 46.895619011972
+      },
+      "weight": 0.0002707987264673311
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Schaffhausen",
+      "canton": "Schaffhausen",
+      "canton_abbr": "SH",
+      "cross_border_workers": 30.7,
+      "workers": 30.7,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 8.585531103861097,
+        "lat": 47.72340711025194
+      },
+      "weight": 0.0002656076965669989
+    },
+    {
+      "residence_country": "Liechtenstein",
+      "country": "Liechtenstein",
+      "canton_name": "Bern / Berne",
+      "canton": "Bern / Berne",
+      "canton_abbr": "BE",
+      "cross_border_workers": 29.2,
+      "workers": 29.2,
+      "source": {
+        "lon": 9.62,
+        "lat": 47.16
+      },
+      "target": {
+        "lon": 7.616750416233776,
+        "lat": 46.82386919744804
+      },
+      "weight": 0.0002526301218161683
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Thurgau",
+      "canton": "Thurgau",
+      "canton_abbr": "TG",
+      "cross_border_workers": 26.5,
+      "workers": 26.5,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 9.162864764503942,
+        "lat": 47.535659468566294
+      },
+      "weight": 0.0002292704872646733
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "Schwyz",
+      "canton": "Schwyz",
+      "canton_abbr": "SZ",
+      "cross_border_workers": 26.3,
+      "workers": 26.3,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 8.702309027684294,
+        "lat": 47.05414461182045
+      },
+      "weight": 0.00022754014396456258
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Uri",
+      "canton": "Uri",
+      "canton_abbr": "UR",
+      "cross_border_workers": 26.2,
+      "workers": 26.2,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 8.632991634195733,
+        "lat": 46.76079790556548
+      },
+      "weight": 0.00022667497231450718
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Fribourg / Freiburg",
+      "canton": "Fribourg / Freiburg",
+      "canton_abbr": "FR",
+      "cross_border_workers": 25.8,
+      "workers": 25.8,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 7.1107531011253755,
+        "lat": 46.7224020511288
+      },
+      "weight": 0.0002232142857142857
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Graubünden / Grigioni / Grischun",
+      "canton": "Graubünden / Grigioni / Grischun",
+      "canton_abbr": "GR",
+      "cross_border_workers": 25.0,
+      "workers": 25.0,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 9.564422236669646,
+        "lat": 46.61716771925519
+      },
+      "weight": 0.00021629291251384274
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "Basel-Stadt",
+      "canton": "Basel-Stadt",
+      "canton_abbr": "BS",
+      "cross_border_workers": 23.9,
+      "workers": 23.9,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 7.5913314466100354,
+        "lat": 47.56007329990215
+      },
+      "weight": 0.00020677602436323367
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "Luzern",
+      "canton": "Luzern",
+      "canton_abbr": "LU",
+      "cross_border_workers": 22.8,
+      "workers": 22.8,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 8.190163259254783,
+        "lat": 47.03110723214451
+      },
+      "weight": 0.0001972591362126246
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Uri",
+      "canton": "Uri",
+      "canton_abbr": "UR",
+      "cross_border_workers": 19.6,
+      "workers": 19.6,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 8.632991634195733,
+        "lat": 46.76079790556548
+      },
+      "weight": 0.00016957364341085274
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "Basel-Landschaft",
+      "canton": "Basel-Landschaft",
+      "canton_abbr": "BL",
+      "cross_border_workers": 17.5,
+      "workers": 17.5,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 7.822630354295677,
+        "lat": 47.451123692397374
+      },
+      "weight": 0.00015140503875968992
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "Schaffhausen",
+      "canton": "Schaffhausen",
+      "canton_abbr": "SH",
+      "cross_border_workers": 15.3,
+      "workers": 15.3,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 8.585531103861097,
+        "lat": 47.72340711025194
+      },
+      "weight": 0.00013237126245847176
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Neuchâtel",
+      "canton": "Neuchâtel",
+      "canton_abbr": "NE",
+      "cross_border_workers": 15.0,
+      "workers": 15.0,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 6.834392692647533,
+        "lat": 47.006315229506555
+      },
+      "weight": 0.00012977574750830566
+    },
+    {
+      "residence_country": "Liechtenstein",
+      "country": "Liechtenstein",
+      "canton_name": "Schwyz",
+      "canton": "Schwyz",
+      "canton_abbr": "SZ",
+      "cross_border_workers": 14.7,
+      "workers": 14.7,
+      "source": {
+        "lon": 9.62,
+        "lat": 47.16
+      },
+      "target": {
+        "lon": 8.702309027684294,
+        "lat": 47.05414461182045
+      },
+      "weight": 0.00012718023255813953
+    },
+    {
+      "residence_country": "Liechtenstein",
+      "country": "Liechtenstein",
+      "canton_name": "Thurgau",
+      "canton": "Thurgau",
+      "canton_abbr": "TG",
+      "cross_border_workers": 14.1,
+      "workers": 14.1,
+      "source": {
+        "lon": 9.62,
+        "lat": 47.16
+      },
+      "target": {
+        "lon": 9.162864764503942,
+        "lat": 47.535659468566294
+      },
+      "weight": 0.00012198920265780731
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Obwalden",
+      "canton": "Obwalden",
+      "canton_abbr": "OW",
+      "cross_border_workers": 14.0,
+      "workers": 14.0,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 8.199815997387203,
+        "lat": 46.866648685635354
+      },
+      "weight": 0.00012112403100775194
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Obwalden",
+      "canton": "Obwalden",
+      "canton_abbr": "OW",
+      "cross_border_workers": 13.9,
+      "workers": 13.9,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 8.199815997387203,
+        "lat": 46.866648685635354
+      },
+      "weight": 0.00012025885935769658
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "Solothurn",
+      "canton": "Solothurn",
+      "canton_abbr": "SO",
+      "cross_border_workers": 12.2,
+      "workers": 12.2,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 7.575414537779414,
+        "lat": 47.28565550628024
+      },
+      "weight": 0.00010555094130675526
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "Nidwalden",
+      "canton": "Nidwalden",
+      "canton_abbr": "NW",
+      "cross_border_workers": 11.9,
+      "workers": 11.9,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 8.404146215916622,
+        "lat": 46.895619011972
+      },
+      "weight": 0.00010295542635658915
+    },
+    {
+      "residence_country": "Liechtenstein",
+      "country": "Liechtenstein",
+      "canton_name": "Glarus",
+      "canton": "Glarus",
+      "canton_abbr": "GL",
+      "cross_border_workers": 11.6,
+      "workers": 11.6,
+      "source": {
+        "lon": 9.62,
+        "lat": 47.16
+      },
+      "target": {
+        "lon": 9.093273399919488,
+        "lat": 46.985229938912134
+      },
+      "weight": 0.00010035991140642303
+    },
+    {
+      "residence_country": "Germany",
+      "country": "Germany",
+      "canton_name": "Jura",
+      "canton": "Jura",
+      "canton_abbr": "JU",
+      "cross_border_workers": 11.1,
+      "workers": 11.1,
+      "source": {
+        "lon": 8.45,
+        "lat": 47.92
+      },
+      "target": {
+        "lon": 7.288410215306531,
+        "lat": 47.32718680240775
+      },
+      "weight": 9.603405315614617e-05
+    },
+    {
+      "residence_country": "Liechtenstein",
+      "country": "Liechtenstein",
+      "canton_name": "Aargau",
+      "canton": "Aargau",
+      "canton_abbr": "AG",
+      "cross_border_workers": 10.7,
+      "workers": 10.7,
+      "source": {
+        "lon": 9.62,
+        "lat": 47.16
+      },
+      "target": {
+        "lon": 8.212970381050791,
+        "lat": 47.379191501700106
+      },
+      "weight": 9.257336655592469e-05
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Neuchâtel",
+      "canton": "Neuchâtel",
+      "canton_abbr": "NE",
+      "cross_border_workers": 10.7,
+      "workers": 10.7,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 6.834392692647533,
+        "lat": 47.006315229506555
+      },
+      "weight": 9.257336655592469e-05
+    },
+    {
+      "residence_country": "Liechtenstein",
+      "country": "Liechtenstein",
+      "canton_name": "Luzern",
+      "canton": "Luzern",
+      "canton_abbr": "LU",
+      "cross_border_workers": 9.7,
+      "workers": 9.7,
+      "source": {
+        "lon": 9.62,
+        "lat": 47.16
+      },
+      "target": {
+        "lon": 8.190163259254783,
+        "lat": 47.03110723214451
+      },
+      "weight": 8.392165005537098e-05
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "Valais / Wallis",
+      "canton": "Valais / Wallis",
+      "canton_abbr": "VS",
+      "cross_border_workers": 9.3,
+      "workers": 9.3,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 7.62412066149896,
+        "lat": 46.25614699999696
+      },
+      "weight": 8.046096345514951e-05
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "Ticino",
+      "canton": "Ticino",
+      "canton_abbr": "TI",
+      "cross_border_workers": 8.8,
+      "workers": 8.8,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 8.793160944928989,
+        "lat": 46.22515792309517
+      },
+      "weight": 7.613510520487265e-05
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Schaffhausen",
+      "canton": "Schaffhausen",
+      "canton_abbr": "SH",
+      "cross_border_workers": 8.5,
+      "workers": 8.5,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 8.585531103861097,
+        "lat": 47.72340711025194
+      },
+      "weight": 7.353959025470654e-05
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "Genève",
+      "canton": "Genève",
+      "canton_abbr": "GE",
+      "cross_border_workers": 8.3,
+      "workers": 8.3,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 6.146655420119141,
+        "lat": 46.22299787877343
+      },
+      "weight": 7.18092469545958e-05
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "Glarus",
+      "canton": "Glarus",
+      "canton_abbr": "GL",
+      "cross_border_workers": 7.9,
+      "workers": 7.9,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 9.093273399919488,
+        "lat": 46.985229938912134
+      },
+      "weight": 6.834856035437431e-05
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Appenzell Ausserrhoden",
+      "canton": "Appenzell Ausserrhoden",
+      "canton_abbr": "AR",
+      "cross_border_workers": 7.6,
+      "workers": 7.6,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 9.27982578887108,
+        "lat": 47.358050716428934
+      },
+      "weight": 6.575304540420819e-05
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Glarus",
+      "canton": "Glarus",
+      "canton_abbr": "GL",
+      "cross_border_workers": 7.2,
+      "workers": 7.2,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 9.093273399919488,
+        "lat": 46.985229938912134
+      },
+      "weight": 6.229235880398672e-05
+    },
+    {
+      "residence_country": "Liechtenstein",
+      "country": "Liechtenstein",
+      "canton_name": "Basel-Landschaft",
+      "canton": "Basel-Landschaft",
+      "canton_abbr": "BL",
+      "cross_border_workers": 6.7,
+      "workers": 6.7,
+      "source": {
+        "lon": 9.62,
+        "lat": 47.16
+      },
+      "target": {
+        "lon": 7.822630354295677,
+        "lat": 47.451123692397374
+      },
+      "weight": 5.796650055370986e-05
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Appenzell Ausserrhoden",
+      "canton": "Appenzell Ausserrhoden",
+      "canton_abbr": "AR",
+      "cross_border_workers": 6.4,
+      "workers": 6.4,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 9.27982578887108,
+        "lat": 47.358050716428934
+      },
+      "weight": 5.5370985603543746e-05
+    },
+    {
+      "residence_country": "Liechtenstein",
+      "country": "Liechtenstein",
+      "canton_name": "Zug",
+      "canton": "Zug",
+      "canton_abbr": "ZG",
+      "cross_border_workers": 6.3,
+      "workers": 6.3,
+      "source": {
+        "lon": 9.62,
+        "lat": 47.16
+      },
+      "target": {
+        "lon": 8.53798732704007,
+        "lat": 47.1646666637724
+      },
+      "weight": 5.450581395348837e-05
+    },
+    {
+      "residence_country": "Liechtenstein",
+      "country": "Liechtenstein",
+      "canton_name": "Basel-Stadt",
+      "canton": "Basel-Stadt",
+      "canton_abbr": "BS",
+      "cross_border_workers": 5.8,
+      "workers": 5.8,
+      "source": {
+        "lon": 9.62,
+        "lat": 47.16
+      },
+      "target": {
+        "lon": 7.5913314466100354,
+        "lat": 47.56007329990215
+      },
+      "weight": 5.017995570321152e-05
+    },
+    {
+      "residence_country": "Liechtenstein",
+      "country": "Liechtenstein",
+      "canton_name": "Appenzell Ausserrhoden",
+      "canton": "Appenzell Ausserrhoden",
+      "canton_abbr": "AR",
+      "cross_border_workers": 5.8,
+      "workers": 5.8,
+      "source": {
+        "lon": 9.62,
+        "lat": 47.16
+      },
+      "target": {
+        "lon": 9.27982578887108,
+        "lat": 47.358050716428934
+      },
+      "weight": 5.017995570321152e-05
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "Vaud",
+      "canton": "Vaud",
+      "canton_abbr": "VD",
+      "cross_border_workers": 5.8,
+      "workers": 5.8,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 6.517069956524751,
+        "lat": 46.56167184919012
+      },
+      "weight": 5.017995570321152e-05
+    },
+    {
+      "residence_country": "Liechtenstein",
+      "country": "Liechtenstein",
+      "canton_name": "Appenzell Innerrhoden",
+      "canton": "Appenzell Innerrhoden",
+      "canton_abbr": "AI",
+      "cross_border_workers": 4.6,
+      "workers": 4.6,
+      "source": {
+        "lon": 9.62,
+        "lat": 47.16
+      },
+      "target": {
+        "lon": 9.405122778130298,
+        "lat": 47.31060775225548
+      },
+      "weight": 3.979789590254706e-05
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "Fribourg / Freiburg",
+      "canton": "Fribourg / Freiburg",
+      "canton_abbr": "FR",
+      "cross_border_workers": 4.5,
+      "workers": 4.5,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 7.1107531011253755,
+        "lat": 46.7224020511288
+      },
+      "weight": 3.893272425249169e-05
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "Obwalden",
+      "canton": "Obwalden",
+      "canton_abbr": "OW",
+      "cross_border_workers": 4.4,
+      "workers": 4.4,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 8.199815997387203,
+        "lat": 46.866648685635354
+      },
+      "weight": 3.8067552602436324e-05
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Glarus",
+      "canton": "Glarus",
+      "canton_abbr": "GL",
+      "cross_border_workers": 4.3,
+      "workers": 4.3,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 9.093273399919488,
+        "lat": 46.985229938912134
+      },
+      "weight": 3.720238095238095e-05
+    },
+    {
+      "residence_country": "Liechtenstein",
+      "country": "Liechtenstein",
+      "canton_name": "Solothurn",
+      "canton": "Solothurn",
+      "canton_abbr": "SO",
+      "cross_border_workers": 3.3,
+      "workers": 3.3,
+      "source": {
+        "lon": 9.62,
+        "lat": 47.16
+      },
+      "target": {
+        "lon": 7.575414537779414,
+        "lat": 47.28565550628024
+      },
+      "weight": 2.855066445182724e-05
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Jura",
+      "canton": "Jura",
+      "canton_abbr": "JU",
+      "cross_border_workers": 3.3,
+      "workers": 3.3,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 7.288410215306531,
+        "lat": 47.32718680240775
+      },
+      "weight": 2.855066445182724e-05
+    },
+    {
+      "residence_country": "Liechtenstein",
+      "country": "Liechtenstein",
+      "canton_name": "Schaffhausen",
+      "canton": "Schaffhausen",
+      "canton_abbr": "SH",
+      "cross_border_workers": 3.1,
+      "workers": 3.1,
+      "source": {
+        "lon": 9.62,
+        "lat": 47.16
+      },
+      "target": {
+        "lon": 8.585531103861097,
+        "lat": 47.72340711025194
+      },
+      "weight": 2.68203211517165e-05
+    },
+    {
+      "residence_country": "Liechtenstein",
+      "country": "Liechtenstein",
+      "canton_name": "Ticino",
+      "canton": "Ticino",
+      "canton_abbr": "TI",
+      "cross_border_workers": 2.4,
+      "workers": 2.4,
+      "source": {
+        "lon": 9.62,
+        "lat": 47.16
+      },
+      "target": {
+        "lon": 8.793160944928989,
+        "lat": 46.22515792309517
+      },
+      "weight": 2.07641196013289e-05
+    },
+    {
+      "residence_country": "Liechtenstein",
+      "country": "Liechtenstein",
+      "canton_name": "Fribourg / Freiburg",
+      "canton": "Fribourg / Freiburg",
+      "canton_abbr": "FR",
+      "cross_border_workers": 2.1,
+      "workers": 2.1,
+      "source": {
+        "lon": 9.62,
+        "lat": 47.16
+      },
+      "target": {
+        "lon": 7.1107531011253755,
+        "lat": 46.7224020511288
+      },
+      "weight": 1.816860465116279e-05
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Uri",
+      "canton": "Uri",
+      "canton_abbr": "UR",
+      "cross_border_workers": 1.6,
+      "workers": 1.6,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 8.632991634195733,
+        "lat": 46.76079790556548
+      },
+      "weight": 1.3842746400885937e-05
+    },
+    {
+      "residence_country": "Liechtenstein",
+      "country": "Liechtenstein",
+      "canton_name": "Vaud",
+      "canton": "Vaud",
+      "canton_abbr": "VD",
+      "cross_border_workers": 1.5,
+      "workers": 1.5,
+      "source": {
+        "lon": 9.62,
+        "lat": 47.16
+      },
+      "target": {
+        "lon": 6.517069956524751,
+        "lat": 46.56167184919012
+      },
+      "weight": 1.2977574750830565e-05
+    },
+    {
+      "residence_country": "Liechtenstein",
+      "country": "Liechtenstein",
+      "canton_name": "Valais / Wallis",
+      "canton": "Valais / Wallis",
+      "canton_abbr": "VS",
+      "cross_border_workers": 1.5,
+      "workers": 1.5,
+      "source": {
+        "lon": 9.62,
+        "lat": 47.16
+      },
+      "target": {
+        "lon": 7.62412066149896,
+        "lat": 46.25614699999696
+      },
+      "weight": 1.2977574750830565e-05
+    },
+    {
+      "residence_country": "France",
+      "country": "France",
+      "canton_name": "Appenzell Innerrhoden",
+      "canton": "Appenzell Innerrhoden",
+      "canton_abbr": "AI",
+      "cross_border_workers": 1.0,
+      "workers": 1.0,
+      "source": {
+        "lon": 5.35,
+        "lat": 46.18
+      },
+      "target": {
+        "lon": 9.405122778130298,
+        "lat": 47.31060775225548
+      },
+      "weight": 8.65171650055371e-06
+    },
+    {
+      "residence_country": "Italy",
+      "country": "Italy",
+      "canton_name": "Appenzell Innerrhoden",
+      "canton": "Appenzell Innerrhoden",
+      "canton_abbr": "AI",
+      "cross_border_workers": 0.9,
+      "workers": 0.9,
+      "source": {
+        "lon": 8.75,
+        "lat": 45.32
+      },
+      "target": {
+        "lon": 9.405122778130298,
+        "lat": 47.31060775225548
+      },
+      "weight": 7.78654485049834e-06
+    },
+    {
+      "residence_country": "Austria",
+      "country": "Austria",
+      "canton_name": "Neuchâtel",
+      "canton": "Neuchâtel",
+      "canton_abbr": "NE",
+      "cross_border_workers": 0.7,
+      "workers": 0.7,
+      "source": {
+        "lon": 10.05,
+        "lat": 47.22
+      },
+      "target": {
+        "lon": 6.834392692647533,
+        "lat": 47.006315229506555
+      },
+      "weight": 6.056201550387597e-06
+    },
+    {
+      "residence_country": "Liechtenstein",
+      "country": "Liechtenstein",
+      "canton_name": "Obwalden",
+      "canton": "Obwalden",
+      "canton_abbr": "OW",
+      "cross_border_workers": 0.6,
+      "workers": 0.6,
+      "source": {
+        "lon": 9.62,
+        "lat": 47.16
+      },
+      "target": {
+        "lon": 8.199815997387203,
+        "lat": 46.866648685635354
+      },
+      "weight": 5.191029900332225e-06
+    }
+  ],
+  "sources": {
+    "France": {
+      "lon": 5.35,
+      "lat": 46.18
+    },
+    "Italy": {
+      "lon": 8.75,
+      "lat": 45.32
+    },
+    "Germany": {
+      "lon": 8.45,
+      "lat": 47.92
+    },
+    "Austria": {
+      "lon": 10.05,
+      "lat": 47.22
+    },
+    "Liechtenstein": {
+      "lon": 9.62,
+      "lat": 47.16
+    }
+  }
+}

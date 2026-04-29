@@ -1,0 +1,124 @@
+quarter,canton_code,canton_name,canton_abbr,residence_country_code,residence_country,cross_border_workers
+2025Q4,25,Genève,GE,212,France,115584.0
+2025Q4,21,Ticino,TI,218,Italy,78491.4
+2025Q4,22,Vaud,VD,212,France,46201.3
+2025Q4,12,Basel-Stadt,BS,212,France,19251.5
+2025Q4,12,Basel-Stadt,BS,207,Germany,16328.8
+2025Q4,24,Neuchâtel,NE,212,France,16170.7
+2025Q4,13,Basel-Landschaft,BL,212,France,15304.7
+2025Q4,19,Aargau,AG,207,Germany,12745.8
+2025Q4,26,Jura,JU,212,France,11630.8
+2025Q4,13,Basel-Landschaft,BL,207,Germany,10661.8
+2025Q4,01,Zürich,ZH,207,Germany,9726.7
+2025Q4,18,Graubünden / Grigioni / Grischun,GR,218,Italy,8435.5
+2025Q4,17,St. Gallen,SG,229,Austria,7034.5
+2025Q4,20,Thurgau,TG,207,Germany,6027.5
+2025Q4,14,Schaffhausen,SH,207,Germany,5660.5
+2025Q4,02,Bern / Berne,BE,212,France,4042.7
+2025Q4,23,Valais / Wallis,VS,218,Italy,2891.9
+2025Q4,23,Valais / Wallis,VS,212,France,2765.2
+2025Q4,19,Aargau,AG,212,France,2684.6
+2025Q4,17,St. Gallen,SG,207,Germany,2285.9
+2025Q4,10,Fribourg / Freiburg,FR,212,France,1792.4
+2025Q4,01,Zürich,ZH,212,France,1432.9
+2025Q4,11,Solothurn,SO,212,France,1416.2
+2025Q4,11,Solothurn,SO,207,Germany,950.6
+2025Q4,02,Bern / Berne,BE,207,Germany,841.7
+2025Q4,09,Zug,ZG,207,Germany,713.0
+2025Q4,09,Zug,ZG,212,France,488.3
+2025Q4,17,St. Gallen,SG,222,Liechtenstein,445.0
+2025Q4,03,Luzern,LU,207,Germany,427.2
+2025Q4,18,Graubünden / Grigioni / Grischun,GR,229,Austria,419.1
+2025Q4,01,Zürich,ZH,229,Austria,408.9
+2025Q4,20,Thurgau,TG,229,Austria,285.2
+2025Q4,15,Appenzell Ausserrhoden,AR,229,Austria,277.5
+2025Q4,18,Graubünden / Grigioni / Grischun,GR,207,Germany,254.7
+2025Q4,01,Zürich,ZH,218,Italy,247.1
+2025Q4,05,Schwyz,SZ,207,Germany,239.1
+2025Q4,03,Luzern,LU,212,France,206.6
+2025Q4,25,Genève,GE,218,Italy,165.5
+2025Q4,01,Zürich,ZH,222,Liechtenstein,159.4
+2025Q4,02,Bern / Berne,BE,218,Italy,158.3
+2025Q4,09,Zug,ZG,218,Italy,149.1
+2025Q4,15,Appenzell Ausserrhoden,AR,207,Germany,142.6
+2025Q4,22,Vaud,VD,218,Italy,117.2
+2025Q4,19,Aargau,AG,218,Italy,113.6
+2025Q4,18,Graubünden / Grigioni / Grischun,GR,222,Liechtenstein,92.1
+2025Q4,21,Ticino,TI,212,France,85.4
+2025Q4,05,Schwyz,SZ,212,France,85.3
+2025Q4,10,Fribourg / Freiburg,FR,207,Germany,83.9
+2025Q4,06,Obwalden,OW,207,Germany,82.5
+2025Q4,20,Thurgau,TG,212,France,82.3
+2025Q4,17,St. Gallen,SG,212,France,80.7
+2025Q4,19,Aargau,AG,229,Austria,76.6
+2025Q4,05,Schwyz,SZ,218,Italy,68.0
+2025Q4,12,Basel-Stadt,BS,218,Italy,63.6
+2025Q4,25,Genève,GE,207,Germany,59.4
+2025Q4,03,Luzern,LU,218,Italy,57.5
+2025Q4,21,Ticino,TI,207,Germany,55.6
+2025Q4,22,Vaud,VD,207,Germany,55.1
+2025Q4,16,Appenzell Innerrhoden,AI,229,Austria,54.8
+2025Q4,07,Nidwalden,NW,207,Germany,51.5
+2025Q4,09,Zug,ZG,229,Austria,50.6
+2025Q4,11,Solothurn,SO,218,Italy,48.2
+2025Q4,17,St. Gallen,SG,218,Italy,43.7
+2025Q4,23,Valais / Wallis,VS,207,Germany,41.3
+2025Q4,07,Nidwalden,NW,212,France,39.6
+2025Q4,13,Basel-Landschaft,BL,218,Italy,37.4
+2025Q4,08,Glarus,GL,207,Germany,37.2
+2025Q4,16,Appenzell Innerrhoden,AI,207,Germany,34.1
+2025Q4,02,Bern / Berne,BE,229,Austria,31.4
+2025Q4,07,Nidwalden,NW,218,Italy,31.3
+2025Q4,14,Schaffhausen,SH,212,France,30.7
+2025Q4,02,Bern / Berne,BE,222,Liechtenstein,29.2
+2025Q4,20,Thurgau,TG,218,Italy,26.5
+2025Q4,05,Schwyz,SZ,229,Austria,26.3
+2025Q4,04,Uri,UR,218,Italy,26.2
+2025Q4,10,Fribourg / Freiburg,FR,218,Italy,25.8
+2025Q4,18,Graubünden / Grigioni / Grischun,GR,212,France,25.0
+2025Q4,12,Basel-Stadt,BS,229,Austria,23.9
+2025Q4,03,Luzern,LU,229,Austria,22.8
+2025Q4,04,Uri,UR,207,Germany,19.6
+2025Q4,13,Basel-Landschaft,BL,229,Austria,17.5
+2025Q4,14,Schaffhausen,SH,229,Austria,15.3
+2025Q4,24,Neuchâtel,NE,207,Germany,15.0
+2025Q4,05,Schwyz,SZ,222,Liechtenstein,14.7
+2025Q4,20,Thurgau,TG,222,Liechtenstein,14.1
+2025Q4,06,Obwalden,OW,212,France,14.0
+2025Q4,06,Obwalden,OW,218,Italy,13.9
+2025Q4,11,Solothurn,SO,229,Austria,12.2
+2025Q4,07,Nidwalden,NW,229,Austria,11.9
+2025Q4,08,Glarus,GL,222,Liechtenstein,11.6
+2025Q4,26,Jura,JU,207,Germany,11.1
+2025Q4,19,Aargau,AG,222,Liechtenstein,10.7
+2025Q4,24,Neuchâtel,NE,218,Italy,10.7
+2025Q4,03,Luzern,LU,222,Liechtenstein,9.7
+2025Q4,23,Valais / Wallis,VS,229,Austria,9.3
+2025Q4,21,Ticino,TI,229,Austria,8.8
+2025Q4,14,Schaffhausen,SH,218,Italy,8.5
+2025Q4,25,Genève,GE,229,Austria,8.3
+2025Q4,08,Glarus,GL,229,Austria,7.9
+2025Q4,15,Appenzell Ausserrhoden,AR,218,Italy,7.6
+2025Q4,08,Glarus,GL,212,France,7.2
+2025Q4,13,Basel-Landschaft,BL,222,Liechtenstein,6.7
+2025Q4,15,Appenzell Ausserrhoden,AR,212,France,6.4
+2025Q4,09,Zug,ZG,222,Liechtenstein,6.3
+2025Q4,12,Basel-Stadt,BS,222,Liechtenstein,5.8
+2025Q4,15,Appenzell Ausserrhoden,AR,222,Liechtenstein,5.8
+2025Q4,22,Vaud,VD,229,Austria,5.8
+2025Q4,16,Appenzell Innerrhoden,AI,222,Liechtenstein,4.6
+2025Q4,10,Fribourg / Freiburg,FR,229,Austria,4.5
+2025Q4,06,Obwalden,OW,229,Austria,4.4
+2025Q4,08,Glarus,GL,218,Italy,4.3
+2025Q4,11,Solothurn,SO,222,Liechtenstein,3.3
+2025Q4,26,Jura,JU,218,Italy,3.3
+2025Q4,14,Schaffhausen,SH,222,Liechtenstein,3.1
+2025Q4,21,Ticino,TI,222,Liechtenstein,2.4
+2025Q4,10,Fribourg / Freiburg,FR,222,Liechtenstein,2.1
+2025Q4,04,Uri,UR,212,France,1.6
+2025Q4,22,Vaud,VD,222,Liechtenstein,1.5
+2025Q4,23,Valais / Wallis,VS,222,Liechtenstein,1.5
+2025Q4,16,Appenzell Innerrhoden,AI,212,France,1.0
+2025Q4,16,Appenzell Innerrhoden,AI,218,Italy,0.9
+2025Q4,24,Neuchâtel,NE,229,Austria,0.7
+2025Q4,06,Obwalden,OW,222,Liechtenstein,0.6

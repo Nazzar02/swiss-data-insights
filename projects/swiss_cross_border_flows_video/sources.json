@@ -1,0 +1,49 @@
+{
+  "sources": [
+    {
+      "name": "OFS cross-border commuter statistics",
+      "file": "data/raw/px-x-0302010000_105_20260429-114936-small.json",
+      "used_for": [
+        "cross-border workers by canton",
+        "country of residence flows",
+        "quarterly Geneva time series numerator"
+      ],
+      "note": "The FSO cross-border commuter statistics provide quarterly information on foreign cross-border commuters holding a G permit and working in Switzerland."
+    },
+    {
+      "name": "OFS STATENT 101",
+      "file": "data/raw/px-x-0602010000_101.px",
+      "used_for": [
+        "total jobs by canton",
+        "latest annual denominator",
+        "relative share calculation"
+      ],
+      "note": "Uses px-x-0602010000_101.px, establishments and jobs by year, canton and economic division. The project uses observation unit jobs / emplois / Beschäftigte, not full-time equivalents."
+    },
+    {
+      "name": "swisstopo swissBOUNDARIES3D 2026",
+      "file": "data/raw/08_swissboundaries3d_2026-01_2056_5728.gdb.zip",
+      "used_for": [
+        "official canton geometry",
+        "map boundaries",
+        "flow target centroids"
+      ],
+      "note": "swissBOUNDARIES3D contains the administrative units and national boundaries of Switzerland and Liechtenstein in vector form."
+    },
+    {
+      "name": "OCSTAT Geneva context",
+      "used_for": [
+        "contextual framing in documentation"
+      ],
+      "note": "Used only as contextual support for Geneva and cross-border permit discussion, not as a displayed video data source."
+    },
+    {
+      "name": "KOF labour shortage context",
+      "used_for": [
+        "forward-looking framing"
+      ],
+      "note": "According to KOF, Switzerland could face a labour market gap of around 400,000 workers over the next ten years. This figure is used as macro labour shortage context, not as a direct forecast of cross-border workers."
+    }
+  ],
+  "method_note": "Relative share is an approximate structural indicator: latest quarterly cross-border workers divided by latest annual STATENT jobs. The numerator and denominator are not perfectly synchronized."
+}

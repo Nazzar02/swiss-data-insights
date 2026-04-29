@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Swiss Cross-Border Worker Flows</title>
+    <link rel="stylesheet" href="theme.css" />
+  </head>
+  <body>
+    <div
+      id="swiss-cross-border-flows"
+      data-composition-id="swiss-cross-border-flows"
+      data-width="1080"
+      data-height="1350"
+      data-start="0"
+      data-duration="30"
+      data-track-index="0"
+    >
+      <div class="grain" data-layout-ignore></div>
+      <div class="map-stage">
+        <svg id="flow-map" viewBox="0 0 1080 1350" aria-label="Animated cross-border worker flows into Swiss cantons">
+          <defs>
+            <filter id="flowGlow" x="-80%" y="-80%" width="260%" height="260%">
+              <feGaussianBlur stdDeviation="7" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+            <filter id="cantonGlow" x="-50%" y="-50%" width="200%" height="200%">
+              <feGaussianBlur stdDeviation="5" result="blur" />
+              <feMerge>
+                <feMergeNode in="blur" />
+                <feMergeNode in="SourceGraphic" />
+              </feMerge>
+            </filter>
+          </defs>
+          <g id="flows-back"></g>
+          <g id="cantons"></g>
+          <g id="flow-particles"></g>
+          <g id="source-labels"></g>
+          <g id="canton-labels"></g>
+        </svg>
+      </div>
+
+      <section class="copy hook">
+        <p class="kicker">Cross-border workers</p>
+        <h1>Switzerland's labour market does not stop at the border.</h1>
+      </section>
+
+      <section class="copy map-note">
+        <p class="kicker">Latest OFS quarter</p>
+        <h2 id="latest-quarter"></h2>
+      </section>
+
+      <section class="ranking dual-ranking">
+        <div class="ranking-head">
+          <div>
+            <p class="kicker">Largest receiving cantons</p>
+            <h3 id="ranking-metric">Cross-border workers, latest quarter</h3>
+          </div>
+          <p id="ranking-quarter"></p>
+        </div>
+        <div id="ranking-bars"></div>
+      </section>
+
+      <section class="geneva-focus">
+        <h2>Geneva’s labour market has become increasingly cross-border.</h2>
+        <p class="geneva-subtitle">Cross-border workers as share of cantonal jobs · 2011 to 2023</p>
+        <svg id="geneva-chart" viewBox="0 0 860 420" aria-label="Geneva cross-border worker share over time">
+          <g id="geneva-grid"></g>
+          <path id="geneva-line" d=""></path>
+          <g id="geneva-points"></g>
+          <g id="geneva-labels"></g>
+        </svg>
+        <p class="geneva-source">Computed from OFS STAF and STATENT</p>
+      </section>
+
+      <section class="copy insight">
+        <h2>According to KOF, Switzerland could face a 400k worker gap within ten years.</h2>
+        <p>Border regions may become even more strategic.</p>
+      </section>
+
+      <section class="sources">
+        <div class="credit">
+          <strong>Made by Enzo Charolois</strong>
+          <span>Swiss Data Insights</span>
+        </div>
+        <p>OFS · STATENT · swisstopo · OCSTAT · KOF</p>
+      </section>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+    <script src="dataLoader.js"></script>
+    <script src="scenes.js"></script>
+  </body>
+</html>
