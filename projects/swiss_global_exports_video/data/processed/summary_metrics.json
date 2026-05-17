@@ -1,0 +1,66 @@
+{
+  "project_title": "Small Country, Global Exports",
+  "headline": {
+    "year": 2025,
+    "label": "Swiss exports reached CHF 287.0B in 2025",
+    "exports_chf_bn": 287.0,
+    "source": "FOCBS press release, 29 January 2026: 2025 exports hit a new record"
+  },
+  "sector_reveal": {
+    "year": 2024,
+    "label": "Chemicals and pharmaceuticals accounted for 52.7% of Swiss exports in 2024",
+    "sector_code": "chem_pharma",
+    "share_pct": 52.7,
+    "exports_chf_bn": 149.058,
+    "source": "FOCBS annual report 2024, Exports by selected product groups"
+  },
+  "sector_totals_2024": [
+    {
+      "sector_code": "chem_pharma",
+      "sector_name": "Chemicals and pharmaceuticals",
+      "exports_chf_mn": 149058,
+      "share_pct": 52.7,
+      "change_pct": 10.0,
+      "color": "#73E2FF"
+    },
+    {
+      "sector_code": "machines_electronics",
+      "sector_name": "Machines and electronics",
+      "exports_chf_mn": 32074,
+      "share_pct": 11.3,
+      "change_pct": -2.7,
+      "color": "#9BE58A"
+    },
+    {
+      "sector_code": "watches",
+      "sector_name": "Watches",
+      "exports_chf_mn": 25993,
+      "share_pct": 9.2,
+      "change_pct": -2.8,
+      "color": "#F5C15B"
+    },
+    {
+      "sector_code": "precision_instruments",
+      "sector_name": "Precision instruments",
+      "exports_chf_mn": 17395,
+      "share_pct": 6.1,
+      "change_pct": -2.0,
+      "color": "#D8B4FE"
+    }
+  ],
+  "partner_data_year": 2024,
+  "partner_count": 15,
+  "data_definition": "Business cycle total / Total 1 goods exports, excluding gold bars and other precious metals, coins, precious stones and gems, works of art and antiques. This definition is used by the FOCBS 2024 annual report top-market and product-group tables and best represents real goods specialization for this MVP.",
+  "limitations": [
+    "The 2025 headline total and 2024 sector composition are intentionally separated.",
+    "Partner-sector rows are top-market rows reported in the annual report, not a full CPA6 extract.",
+    "Natural Earth 110m geometry is used for visual context and is not for analytical boundary work."
+  ],
+  "sources": {
+    "focbs_2024_annual_report": "https://www.bazg.admin.ch/dam/en/sd-web/1TnZbTRz4WOh/912.5-02_jb_2024_1.1_en.pdf",
+    "focbs_2025_press_release": "https://www.bazg.admin.ch/en/press-releases-foreign-trade-statistics",
+    "swissimpex_dashboard": "https://www.bazg.admin.ch/en/swiss-foreign-trade-statistics-database-opendata",
+    "opendata_cpa6_country_dataset": "https://opendata.swiss/de/dataset/waren-aussenhandel-nach-cpa6-land",
+    "natural_earth_110m": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/"
+  }
+}

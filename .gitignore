@@ -60,3 +60,26 @@ projects/swiss_cross_border_flows_video/exports/*
 projects/swiss_cross_border_flows_video/**/__pycache__/
 projects/swiss_cross_border_flows_video/**/*.log
 projects/swiss_cross_border_flows_video/**/*.tmp
+
+# Swiss global exports video: keep curated processed data and final showcase assets
+!projects/swiss_global_exports_video/data/
+!projects/swiss_global_exports_video/data/raw/
+projects/swiss_global_exports_video/data/raw/*
+!projects/swiss_global_exports_video/data/raw/README.md
+!projects/swiss_global_exports_video/data/processed/
+projects/swiss_global_exports_video/data/processed/*
+!projects/swiss_global_exports_video/data/processed/export_partners_top15.csv
+!projects/swiss_global_exports_video/data/processed/export_partner_sectors_top15.csv
+!projects/swiss_global_exports_video/data/processed/summary_metrics.json
+!projects/swiss_global_exports_video/data/processed/world_simplified.geojson
+projects/swiss_global_exports_video/data/interim/*
+projects/swiss_global_exports_video/data/tmp/*
+projects/swiss_global_exports_video/exports/*
+!projects/swiss_global_exports_video/exports/poster.png
+!projects/swiss_global_exports_video/exports/swiss-global-exports.mp4
+projects/swiss_global_exports_video/exports/verification/
+projects/swiss_global_exports_video/snapshots/
+projects/swiss_global_exports_video/node_modules/
+projects/swiss_global_exports_video/**/__pycache__/
+projects/swiss_global_exports_video/**/*.log
+projects/swiss_global_exports_video/**/*.tmp

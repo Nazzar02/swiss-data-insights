@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Small Country, Global Exports</title>
+    <link rel="stylesheet" href="./video/theme.css" />
+  </head>
+  <body>
+    <div
+      id="swiss-global-exports"
+      data-composition-id="swiss-global-exports"
+      data-width="1080"
+      data-height="1350"
+      data-duration="35"
+      data-start="0"
+      data-track-index="0"
+    >
+      <div class="scene-content">
+        <div class="hook-block">
+          <div class="topline">Swiss foreign trade</div>
+          <div class="metric-value">CHF 287B</div>
+          <div class="metric-note">Swiss exports in 2025</div>
+          <div class="hook-subline">
+            <span>Small country.</span>
+            <span>Global reach.</span>
+          </div>
+        </div>
+        <div class="narrative-line europe-line">European partners first.</div>
+        <div class="narrative-line world-line">Then the network expands globally.</div>
+        <div class="rank-cue" id="rankCue">
+          <div class="rank-kicker">Export partner ranking</div>
+          <div class="rank-value">#1 United States</div>
+        </div>
+        <div class="map-wrap">
+          <svg id="mapSvg" viewBox="0 0 1080 860" aria-label="World map with Swiss export flows">
+            <g id="mapViewport">
+              <g id="worldLayer"></g>
+              <g id="flowLayer"></g>
+              <g id="particleLayer"></g>
+              <g id="labelLayer"></g>
+              <g id="hubLayer"></g>
+            </g>
+          </svg>
+        </div>
+        <div class="sector-panel">
+          <div class="panel-kicker">Share of total Swiss exports, 2024</div>
+          <div class="panel-title">Chemicals & pharmaceuticals carried more than half of exports.</div>
+          <div class="sector-bars" id="sectorBars"></div>
+        </div>
+        <div class="closing-line">Small country. High-value specialization. Global reach.</div>
+        <div class="footer-line">
+          <div>Sources: FOCBS/BAZG 2025 press release and 2024 annual report; SwissImpex/opendata.swiss; Natural Earth.</div>
+          <div>Made by Enzo Charolois</div>
+        </div>
+      </div>
+    </div>
+    <script src="./video/vendor/gsap.min.js"></script>
+    <script src="./video/dataLoader.js"></script>
+    <script src="./video/scenes.js"></script>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["swiss-global-exports"] =
+        window.__timelines["swiss-global-exports"] || gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

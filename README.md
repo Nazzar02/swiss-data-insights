@@ -18,6 +18,7 @@ projects/
   swiss_hiring_lead_lag/
   swiss_ai_hiring_intensity/
   swiss_cross_border_flows_video/
+  swiss_global_exports_video/
 src/
 ```
 
@@ -62,6 +63,16 @@ Tracked showcase outputs:
 - `projects/swiss_cross_border_flows_video/exports/swiss_cross_border_flows_v2.mp4`
 - `projects/swiss_cross_border_flows_video/exports/linkedin_caption.md`
 
+### `projects/swiss_global_exports_video`
+
+This project turns Swiss foreign trade public data into a short premium data video about Switzerland's global export footprint. It combines FOCBS/BAZG foreign trade figures, SwissImpex/opendata.swiss export tables, and Natural Earth map geometry to show top export partners, ranked global flows, and the 2024 sector specialization led by chemicals and pharmaceuticals.
+
+Tracked showcase outputs:
+
+- `projects/swiss_global_exports_video/exports/poster.png`
+- `projects/swiss_global_exports_video/exports/swiss-global-exports.mp4`
+- `projects/swiss_global_exports_video/LINKEDIN_POST.md`
+
 ## Public data and reproducibility
 
 Each project folder contains its own README and `requirements.txt`.
@@ -69,6 +80,7 @@ Each project folder contains its own README and `requirements.txt`.
 - `projects/swiss_hiring_lead_lag` relies on public source downloads placed locally in `data/`
 - `projects/swiss_ai_hiring_intensity` tracks a curated set of small public input files needed to reproduce the published outputs
 - `projects/swiss_cross_border_flows_video` uses OFS cross-border commuter statistics, OFS STATENT jobs, swisstopo swissBOUNDARIES3D canton boundaries, OCSTAT Geneva context, and KOF labour shortage context
+- `projects/swiss_global_exports_video` uses FOCBS/BAZG foreign trade statistics, SwissImpex/opendata.swiss export data, the FOCBS 2024 annual report sector composition, and Natural Earth world geometry
 
 Large raw backups, map archives, extracted geodatabases, local virtual environments, caches, and temporary render files are intentionally not tracked.
 
@@ -112,3 +124,15 @@ python -m http.server 3037
 ```
 
 Then open `http://127.0.0.1:3037/video/index.html`. See the project README for the MP4 render workflow.
+
+Swiss global exports video project:
+
+```bash
+cd projects/swiss_global_exports_video
+pip install -r requirements.txt
+python scripts/process_exports.py
+python scripts/build_map_geometry.py
+npm install
+npx hyperframes preview
+npx hyperframes render --output exports/swiss-global-exports.mp4
+```

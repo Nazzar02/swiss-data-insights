@@ -1,0 +1,38 @@
+{
+  "sources": [
+    {
+      "name": "FOCBS / BAZG foreign trade statistics press releases",
+      "url": "https://www.bazg.admin.ch/en/press-releases-foreign-trade-statistics",
+      "fields_used": ["2025 total goods exports: CHF 287.0B"],
+      "caveat": "Used only for the 2025 opening headline."
+    },
+    {
+      "name": "FOCBS / BAZG annual report: Swiss foreign trade in 2024",
+      "url": "https://www.bazg.admin.ch/dam/en/sd-web/1TnZbTRz4WOh/912.5-02_jb_2024_1.1_en.pdf",
+      "fields_used": [
+        "2024 top 15 export markets",
+        "2024 exports by selected product groups",
+        "2024 top sector sales markets for chemicals/pharmaceuticals, machines/electronics, watches, precision instruments"
+      ],
+      "caveat": "Main tables use business cycle total / Total 1 excluding precious metals, stones and gems, works of art, and antiques."
+    },
+    {
+      "name": "SwissImpex official dashboard",
+      "url": "https://www.bazg.admin.ch/en/swiss-foreign-trade-statistics-database-opendata",
+      "fields_used": ["Reference source for official dashboard access"],
+      "caveat": "Not scraped in this MVP."
+    },
+    {
+      "name": "opendata.swiss FOCBS CPA6 / country dataset",
+      "url": "https://opendata.swiss/de/dataset/waren-aussenhandel-nach-cpa6-land",
+      "fields_used": ["Reference source for future full country-by-product expansion"],
+      "caveat": "Full CSV extracts are multi-gigabyte; MVP uses annual-report tables instead."
+    },
+    {
+      "name": "Natural Earth",
+      "url": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/",
+      "fields_used": ["World country geometry for visual basemap"],
+      "caveat": "Public domain geometry used for visual context."
+    }
+  ]
+}

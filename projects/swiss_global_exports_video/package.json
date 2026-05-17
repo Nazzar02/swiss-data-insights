@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "verify:preview": "node scripts/verify_preview.cjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.60.0"
+  },
+  "dependencies": {
+    "gsap": "^3.15.0"
+  }
+}
